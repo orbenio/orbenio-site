@@ -1,0 +1,16 @@
+---
+import { t, prefix, colors, type Lang } from '../i18n';
+import Accent from './Accent.astro';
+const { post, lang, bg = '#fff' } = Astro.props as { post: any; lang: Lang; bg?: string };
+const slug = post.id.split('/').slice(1).join('/');
+const d = post.data;
+---
+<a class="card" href={`${prefix(lang)}/blog/${slug}/`} style={`background:${bg}`}>
+  <div class="cover" style={`background:${colors[d.color as keyof typeof colors]}`}>
+    <p class="h"><Accent text={d.cover} accent={d.accent} /></p>
+  </div>
+  <div class="body">
+    <p class="meta">{d.category.toLocaleUpperCase(t[lang].htmlLang)} · {d.minutes} {t[lang].minRead}</p>
+    <p class="title">{d.title}</p>
+  </div>
+</a>

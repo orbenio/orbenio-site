@@ -1,0 +1,19 @@
+---
+import { t, social, type Lang } from '../i18n';
+const { lang, next = false } = Astro.props as { lang: Lang; next?: boolean };
+const s = t[lang];
+const id = `eposta-${Math.random().toString(36).slice(2, 7)}`;
+---
+<div class="news" id="bulten">
+  <div style="flex: 1 1 420px; min-width: 0">
+    <h2 class="h h2-big" style="font-size: 44px; line-height: 1.1">{next ? s.nextWeek : s.newsA}<span class="acc">{s.newsB}</span>{s.newsC}</h2>
+    <p style="margin: 18px 0 0; font-size: 19px; line-height: 1.5">{s.newsText}</p>
+  </div>
+  <form class="newsletter-form" data-to={social.email} data-subject={s.subscribe + ' · ' + lang.toUpperCase()}>
+    <label for={id}>{s.emailLabel}</label>
+    <div class="row">
+      <input id={id} name="email" type="email" required placeholder="ornek@mail.com" autocomplete="email" />
+      <button type="submit">{s.subscribe}</button>
+    </div>
+  </form>
+</div>

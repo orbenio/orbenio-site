@@ -1,0 +1,6 @@
+---
+import { splitAccent } from '../i18n';
+const { text, accent } = Astro.props;
+const [a, b, c] = splitAccent(text, accent);
+---
+{a}{b && <span class="acc">{b}</span>}{c}

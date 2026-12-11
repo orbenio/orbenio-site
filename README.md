@@ -1,0 +1,38 @@
+# orbenio.agency
+
+Orbenio'nun web sitesi. [Astro](https://astro.build) ile yapılmış statik bir site; `main` dalına her gönderimde GitHub Pages'e otomatik yayınlanır.
+
+## Yeni blog yazısı eklemek
+
+Her dil için bir dosya: `src/content/blog/tr/`, `en/`, `es/`. Üç dosyada da aynı `key` değeri olmalı (dil düğmesi bununla karşılığını bulur).
+
+```md
+---
+title: "Başlık"
+summary: "Bir iki cümlelik özet."
+date: 2026-12-19
+category: "Mimarlık tarihi"
+minutes: 4
+cover: "Kartta görünen kısa başlık"
+accent: "turuncu kelime"   # cover ve title içinde aynen geçmeli
+color: mavi                # sari | mavi | pembe | lavanta
+key: ortak-anahtar
+video: https://...         # isteğe bağlı
+sources:
+  - name: "Kaynak adı"
+    url: https://...       # isteğe bağlı
+---
+
+Metin. `## Ara başlık`, ve `> ` ile başlayan satır "Bunu biliyor muydun?" kutusu olur.
+```
+
+## Ayarlar
+
+Sosyal hesap bağlantıları ve tüm arayüz metinleri: `src/i18n.ts`.
+
+## Yerelde çalıştırmak
+
+```
+npm install
+npm run dev
+```

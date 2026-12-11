@@ -1,0 +1,22 @@
+---
+import Layout from './Layout.astro';
+import PostCard from './PostCard.astro';
+import Newsletter from './Newsletter.astro';
+import { t, langs, prefix, type Lang } from '../i18n';
+import { postsFor } from '../posts';
+const { lang } = Astro.props as { lang: Lang };
+const s = t[lang];
+const posts = await postsFor(lang);
+const alternates = Object.fromEntries(langs.map((l) => [l, `${prefix(l)}/blog/`]));
+---
+<Layout lang={lang} title={s.blogTitle} alternates={alternates} active="blog">
+  <section style="background: #F5F7F6; padding: 72px 0 88px">
+    <div class="wrap">
+      <h1 class="h hero-h" style="font-size: 64px">{s.blogTitle}</h1>
+      <p style="margin: 14px 0 0; font-size: 20px">{s.blogSub}</p>
+      <div class="grid" style="margin-top: 44px">{posts.map((post) => <PostCard post={post} lang={lang} />)}</div>
+      {posts.length <= 3 && <p style="margin: 32px 0 0; font-size: 17px">{s.soon}</p>}
+    </div>
+  </section>
+  <section class="wrap" style="padding-top: 88px; padding-bottom: 96px"><Newsletter lang={lang} /></section>
+</Layout>

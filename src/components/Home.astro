@@ -1,0 +1,98 @@
+---
+import Layout from './Layout.astro';
+import PostCard from './PostCard.astro';
+import Newsletter from './Newsletter.astro';
+import Accent from './Accent.astro';
+import Eye from './Eye.astro';
+import { t, prefix, social, handles, colors, type Lang } from '../i18n';
+import { postsFor, slugOf } from '../posts';
+const { lang } = Astro.props as { lang: Lang };
+const s = t[lang];
+const p = prefix(lang);
+const posts = await postsFor(lang);
+const latest = posts[0];
+const rest = posts.slice(0, 6);
+const accounts = [
+  social.youtube && { name: 'YouTube', label: 'Orbenio', href: social.youtube },
+  { name: 'Instagram', label: handles[lang], href: social.instagram[lang] },
+  { name: 'TikTok', label: '@orbenio', href: social.tiktok },
+].filter(Boolean) as { name: string; label: string; href: string }[];
+const channels = [
+  { code: 'TR', handle: '@orbenio.tr', href: social.instagram.tr, bg: colors.sari },
+  { code: 'EN', handle: '@orbenio.studio', href: social.instagram.en, bg: colors.mavi },
+  { code: 'ES', handle: '@orbenio.es', href: social.instagram.es, bg: colors.pembe },
+];
+---
+<Layout lang={lang}>
+  <section class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding-top: 88px; padding-bottom: 96px">
+    <div style="flex: 1 1 520px; min-width: 0">
+      <p class="eyebrow" style="margin-bottom: 20px">{s.eyebrow}</p>
+      <h1 class="h hero-h" style="font-size: 76px; line-height: 1.02">{s.heroA}<span class="acc">{s.heroB}</span>{s.heroC}</h1>
+      <p style="margin: 28px 0 0; font-size: 21px; line-height: 1.5; max-width: 540px">{s.heroText}</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px">
+        <a class="btn btn-dark" href={`${p}/blog/`}>{s.readPosts}</a>
+        <a class="btn" href="#videolar">{s.watch}</a>
+      </div>
+    </div>
+    {latest && (
+      <a class="feature" href={`${p}/blog/${slugOf(latest.id)}/`} style={`flex: 1 1 420px; min-width: 0; display: block; background: ${colors[latest.data.color]}; border-radius: 28px; padding: 44px`}>
+        <p class="eyebrow" style="font-size: 14px">{s.thisWeek}</p>
+        <p class="h" style="margin-top: 22px; font-size: 44px; line-height: 1.08"><Accent text={latest.data.cover} accent={latest.data.accent} /></p>
+        <p style="margin: 22px 0 0; font-size: 18px; line-height: 1.5; max-width: 400px">{latest.data.summary}</p>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 40px">
+          <span style="font-weight: 700; font-size: 16px; border-bottom: 2px solid #0E4A36; padding-bottom: 2px">{s.readPost}</span>
+          <Eye size={64} />
+        </div>
+      </a>
+    )}
+  </section>
+
+  <section id="blog" style="background: #F5F7F6; padding: 88px 0">
+    <div class="wrap">
+      <h2 class="h h2-big" style="font-size: 48px">{s.blogTitle}</h2>
+      <p style="margin: 12px 0 0; font-size: 19px">{s.blogSub}</p>
+      <div class="grid" style="margin-top: 44px">
+        {rest.map((post) => <PostCard post={post} lang={lang} />)}
+      </div>
+      {posts.length <= 3 && <p style="margin: 32px 0 0; font-size: 17px">{s.soon}</p>}
+      <div style="text-align: center; margin-top: 44px"><a class="btn" href={`${p}/blog/`}>{s.allPosts}</a></div>
+    </div>
+  </section>
+
+  <section id="videolar" style="background: #0E4A36; color: #fff; padding: 88px 0">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+      <div style="flex: 1 1 360px; min-width: 0">
+        <h2 class="h h2-big" style="font-size: 48px; color: #fff">{s.videosA}<span class="acc">{s.videosB}</span>{s.videosC}</h2>
+        <p style="margin: 20px 0 0; font-size: 19px; line-height: 1.5">{s.videosText}</p>
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 32px; font-weight: 700; font-size: 17px">
+          {accounts.map((a) => (
+            <a href={a.href} rel="noopener" style="color: #fff; padding: 16px 20px; border: 1.5px solid #3E6F5E; border-radius: 16px; display: flex; justify-content: space-between"><span>{a.name}</span><span>{a.label} →</span></a>
+          ))}
+        </div>
+      </div>
+      <div style="flex: 2 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px">
+        {channels.map((c) => (
+          <a href={c.href} rel="noopener" style={`aspect-ratio: 9 / 16; background: ${c.bg}; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; color: #0E4A36`}>
+            <Eye size={44} />
+            <div><p class="h" style="font-size: 40px">{c.code}</p><p style="margin: 8px 0 0; font-weight: 700; font-size: 15px; word-break: break-word">{c.handle}</p></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 96px; padding-bottom: 96px"><Newsletter lang={lang} /></section>
+
+  <section id="hakkimizda" style="border-top: 1px solid #E6ECE9; padding: 88px 0">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px">
+      <div style="flex: 1 1 380px; min-width: 0">
+        <p class="eyebrow">{s.aboutEyebrow}</p>
+        <h2 class="h h2-big" style="margin-top: 16px; font-size: 44px; line-height: 1.1">{s.aboutA}<span class="acc">{s.aboutB}</span>{s.aboutC}</h2>
+      </div>
+      <div style="flex: 1 1 480px; min-width: 0; font-size: 19px; line-height: 1.6">
+        <p style="margin: 0">{s.about1}</p>
+        <p style="margin: 18px 0 0">{s.about2}</p>
+      </div>
+    </div>
+  </section>
+</Layout>

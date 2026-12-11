@@ -1,0 +1,122 @@
+export const langs = ['tr', 'en', 'es'] as const;
+export type Lang = (typeof langs)[number];
+
+// Sosyal hesaplar: boş bırakılan bağlantı sitede gösterilmez.
+export const social = {
+  youtube: '', // örn. https://www.youtube.com/@orbenio
+  instagram: {
+    tr: 'https://www.instagram.com/orbenio.tr/',
+    en: 'https://www.instagram.com/orbenio.studio/',
+    es: 'https://www.instagram.com/orbenio.es/',
+  },
+  tiktok: 'https://www.tiktok.com/@orbenio0',
+  email: 'studio@orbenio.agency',
+};
+
+export const handles = { tr: '@orbenio.tr', en: '@orbenio.studio', es: '@orbenio.es' };
+
+export const prefix = (lang: Lang) => (lang === 'tr' ? '' : `/${lang}`);
+
+export const t = {
+  tr: {
+    htmlLang: 'tr',
+    nav: { blog: 'Blog', videos: 'Videolar', about: 'Hakkımızda', contact: 'İletişim' },
+    join: 'Bültene katıl',
+    eyebrow: 'HER HAFTA YENİ BİR YAZI',
+    heroA: 'Her gün ', heroB: 'yeni bir şey', heroC: ' öğren.',
+    heroText: 'Mimarlık, tarih, şehirler ve gündelik hayatın arkasındaki “bu neden böyle?” soruları. Kısa videolarla başlayan merakı, haftalık yazılarla derinleştiriyoruz.',
+    readPosts: 'Yazıları oku', watch: 'Videoları izle',
+    thisWeek: 'BU HAFTANIN YAZISI', readPost: 'Yazıyı oku →',
+    blogTitle: 'Blog', blogSub: 'Her hafta bir konu, sade ve kaynaklı.', allPosts: 'Tüm yazılar',
+    minRead: 'DK OKUMA', minReadLong: 'dk okuma',
+    soon: 'Yeni yazılar her hafta burada.',
+    videosA: 'Önce izle, ', videosB: 'sonra', videosC: ' oku.',
+    videosText: 'Her gün kısa videolar, her hafta uzun bir YouTube videosu. Türkçe, İngilizce ve İspanyolca.',
+    newsA: 'Haftanın yazısı ', newsB: 'e‑postana', newsC: ' gelsin.',
+    newsText: 'Haftada bir e-posta. Reklam yok, istediğin an ayrılırsın.',
+    emailLabel: 'E-posta adresin', subscribe: 'Abone ol',
+    aboutEyebrow: 'HAKKIMIZDA', aboutA: 'orbis + bene: ', aboutB: 'iyilik', aboutC: ' döngüsü.',
+    about1: 'Orbenio adını Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden alır. İnsanlara gerçekten işine yarayacak bilgiyi vermek; karşılığında hem maddi hem manevi fayda kazanmak. Bir iyilik döngüsü.',
+    about2: 'Logomuzdaki göz, her konuya aynı soruyla bakar: “Bu neden böyle?” Bilinen konuları bile başka bir açıdan anlatmaya çalışırız.',
+    slogan: 'Her gün yeni bir şey öğren.', slogan2: 'Öğrenme yolculuğunda aramıza katıl.',
+    accounts: 'Hesaplar', site: 'Site',
+    didYouKnow: 'BUNU BİLİYOR MUYDUN?',
+    videoOf: 'BU YAZININ VİDEOSU', watchVideo: 'Videoyu izle →',
+    share: 'Paylaş:', copyLink: 'Bağlantıyı kopyala', copied: 'Kopyalandı',
+    sources: 'Kaynaklar', readMore: 'Bunları da oku',
+    nextWeek: 'Gelecek haftanın yazısı ',
+    metaDesc: 'Orbenio: mimarlık, tarih ve şehirler hakkında her hafta yeni bir yazı. Her gün yeni bir şey öğren.',
+  },
+  en: {
+    htmlLang: 'en',
+    nav: { blog: 'Blog', videos: 'Videos', about: 'About', contact: 'Contact' },
+    join: 'Join the newsletter',
+    eyebrow: 'A NEW ARTICLE EVERY WEEK',
+    heroA: 'Learn ', heroB: 'something new', heroC: ' every day.',
+    heroText: 'Architecture, history, cities and the “why is it like this?” questions behind everyday life. Short videos spark the curiosity; weekly articles take it deeper.',
+    readPosts: 'Read the articles', watch: 'Watch the videos',
+    thisWeek: 'THIS WEEK’S ARTICLE', readPost: 'Read the article →',
+    blogTitle: 'Blog', blogSub: 'One topic a week, clear and sourced.', allPosts: 'All articles',
+    minRead: 'MIN READ', minReadLong: 'min read',
+    soon: 'New articles land here every week.',
+    videosA: 'Watch first, ', videosB: 'then', videosC: ' read.',
+    videosText: 'Short videos every day, one long YouTube video every week. In Turkish, English and Spanish.',
+    newsA: 'Get the weekly article ', newsB: 'in your inbox', newsC: '.',
+    newsText: 'One email a week. No ads, unsubscribe any time.',
+    emailLabel: 'Your email address', subscribe: 'Subscribe',
+    aboutEyebrow: 'ABOUT', aboutA: 'orbis + bene: a ', aboutB: 'good', aboutC: ' cycle.',
+    about1: 'Orbenio comes from the Latin “orbis” (cycle, world) and “bene” (good). We share knowledge that is genuinely useful, and earn both material and personal reward in return. A cycle of good.',
+    about2: 'The eye in our logo looks at every topic with the same question: “Why is it like this?” We try to tell even familiar stories from a different angle.',
+    slogan: 'Learn something new every day.', slogan2: 'Join us on the journey of learning.',
+    accounts: 'Accounts', site: 'Site',
+    didYouKnow: 'DID YOU KNOW?',
+    videoOf: 'THE VIDEO', watchVideo: 'Watch the video →',
+    share: 'Share:', copyLink: 'Copy link', copied: 'Copied',
+    sources: 'Sources', readMore: 'Read next',
+    nextWeek: 'Get next week’s article ',
+    metaDesc: 'Orbenio: a new article every week on architecture, history and cities. Learn something new every day.',
+  },
+  es: {
+    htmlLang: 'es',
+    nav: { blog: 'Blog', videos: 'Vídeos', about: 'Sobre nosotros', contact: 'Contacto' },
+    join: 'Únete al boletín',
+    eyebrow: 'UN ARTÍCULO NUEVO CADA SEMANA',
+    heroA: 'Aprende ', heroB: 'algo nuevo', heroC: ' cada día.',
+    heroText: 'Arquitectura, historia, ciudades y las preguntas de “¿por qué es así?” detrás de la vida cotidiana. Los vídeos cortos despiertan la curiosidad; los artículos semanales la profundizan.',
+    readPosts: 'Leer los artículos', watch: 'Ver los vídeos',
+    thisWeek: 'EL ARTÍCULO DE LA SEMANA', readPost: 'Leer el artículo →',
+    blogTitle: 'Blog', blogSub: 'Un tema por semana, claro y con fuentes.', allPosts: 'Todos los artículos',
+    minRead: 'MIN DE LECTURA', minReadLong: 'min de lectura',
+    soon: 'Aquí llegan artículos nuevos cada semana.',
+    videosA: 'Primero mira, ', videosB: 'luego', videosC: ' lee.',
+    videosText: 'Vídeos cortos cada día y un vídeo largo en YouTube cada semana. En turco, inglés y español.',
+    newsA: 'Recibe el artículo semanal ', newsB: 'en tu correo', newsC: '.',
+    newsText: 'Un correo a la semana. Sin anuncios, te das de baja cuando quieras.',
+    emailLabel: 'Tu correo electrónico', subscribe: 'Suscribirme',
+    aboutEyebrow: 'SOBRE NOSOTROS', aboutA: 'orbis + bene: un ciclo ', aboutB: 'del bien', aboutC: '.',
+    about1: 'Orbenio viene del latín “orbis” (ciclo, mundo) y “bene” (bien). Compartimos conocimiento realmente útil y, a cambio, ganamos beneficio material y personal. Un ciclo del bien.',
+    about2: 'El ojo de nuestro logo mira cada tema con la misma pregunta: “¿Por qué es así?” Intentamos contar incluso las historias conocidas desde otro ángulo.',
+    slogan: 'Aprende algo nuevo cada día.', slogan2: 'Únete a nuestro viaje de aprendizaje.',
+    accounts: 'Cuentas', site: 'Sitio',
+    didYouKnow: '¿SABÍAS QUE…?',
+    videoOf: 'EL VÍDEO', watchVideo: 'Ver el vídeo →',
+    share: 'Compartir:', copyLink: 'Copiar enlace', copied: 'Copiado',
+    sources: 'Fuentes', readMore: 'Sigue leyendo',
+    nextWeek: 'Recibe el artículo de la próxima semana ',
+    metaDesc: 'Orbenio: un artículo nuevo cada semana sobre arquitectura, historia y ciudades. Aprende algo nuevo cada día.',
+  },
+} as const;
+
+export const colors = { sari: '#FFE135', mavi: '#4CC9FF', pembe: '#FF7AC0', lavanta: '#B79BFF' };
+
+export function formatDate(d: Date, lang: Lang) {
+  const loc = { tr: 'tr-TR', en: 'en-GB', es: 'es-ES' }[lang];
+  return d.toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' });
+}
+
+// Başlıktaki vurgu kelimesini turuncu yapmak için parçalar
+export function splitAccent(text: string, accent?: string) {
+  if (!accent || !text.includes(accent)) return [text, '', ''];
+  const i = text.indexOf(accent);
+  return [text.slice(0, i), accent, text.slice(i + accent.length)];
+}

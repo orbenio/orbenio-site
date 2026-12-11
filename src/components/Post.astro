@@ -1,0 +1,70 @@
+---
+import { render, getCollection } from 'astro:content';
+import Layout from './Layout.astro';
+import PostCard from './PostCard.astro';
+import Newsletter from './Newsletter.astro';
+import Accent from './Accent.astro';
+import { t, langs, prefix, colors, formatDate, social, type Lang } from '../i18n';
+import { postsFor, slugOf } from '../posts';
+const { post, lang } = Astro.props as { post: any; lang: Lang };
+const s = t[lang];
+const d = post.data;
+const { Content } = await render(post);
+// Diğer dillerdeki karşılıkları
+const all = await getCollection('blog', ({ data }) => data.key === d.key && !data.draft);
+const alternates: Partial<Record<Lang, string>> = {};
+for (const l of langs) {
+  const m = all.find((x) => x.id.startsWith(`${l}/`));
+  alternates[l] = m ? `${prefix(l)}/blog/${slugOf(m.id)}/` : `${prefix(l)}/blog/`;
+}
+const related = (await postsFor(lang)).filter((x) => x.id !== post.id).slice(0, 3);
+const url = new URL(Astro.url.pathname, Astro.site).toString();
+const wa = `https://wa.me/?text=${encodeURIComponent(d.title + ' ' + url)}`;
+const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${encodeURIComponent(url)}`;
+---
+<Layout lang={lang} title={d.title} description={d.summary} alternates={alternates} active="blog">
+  <article>
+    <div class="read" style="padding-top: 64px">
+      <p style="margin: 0; font-size: 15px; font-weight: 700"><a href={`${prefix(lang)}/blog/`}>{s.blogTitle}</a> / {d.category}</p>
+      <h1 class="h art-h" style="margin-top: 24px; font-size: 54px; line-height: 1.08"><Accent text={d.title} accent={d.accent} /></h1>
+      <p style="margin: 22px 0 0; font-size: 21px; line-height: 1.5">{d.summary}</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; padding: 18px 0; border-top: 1px solid #E6ECE9; border-bottom: 1px solid #E6ECE9; font-size: 15px; font-weight: 700">
+        <span>Orbenio</span><time datetime={d.date.toISOString()}>{formatDate(d.date, lang)}</time><span>{d.minutes} {s.minReadLong}</span>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top: 48px">
+      <div style={`background: ${colors[d.color as keyof typeof colors]}; border-radius: 28px; padding: clamp(32px, 6vw, 72px); min-height: 280px; display: flex; align-items: flex-end`}>
+        <p class="h" style="font-size: clamp(32px, 5vw, 64px); line-height: 1.05; max-width: 900px"><Accent text={d.cover} accent={d.accent} /></p>
+      </div>
+    </div>
+    <div class="read prose" style={`margin-top: 56px; --dyk: "${s.didYouKnow}"`}>
+      <Content />
+      {d.video && (
+        <div style="margin-top: 48px; background: #0E4A36; color: #fff; border-radius: 24px; padding: 32px">
+          <p class="eyebrow" style="font-size: 14px">{s.videoOf}</p>
+          <a href={d.video} rel="noopener" style="display: inline-block; margin-top: 18px; padding: 14px 22px; background: #fff; color: #0E4A36; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none">{s.watchVideo}</a>
+        </div>
+      )}
+      {d.sources.length > 0 && (
+        <div style="margin-top: 44px; font-size: 16px; line-height: 1.6">
+          <p style="margin: 0 0 8px; font-weight: 700">{s.sources}</p>
+          <ul style="margin: 0; padding-left: 20px">{d.sources.map((src: any) => <li>{src.url ? <a href={src.url} rel="noopener">{src.name}</a> : src.name}</li>)}</ul>
+        </div>
+      )}
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 40px; font-size: 15px; font-weight: 700">
+        <span>{s.share}</span>
+        <a href={wa} rel="noopener" style="padding: 10px 16px; border: 1.5px solid #0E4A36; border-radius: 999px; text-decoration: none">WhatsApp</a>
+        <a href={x} rel="noopener" style="padding: 10px 16px; border: 1.5px solid #0E4A36; border-radius: 999px; text-decoration: none">X</a>
+        <button type="button" data-copy data-done={s.copied} style="padding: 10px 16px; border: 1.5px solid #0E4A36; border-radius: 999px; background: #fff; color: #0E4A36; font: inherit; font-weight: 700; cursor: pointer">{s.copyLink}</button>
+      </div>
+    </div>
+  </article>
+  <section class="wrap" style="padding-top: 80px"><Newsletter lang={lang} next /></section>
+  {related.length > 0 && (
+    <section class="wrap" style="padding-top: 80px">
+      <h2 class="h" style="font-size: 34px">{s.readMore}</h2>
+      <div class="grid" style="margin-top: 32px">{related.map((r) => <PostCard post={r} lang={lang} bg="#F5F7F6" />)}</div>
+    </section>
+  )}
+  <div style="height: 88px"></div>
+</Layout>

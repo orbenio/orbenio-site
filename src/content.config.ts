@@ -1,0 +1,27 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+// Her yazı: src/content/blog/<dil>/<adres>.md  (dil: tr, en, es)
+const blog = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(),
+    summary: z.string(),
+    date: z.coerce.date(),
+    category: z.string(),
+    minutes: z.number(),
+    // Kartta görünen kısa başlık ve turuncu kelime(ler)
+    cover: z.string(),
+    accent: z.string().optional(),
+    // Kart rengi: sari | mavi | pembe | lavanta
+    color: z.enum(['sari', 'mavi', 'pembe', 'lavanta']).default('sari'),
+    // Aynı yazının diğer dillerdeki karşılığını bulmak için ortak anahtar
+    key: z.string(),
+    video: z.string().optional(),
+    sources: z.array(z.object({ name: z.string(), url: z.string().optional() })).default([]),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { blog };
