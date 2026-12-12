@@ -69,13 +69,22 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     </div>
   </footer>
   <script>
-    // Bülten: şimdilik abonelik isteği studio@ adresine e-postayla gelir.
+    // Bülten: abonelik Kit'e gider (dile göre ayrı form). Onay e-postası Kit'ten gelir.
     document.querySelectorAll<HTMLFormElement>('.newsletter-form').forEach((f) => {
-      f.addEventListener('submit', (e) => {
+      f.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const email = (f.querySelector('input') as HTMLInputElement).value;
-        const to = f.dataset.to, subject = encodeURIComponent(f.dataset.subject || 'Bülten');
-        location.href = `mailto:${to}?subject=${subject}&body=${encodeURIComponent(email)}`;
+        const msg = f.querySelector('.news-msg') as HTMLElement;
+        const btn = f.querySelector('button') as HTMLButtonElement;
+        btn.disabled = true;
+        try {
+          const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+          if (!r.ok) throw new Error(String(r.status));
+          msg.textContent = f.dataset.ok || 'OK';
+          f.reset();
+        } catch {
+          // Tarayıcı isteği engellerse formu Kit'in sayfasında yeni sekmede gönder
+          try { f.submit(); msg.textContent = f.dataset.ok || 'OK'; } catch { msg.textContent = f.dataset.err || 'Error'; }
+        } finally { btn.disabled = false; }
       });
     });
     document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => {
