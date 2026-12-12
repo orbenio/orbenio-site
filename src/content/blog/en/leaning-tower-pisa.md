@@ -1,7 +1,7 @@
 ---
 title: "How has the Leaning Tower of Pisa stayed up for centuries?"
 summary: "The tower started leaning before its third floor was done. What saved it was a very long break in construction."
-date: 2026-12-12T08:00:00+03:00
+date: 2026-12-17T09:00:00+03:00
 category: "Architectural history"
 minutes: 4
 cover: "Why doesn’t the Tower of Pisa fall?"

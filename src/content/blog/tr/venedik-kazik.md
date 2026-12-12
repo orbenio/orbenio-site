@@ -1,7 +1,7 @@
 ---
 title: "Venedik suyun üstünde değil, bir ormanın üstünde duruyor"
 summary: "Venedik'in sarayları ve kiliseleri, çamura çakılmış milyonlarca ahşap kazığın üstünde. Peki bu ahşap neden çürümüyor?"
-date: 2026-12-12T08:30:00+03:00
+date: 2026-12-19T09:00:00+03:00
 category: "Şehirler"
 minutes: 4
 cover: "Venedik bir ormanın üstünde"

@@ -1,7 +1,7 @@
 ---
 title: "¿Por qué las ventanas de los aviones no son cuadradas?"
 summary: "En 1954, dos aviones de pasajeros a reacción se partieron en pleno vuelo. El culpable fue la esquina de una ventana."
-date: 2026-12-12T09:00:00+03:00
+date: 2026-12-16T09:00:00+03:00
 category: "Curiosidades"
 minutes: 4
 cover: "¿Por qué las ventanas de los aviones no son cuadradas?"

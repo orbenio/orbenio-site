@@ -1,7 +1,7 @@
 ---
 title: "The city behind a basement wall: Derinkuyu"
 summary: "In the 1960s, a homeowner knocked down a wall in his basement. Behind it was an underground city that could hide thousands of people."
-date: 2026-12-12T09:30:00+03:00
+date: 2026-12-15T09:00:00+03:00
 category: "Architectural history"
 minutes: 4
 cover: "The city under a basement"

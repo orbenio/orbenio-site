@@ -1,7 +1,7 @@
 ---
 title: "La Torre Eiffel iba a desmontarse a los 20 años"
 summary: "El símbolo de París era una estructura temporal construida para una feria. No la salvó su belleza, sino una antena."
-date: 2026-12-12T10:00:00+03:00
+date: 2026-12-14T09:00:00+03:00
 category: "Historia de la arquitectura"
 minutes: 4
 cover: "La Torre Eiffel iba a ser temporal"

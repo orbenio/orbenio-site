@@ -1,7 +1,7 @@
 ---
 title: "Why are luxury stores so empty?"
 summary: "Huge stores on the most expensive streets display almost nothing. It is not waste. It is design."
-date: 2026-12-12T07:00:00+03:00
+date: 2026-12-20T09:00:00+03:00
 category: "Interiors"
 minutes: 4
 cover: "Why are luxury stores so empty?"

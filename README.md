@@ -40,3 +40,7 @@ npm run dev
 ## Günün sorusu (oyun)
 
 Sorular `src/data/questions.ts` içinde. Her gün sıradaki soru gelir (1. soru: `START_DATE`). Yeni soruları listenin sonuna ekle. Seri ve puan ziyaretçinin tarayıcısında saklanır.
+
+## Günlük yayın
+
+Tarihi gelmemiş yazılar sitede görünmez. Site her sabah 09:00'da (İstanbul) GitHub Actions ile yeniden kurulur, o günün yazısı yayına girer. Yeni yazıya ileri bir tarih vermek yeterli.

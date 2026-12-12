@@ -1,7 +1,7 @@
 ---
 title: "La ciudad detrás de un sótano: Derinkuyu"
 summary: "En los años 60, un vecino derribó una pared de su sótano. Detrás apareció una ciudad subterránea capaz de esconder a miles de personas."
-date: 2026-12-12T09:30:00+03:00
+date: 2026-12-15T09:00:00+03:00
 category: "Historia de la arquitectura"
 minutes: 4
 cover: "La ciudad bajo un sótano"

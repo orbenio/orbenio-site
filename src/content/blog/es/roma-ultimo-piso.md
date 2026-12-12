@@ -1,7 +1,7 @@
 ---
 title: "En la antigua Roma, el último piso era el más barato."
 summary: "Hoy los pisos más caros están arriba. En la antigua Roma era al revés. ¿Por qué?"
-date: 2026-12-12T12:00:00+03:00
+date: 2026-12-12T09:00:00+03:00
 category: "Historia de la arquitectura"
 minutes: 4
 cover: "En Roma, el último piso era el más barato."

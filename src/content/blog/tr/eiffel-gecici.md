@@ -1,7 +1,7 @@
 ---
 title: "Eiffel Kulesi 20 yıl sonra yıkılacaktı"
 summary: "Paris'in simgesi, bir fuar için kurulan geçici bir yapıydı. Onu kurtaran şey güzelliği değil, bir anten oldu."
-date: 2026-12-12T10:00:00+03:00
+date: 2026-12-14T09:00:00+03:00
 category: "Mimarlık tarihi"
 minutes: 4
 cover: "Eiffel Kulesi geçici olacaktı"

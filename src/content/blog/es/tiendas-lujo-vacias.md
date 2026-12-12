@@ -1,7 +1,7 @@
 ---
 title: "¿Por qué las tiendas de lujo están tan vacías?"
 summary: "Las tiendas enormes de las calles más caras apenas exponen productos. No es un desperdicio: es diseño."
-date: 2026-12-12T07:00:00+03:00
+date: 2026-12-20T09:00:00+03:00
 category: "Interiores"
 minutes: 4
 cover: "¿Por qué las tiendas de lujo están vacías?"

@@ -1,7 +1,7 @@
 ---
 title: "Londra'nın sahte evleri: Leinster Gardens 23–24"
 summary: "Şık bir sokakta, komşularından farksız iki ev. Kapıyı çalsan kimse açmaz, çünkü arkalarında ev yok."
-date: 2026-12-12T11:00:00+03:00
+date: 2026-12-13T09:00:00+03:00
 category: "Şehirler"
 minutes: 4
 cover: "Londra'nın sahte evleri"

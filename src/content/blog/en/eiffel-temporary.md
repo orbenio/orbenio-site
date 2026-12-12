@@ -1,7 +1,7 @@
 ---
 title: "The Eiffel Tower was meant to come down after 20 years"
 summary: "Paris's symbol was a temporary structure built for a fair. What saved it was not its beauty, but an antenna."
-date: 2026-12-12T10:00:00+03:00
+date: 2026-12-14T09:00:00+03:00
 category: "Architectural history"
 minutes: 4
 cover: "The Eiffel Tower was meant to be temporary"

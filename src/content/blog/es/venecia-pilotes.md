@@ -1,7 +1,7 @@
 ---
 title: "Venecia no se apoya en el agua, sino en un bosque"
 summary: "Los palacios e iglesias de Venecia descansan sobre incontables pilotes de madera clavados en el fango. ¿Por qué no se pudre la madera?"
-date: 2026-12-12T08:30:00+03:00
+date: 2026-12-19T09:00:00+03:00
 category: "Ciudades"
 minutes: 4
 cover: "Venecia se apoya en un bosque"

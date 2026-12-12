@@ -1,7 +1,7 @@
 ---
 title: "Las casas falsas de Londres: Leinster Gardens 23–24"
 summary: "En una calle elegante, dos casas idénticas a sus vecinas. Si llamas a la puerta, nadie abre: detrás no hay casa."
-date: 2026-12-12T11:00:00+03:00
+date: 2026-12-13T09:00:00+03:00
 category: "Ciudades"
 minutes: 4
 cover: "Las casas falsas de Londres"

@@ -1,7 +1,7 @@
 ---
 title: "Why do houses in Japan lose value so fast?"
 summary: "In many countries an old house is valuable. In Japan, the building itself can be considered almost worthless within a few decades."
-date: 2026-12-12T09:00:00+03:00
+date: 2026-12-18T09:00:00+03:00
 category: "Interiors"
 minutes: 4
 cover: "Why do Japanese houses lose value?"

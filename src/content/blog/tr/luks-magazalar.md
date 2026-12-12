@@ -1,7 +1,7 @@
 ---
 title: "Lüks mağazalar neden bu kadar boş?"
 summary: "Pahalı caddelerdeki dev mağazalarda neredeyse hiç ürün yok. Bu bir israf değil, bilinçli bir tasarım."
-date: 2026-12-12T07:00:00+03:00
+date: 2026-12-20T09:00:00+03:00
 category: "İç mekân"
 minutes: 4
 cover: "Lüks mağazalar neden bomboş?"

@@ -1,7 +1,7 @@
 ---
 title: "Why aren’t plane windows square?"
 summary: "In 1954, two jet airliners broke up in mid-air. The culprit was the corner of a window."
-date: 2026-12-12T09:00:00+03:00
+date: 2026-12-16T09:00:00+03:00
 category: "Interesting facts"
 minutes: 4
 cover: "Why aren’t plane windows square?"

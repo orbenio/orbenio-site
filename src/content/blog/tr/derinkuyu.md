@@ -1,7 +1,7 @@
 ---
 title: "Bir duvarın arkasından çıkan şehir: Derinkuyu"
 summary: "1960'larda bir ev sahibi bodrumundaki duvarı yıktı. Arkasından binlerce kişiyi saklayabilen bir yeraltı şehri çıktı."
-date: 2026-12-12T09:30:00+03:00
+date: 2026-12-15T09:00:00+03:00
 category: "Mimarlık tarihi"
 minutes: 4
 cover: "Bodrumdan çıkan şehir"

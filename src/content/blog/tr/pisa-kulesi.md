@@ -1,7 +1,7 @@
 ---
 title: "Pisa Kulesi yüzyıllardır nasıl ayakta?"
 summary: "Kule daha üçüncü katta eğilmeye başladı. Onu kurtaran şey, inşaata verilen uzun bir ara oldu."
-date: 2026-12-12T08:00:00+03:00
+date: 2026-12-17T09:00:00+03:00
 category: "Mimarlık tarihi"
 minutes: 4
 cover: "Pisa Kulesi neden yıkılmıyor?"

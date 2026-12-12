@@ -1,7 +1,7 @@
 ---
 title: "How to make a small room look bigger: 7 interior designer tricks"
 summary: "No knocking down walls, no extra square metres. Once you know how the eye measures space, a small room opens up."
-date: 2026-12-12T08:00:00+03:00
+date: 2026-12-21T09:00:00+03:00
 category: "Interiors"
 minutes: 5
 cover: "Can a small room look big?"
