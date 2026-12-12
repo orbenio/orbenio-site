@@ -44,3 +44,11 @@ Sorular `src/data/questions.ts` içinde. Her soru `post` alanıyla bir yazıya b
 ## Günlük yayın
 
 Tarihi gelmemiş yazılar sitede görünmez. Site her sabah 09:00'da (İstanbul) GitHub Actions ile yeniden kurulur, o günün yazısı yayına girer. Yeni yazıya ileri bir tarih vermek yeterli.
+
+## Bülten (Kit)
+
+Sitedeki formda okur günlük ya da haftalık seçer; her dil için iki ayrı Kit formu var (`src/i18n.ts` → `kitForms`).
+Her sabah 09:00'daki zamanlanmış yayından sonra `scripts/newsletter.mjs` çalışır:
+- Günlük: o gün yayına giren `kind: bilgi` yazısı günlük abonelere gider.
+- Haftalık (pazar): son 7 günün yazıları özet olarak gider.
+Bunun için GitHub deposunda `KIT_API_KEY` adlı bir Actions secret'ı (Kit → Settings → Developer → V4 API key) tanımlı olmalı. Yoksa bülten adımı sessizce atlanır.

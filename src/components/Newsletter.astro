@@ -3,13 +3,20 @@ import { t, kitForms, type Lang } from '../i18n';
 const { lang, next = false } = Astro.props as { lang: Lang; next?: boolean };
 const s = t[lang];
 const id = `eposta-${Math.random().toString(36).slice(2, 7)}`;
+const daily = `https://app.kit.com/forms/${kitForms.daily[lang]}/subscriptions`;
+const weekly = `https://app.kit.com/forms/${kitForms.weekly[lang]}/subscriptions`;
 ---
 <div class="news" id="bulten">
   <div style="flex: 1 1 420px; min-width: 0">
     <h2 class="h h2-big" style="font-size: 44px; line-height: 1.1">{next ? s.nextWeek : s.newsA}<span class="acc">{s.newsB}</span>{s.newsC}</h2>
     <p style="margin: 18px 0 0; font-size: 19px; line-height: 1.5">{s.newsText}</p>
   </div>
-  <form class="newsletter-form" action={`https://app.kit.com/forms/${kitForms[lang]}/subscriptions`} method="post" target="_blank" data-ok={s.newsOk} data-err={s.newsErr}>
+  <form class="newsletter-form" action={daily} method="post" target="_blank" data-daily={daily} data-weekly={weekly} data-ok={s.newsOk} data-err={s.newsErr}>
+    <fieldset class="freq">
+      <legend>{s.freqLabel}</legend>
+      <label><input type="radio" name={`freq-${id}`} value="daily" checked /> <span><b>{s.freqDaily}</b><small>{s.freqDailyHint}</small></span></label>
+      <label><input type="radio" name={`freq-${id}`} value="weekly" /> <span><b>{s.freqWeekly}</b><small>{s.freqWeeklyHint}</small></span></label>
+    </fieldset>
     <label for={id}>{s.emailLabel}</label>
     <div class="row">
       <input id={id} name="email_address" type="email" required placeholder={s.emailPh} autocomplete="email" />

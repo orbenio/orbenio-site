@@ -13,8 +13,11 @@ export const social = {
   email: 'studio@orbenio.agency',
 };
 
-// Kit (bülten) form numaraları, dile göre
-export const kitForms = { tr: '10322109', en: '10322113', es: '10322114' };
+// Kit (bülten) form numaraları: haftalık ve günlük, dile göre
+export const kitForms = {
+  weekly: { tr: '10322109', en: '10322113', es: '10322114' },
+  daily: { tr: '10323506', en: '10323511', es: '10323509' },
+};
 
 export const handles = { tr: '@orbenio.tr', en: '@orbenio.studio', es: '@orbenio.es' };
 
@@ -23,6 +26,7 @@ export const prefix = (lang: Lang) => (lang === 'tr' ? '' : `/${lang}`);
 export const t = {
   tr: {
     htmlLang: 'tr',
+    freqLabel: 'Ne sıklıkla?', freqDaily: 'Günlük', freqDailyHint: 'Her sabah 09:00’da günün yazısı', freqWeekly: 'Haftalık', freqWeeklyHint: 'Pazar sabahı haftanın özeti',
     photo: 'Fotoğraf', inlineCta: 'Bu tür bilgilerin her hafta e‑postana gelmesini ister misin?', inlineBtn: 'Bültene katıl',
     emailPh: 'ornek@mail.com',
     newsOk: 'Neredeyse tamam! E-postana gelen onay linkine tıkla.',
@@ -40,8 +44,8 @@ export const t = {
     soon: 'Her sabah yeni bir yazı burada.',
     videosA: 'Önce izle, ', videosB: 'sonra', videosC: ' oku.',
     videosText: 'Her gün kısa videolar, her hafta uzun bir YouTube videosu. Türkçe, İngilizce ve İspanyolca.',
-    newsA: 'Haftanın yazısı ', newsB: 'e‑postana', newsC: ' gelsin.',
-    newsText: 'Haftada bir e-posta. Reklam yok, istediğin an ayrılırsın.',
+    newsA: 'Yeni yazılar ', newsB: 'e‑postana', newsC: ' gelsin.',
+    newsText: 'Günlük ya da haftalık, sen seç. Reklam yok, istediğin an ayrılırsın.',
     emailLabel: 'E-posta adresin', subscribe: 'Abone ol',
     aboutEyebrow: 'HAKKIMIZDA', aboutA: 'orbis + bene: ', aboutB: 'iyilik', aboutC: ' döngüsü.',
     about1: 'Orbenio adını Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden alır. İnsanlara gerçekten işine yarayacak bilgiyi vermek; karşılığında hem maddi hem manevi fayda kazanmak. Bir iyilik döngüsü.',
@@ -52,11 +56,12 @@ export const t = {
     videoOf: 'BU YAZININ VİDEOSU', watchVideo: 'Videoyu izle →',
     share: 'Paylaş:', copyLink: 'Bağlantıyı kopyala', copied: 'Kopyalandı',
     sources: 'Kaynaklar', readMore: 'Bunları da oku',
-    nextWeek: 'Gelecek haftanın yazısı ',
+    nextWeek: 'Yeni yazılar ',
     metaDesc: 'Orbenio: mimarlık, tarih ve şehirler hakkında her gün yeni bir yazı. Her gün yeni bir şey öğren.',
   },
   en: {
     htmlLang: 'en',
+    freqLabel: 'How often?', freqDaily: 'Daily', freqDailyHint: 'Today’s article every morning at 9:00 (Istanbul)', freqWeekly: 'Weekly', freqWeeklyHint: 'The week in review on Sunday morning',
     photo: 'Photo', inlineCta: 'Want facts like this in your inbox every week?', inlineBtn: 'Join the newsletter',
     emailPh: 'you@email.com',
     newsOk: 'Almost there! Click the confirmation link we just emailed you.',
@@ -74,8 +79,8 @@ export const t = {
     soon: 'A new article lands here every morning.',
     videosA: 'Watch first, ', videosB: 'then', videosC: ' read.',
     videosText: 'Short videos every day, one long YouTube video every week. In Turkish, English and Spanish.',
-    newsA: 'Get the weekly article ', newsB: 'in your inbox', newsC: '.',
-    newsText: 'One email a week. No ads, unsubscribe any time.',
+    newsA: 'Get new articles ', newsB: 'in your inbox', newsC: '.',
+    newsText: 'Daily or weekly, your choice. No ads, unsubscribe any time.',
     emailLabel: 'Your email address', subscribe: 'Subscribe',
     aboutEyebrow: 'ABOUT', aboutA: 'orbis + bene: a ', aboutB: 'good', aboutC: ' cycle.',
     about1: 'Orbenio comes from the Latin “orbis” (cycle, world) and “bene” (good). We share knowledge that is genuinely useful, and earn both material and personal reward in return. A cycle of good.',
@@ -86,11 +91,12 @@ export const t = {
     videoOf: 'THE VIDEO', watchVideo: 'Watch the video →',
     share: 'Share:', copyLink: 'Copy link', copied: 'Copied',
     sources: 'Sources', readMore: 'Read next',
-    nextWeek: 'Get next week’s article ',
+    nextWeek: 'Get new articles ',
     metaDesc: 'Orbenio: a new article every day on architecture, history and cities. Learn something new every day.',
   },
   es: {
     htmlLang: 'es',
+    freqLabel: '¿Con qué frecuencia?', freqDaily: 'Diario', freqDailyHint: 'El artículo del día cada mañana a las 9:00 (Estambul)', freqWeekly: 'Semanal', freqWeeklyHint: 'El resumen de la semana el domingo por la mañana',
     photo: 'Foto', inlineCta: '¿Quieres datos como este en tu correo cada semana?', inlineBtn: 'Únete al boletín',
     emailPh: 'tu@correo.com',
     newsOk: '¡Casi listo! Haz clic en el enlace de confirmación que te hemos enviado.',
@@ -108,8 +114,8 @@ export const t = {
     soon: 'Cada mañana llega aquí un artículo nuevo.',
     videosA: 'Primero mira, ', videosB: 'luego', videosC: ' lee.',
     videosText: 'Vídeos cortos cada día y un vídeo largo en YouTube cada semana. En turco, inglés y español.',
-    newsA: 'Recibe el artículo semanal ', newsB: 'en tu correo', newsC: '.',
-    newsText: 'Un correo a la semana. Sin anuncios, te das de baja cuando quieras.',
+    newsA: 'Recibe los artículos nuevos ', newsB: 'en tu correo', newsC: '.',
+    newsText: 'Diario o semanal, tú eliges. Sin anuncios, te das de baja cuando quieras.',
     emailLabel: 'Tu correo electrónico', subscribe: 'Suscribirme',
     aboutEyebrow: 'SOBRE NOSOTROS', aboutA: 'orbis + bene: un ciclo ', aboutB: 'del bien', aboutC: '.',
     about1: 'Orbenio viene del latín “orbis” (ciclo, mundo) y “bene” (bien). Compartimos conocimiento realmente útil y, a cambio, ganamos beneficio material y personal. Un ciclo del bien.',
@@ -120,7 +126,7 @@ export const t = {
     videoOf: 'EL VÍDEO', watchVideo: 'Ver el vídeo →',
     share: 'Compartir:', copyLink: 'Copiar enlace', copied: 'Copiado',
     sources: 'Fuentes', readMore: 'Sigue leyendo',
-    nextWeek: 'Recibe el artículo de la próxima semana ',
+    nextWeek: 'Recibe los artículos nuevos ',
     metaDesc: 'Orbenio: un artículo nuevo cada día sobre arquitectura, historia y ciudades. Aprende algo nuevo cada día.',
   },
 } as const;

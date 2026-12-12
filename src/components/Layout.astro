@@ -74,10 +74,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       f.addEventListener('submit', async (e) => {
         e.preventDefault();
         const msg = f.querySelector('.news-msg') as HTMLElement;
-        const btn = f.querySelector('button') as HTMLButtonElement;
+        const btn = f.querySelector('button[type=submit]') as HTMLButtonElement;
+        const freq = (f.querySelector('input[type=radio]:checked') as HTMLInputElement | null)?.value;
+        f.action = (freq === 'weekly' ? f.dataset.weekly : f.dataset.daily) || f.action;
         btn.disabled = true;
         try {
-          const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+          const r = await fetch(f.action, { method: 'POST', body: (() => { const fd = new FormData(f); [...fd.keys()].filter((k) => k.startsWith('freq-')).forEach((k) => fd.delete(k)); return fd; })(), headers: { Accept: 'application/json' } });
           if (!r.ok) throw new Error(String(r.status));
           msg.textContent = f.dataset.ok || 'OK';
           f.reset();
