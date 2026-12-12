@@ -1,13 +1,14 @@
 ---
 title: "How to make a small room look bigger: 7 interior designer tricks"
 summary: "No knocking down walls, no extra square metres. Once you know how the eye measures space, a small room opens up."
-date: 2026-12-21T09:00:00+03:00
+date: 2026-12-12T09:47:00+03:00
 category: "Interiors"
 minutes: 5
 cover: "Can a small room look big?"
 accent: "big?"
 color: pembe
 key: kucuk-oda
+kind: video
 ---
 
 How big a room looks doesn't depend only on its floor area. The eye "measures" a space by looking at light, lines, empty space and repetition. Interior designers play with that perception. Here are seven ways to do it without knocking down a single wall.

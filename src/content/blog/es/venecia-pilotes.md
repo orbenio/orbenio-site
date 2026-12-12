@@ -1,13 +1,14 @@
 ---
 title: "Venecia no se apoya en el agua, sino en un bosque"
 summary: "Los palacios e iglesias de Venecia descansan sobre incontables pilotes de madera clavados en el fango. ¿Por qué no se pudre la madera?"
-date: 2026-12-19T09:00:00+03:00
+date: 2026-12-15T09:00:00+03:00
 category: "Ciudades"
 minutes: 4
 cover: "Venecia se apoya en un bosque"
 accent: "bosque"
 color: mavi
 key: venedik-kazik
+kind: bilgi
 sources:
   - name: "Pagella vd. (2025), Traditional wooden foundation piles in Amsterdam and Venice, Wood Material Science & Engineering"
     url: https://repository.tudelft.nl/file/File_a5ecfdac-472d-415d-ab48-3ed48f3a2c64

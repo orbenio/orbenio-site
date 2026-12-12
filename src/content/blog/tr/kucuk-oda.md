@@ -1,13 +1,14 @@
 ---
 title: "Küçük bir oda nasıl büyük görünür? 7 iç mimar hilesi"
 summary: "Duvar yıkmadan, metrekare eklemeden. Gözün mekânı nasıl ölçtüğünü bilirsen, küçük oda ferahlar."
-date: 2026-12-21T09:00:00+03:00
+date: 2026-12-12T09:47:00+03:00
 category: "İç mekân"
 minutes: 5
 cover: "Küçük oda büyük görünür mü?"
 accent: "büyük"
 color: pembe
 key: kucuk-oda
+kind: video
 ---
 
 Bir odanın ne kadar büyük göründüğü yalnızca metrekaresine bağlı değil. Göz; ışığa, çizgilere, boşluklara ve tekrarlara bakarak mekânı "ölçer". İç mimarlar da bu algıyla oynar. İşte duvar yıkmadan uygulayabileceğin yedi yöntem.

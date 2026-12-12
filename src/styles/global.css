@@ -87,3 +87,20 @@ img { max-width: 100%; }
   .art-h { font-size: 36px !important; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
+
+/* Quiz */
+.quiz { border: 2px solid var(--cizgi); border-radius: 22px; padding: 22px; background: #fff; }
+.quiz-q { margin: 0 0 14px; font-family: 'Unbounded', sans-serif; font-weight: 800; font-size: 19px; line-height: 1.3; letter-spacing: -0.01em; }
+.quiz-opts { display: flex; flex-direction: column; gap: 10px; }
+.quiz-opts button { text-align: left; padding: 14px 18px; border: 2px solid var(--yesil); border-radius: 14px; background: #fff; color: var(--yesil); font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; transition: background .3s ease-in-out; }
+.quiz-opts button:hover:not(:disabled) { background: var(--gri); }
+.quiz-opts button:disabled { cursor: default; }
+.quiz-opts .is-right { background: var(--yesil); color: #fff; }
+.quiz-opts .is-wrong { background: var(--pembe); }
+.quiz-opts .is-dim { opacity: .5; }
+.quiz-res { margin-top: 14px; }
+.quiz-verdict { margin: 0; font-weight: 700; font-size: 18px; }
+.quiz-why { margin: 6px 0 0; font-size: 16px; line-height: 1.55; }
+.quiz-link { display: inline-block; margin-top: 10px; font-weight: 700; text-decoration: underline; text-decoration-color: var(--turuncu); text-underline-offset: 3px; }
+@media (min-width: 900px) { .game-aside { position: sticky; top: 24px; } }
+.prose .quiz p { margin: 0; }

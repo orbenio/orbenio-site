@@ -37,9 +37,9 @@ npm install
 npm run dev
 ```
 
-## Günün sorusu (oyun)
+## Bilgi oyunu
 
-Sorular `src/data/questions.ts` içinde. Her gün sıradaki soru gelir (1. soru: `START_DATE`). Yeni soruları listenin sonuna ekle. Seri ve puan ziyaretçinin tarayıcısında saklanır.
+Sorular `src/data/questions.ts` içinde. Her soru `post` alanıyla bir yazıya bağlanır ve o yazı yayına girince oyunda ve yazının altında görünür. Okur istediği kadar soru cevaplar; puan ve haftalık seri tarayıcıda saklanır. Yeni soruları listenin sonuna ekle.
 
 ## Günlük yayın
 

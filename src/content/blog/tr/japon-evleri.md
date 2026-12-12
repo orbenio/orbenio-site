@@ -1,13 +1,14 @@
 ---
 title: "Japonya'da evler neden çabuk değer kaybeder?"
 summary: "Pek çok ülkede eski ev değerlidir. Japonya'da ise bir evin binası birkaç on yılda neredeyse değersiz sayılabilir."
-date: 2026-12-18T09:00:00+03:00
+date: 2026-12-12T09:51:00+03:00
 category: "İç mekân"
 minutes: 4
 cover: "Japonya'da evler neden değer kaybeder?"
 accent: "değer kaybeder?"
 color: mavi
 key: japon-evleri
+kind: video
 image:
   src: https://upload.wikimedia.org/wikipedia/commons/a/ab/Japanese_room_with_tatami_mats.jpg
   alt: "Tatami hasırlı ve shoji kapılı geleneksel Japon odası"

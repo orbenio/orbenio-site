@@ -1,13 +1,14 @@
 ---
 title: "Cómo hacer que una habitación pequeña parezca grande: 7 trucos de interiorista"
 summary: "Sin tirar paredes ni sumar metros. Si sabes cómo mide el ojo el espacio, una habitación pequeña se abre."
-date: 2026-12-21T09:00:00+03:00
+date: 2026-12-12T09:47:00+03:00
 category: "Interiores"
 minutes: 5
 cover: "¿Puede una habitación pequeña parecer grande?"
 accent: "grande?"
 color: pembe
 key: kucuk-oda
+kind: video
 ---
 
 Lo grande que parece una habitación no depende solo de sus metros cuadrados. El ojo «mide» un espacio mirando la luz, las líneas, el vacío y las repeticiones. Los interioristas juegan con esa percepción. Aquí tienes siete formas de hacerlo sin tirar ni una pared.

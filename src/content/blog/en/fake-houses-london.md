@@ -1,13 +1,14 @@
 ---
 title: "London's fake houses: 23–24 Leinster Gardens"
 summary: "On an elegant street, two houses look just like their neighbours. Knock on the door and no one answers, because there is no house behind it."
-date: 2026-12-13T09:00:00+03:00
+date: 2026-12-12T09:57:00+03:00
 category: "Cities"
 minutes: 4
 cover: "London's fake houses"
 accent: "fake"
 color: pembe
 key: sahte-cepheler
+kind: video
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Leinster_Gardens_Illusion_%288619341150%29.jpg/1920px-Leinster_Gardens_Illusion_%288619341150%29.jpg
   alt: "The fake house façade at Leinster Gardens, London, with painted windows"

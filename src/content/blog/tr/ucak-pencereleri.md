@@ -1,13 +1,14 @@
 ---
 title: "Uçak pencereleri neden köşeli değil?"
 summary: "1954'te iki jet yolcu uçağı havada parçalandı. Suçlu, pencerelerin köşesiydi."
-date: 2026-12-16T09:00:00+03:00
+date: 2026-12-12T09:55:00+03:00
 category: "İlginç bilgiler"
 minutes: 4
 cover: "Uçak pencereleri neden köşeli değil?"
 accent: "köşeli değil?"
 color: mavi
 key: ucak-pencereleri
+kind: video
 image:
   src: https://upload.wikimedia.org/wikipedia/commons/0/0a/Comet4c_engines_and_windows.jpg
   alt: "Sonraki bir Comet 4C'nin oval pencereleri ve kanada gömülü motorları"

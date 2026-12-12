@@ -1,0 +1,51 @@
+---
+// Tek bir soru kartı. Durum tarayıcıda saklanır, bir soru bir kez cevaplanır.
+import { t, type Lang } from '../i18n';
+interface Props { lang: Lang; qid: string; q: string; o: string[]; a: number; why: string; postUrl?: string | null; postTitle?: string }
+const { lang, qid, q, o, a, why, postUrl, postTitle } = Astro.props;
+const g = t[lang].game;
+---
+<div class="quiz" data-qid={qid} data-a={a} data-ok={g.correct} data-no={g.wrong} data-was={g.answerWas}>
+  <p class="quiz-q">{q}</p>
+  <div class="quiz-opts">
+    {o.map((label, i) => <button type="button" data-i={i}>{label}</button>)}
+  </div>
+  <div class="quiz-res" hidden>
+    <p class="quiz-verdict"></p>
+    <p class="quiz-why" data-why={why}></p>
+    {postUrl && <a class="quiz-link" href={postUrl}>{g.readPost}</a>}
+  </div>
+</div>
+<script>
+  import { loadState, saveState, stats, todayKey } from '../game-state';
+  function paintStats() {
+    const s = stats(loadState());
+    const set = (id: string, v: string) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+    set('g-weeks', String(s.weeks)); set('g-points', String(s.points)); set('g-done', String(s.answered)); set('home-weeks', String(s.weeks));
+    const total = document.querySelectorAll('.quiz').length; set('g-total', String(total));
+  }
+  function show(el: HTMLElement, choice: number) {
+    const a = Number(el.dataset.a); const ok = choice === a;
+    el.querySelectorAll<HTMLButtonElement>('.quiz-opts button').forEach((b, i) => {
+      b.disabled = true;
+      if (i === a) b.classList.add('is-right'); else if (i === choice) b.classList.add('is-wrong'); else b.classList.add('is-dim');
+    });
+    const opts = [...el.querySelectorAll('.quiz-opts button')].map((b) => b.textContent);
+    (el.querySelector('.quiz-verdict') as HTMLElement).textContent = ok ? el.dataset.ok! : el.dataset.no!;
+    const why = el.querySelector('.quiz-why') as HTMLElement;
+    why.textContent = (ok ? '' : `${el.dataset.was} ${opts[a]}. `) + why.dataset.why;
+    (el.querySelector('.quiz-res') as HTMLElement).hidden = false;
+  }
+  const st = loadState();
+  document.querySelectorAll<HTMLElement>('.quiz').forEach((el) => {
+    const id = el.dataset.qid!;
+    if (st.answers[id]) { show(el, st.answers[id].c); return; }
+    el.querySelectorAll<HTMLButtonElement>('.quiz-opts button').forEach((b) => b.addEventListener('click', () => {
+      const s = loadState(); if (s.answers[id]) return;
+      const c = Number(b.dataset.i);
+      s.answers[id] = { c, ok: c === Number(el.dataset.a), d: todayKey() };
+      saveState(s); show(el, c); paintStats();
+    }));
+  });
+  paintStats();
+</script>

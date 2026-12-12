@@ -1,13 +1,14 @@
 ---
 title: "Londra'nın sahte evleri: Leinster Gardens 23–24"
 summary: "Şık bir sokakta, komşularından farksız iki ev. Kapıyı çalsan kimse açmaz, çünkü arkalarında ev yok."
-date: 2026-12-13T09:00:00+03:00
+date: 2026-12-12T09:57:00+03:00
 category: "Şehirler"
 minutes: 4
 cover: "Londra'nın sahte evleri"
 accent: "sahte"
 color: pembe
 key: sahte-cepheler
+kind: video
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Leinster_Gardens_Illusion_%288619341150%29.jpg/1920px-Leinster_Gardens_Illusion_%288619341150%29.jpg
   alt: "Londra Leinster Gardens'taki sahte ev cephesi; boyalı pencereler"

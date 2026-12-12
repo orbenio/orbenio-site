@@ -1,13 +1,14 @@
 ---
 title: "Lüks mağazalar neden bu kadar boş?"
 summary: "Pahalı caddelerdeki dev mağazalarda neredeyse hiç ürün yok. Bu bir israf değil, bilinçli bir tasarım."
-date: 2026-12-20T09:00:00+03:00
+date: 2026-12-12T09:49:00+03:00
 category: "İç mekân"
 minutes: 4
 cover: "Lüks mağazalar neden bomboş?"
 accent: "bomboş?"
 color: pembe
 key: luks-magazalar
+kind: video
 sources:
   - name: "Sevilla & Townsend (2016), The Space-to-Product Ratio Effect, Journal of Marketing Research"
   - name: "O'Guinn, Tanner & Maeng (2015), Turning to Space, Journal of Consumer Research 42(2)"

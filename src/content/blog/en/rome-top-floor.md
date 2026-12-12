@@ -1,13 +1,14 @@
 ---
 title: "In ancient Rome, the top floor was the cheapest."
 summary: "Today the priciest flats are at the top. In ancient Rome it was the other way round. Why?"
-date: 2026-12-12T09:00:00+03:00
+date: 2026-12-12T10:00:00+03:00
 category: "Architectural history"
 minutes: 4
 cover: "In Rome, the top floor was the cheapest."
 accent: "the cheapest"
 color: sari
 key: roma-ust-kat
+kind: video
 image:
   src: /images/roma-kolezyum.jpg
   alt: "The Colosseum in Rome at dusk"

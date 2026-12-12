@@ -72,9 +72,9 @@ const channels = [
     </a>
   </section>
   <script>
-    import { loadState, stats, todayKey } from '../game-state';
+    import { loadState, stats } from '../game-state';
     const el = document.getElementById('home-weeks');
-    if (el) el.textContent = String(stats(loadState(), todayKey()).weeks);
+    if (el) el.textContent = String(stats(loadState()).weeks);
   </script>
 
   <section id="videolar" style="background: #0E4A36; color: #fff; padding: 88px 0">

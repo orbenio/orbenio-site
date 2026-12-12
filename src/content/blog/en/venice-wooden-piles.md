@@ -1,13 +1,14 @@
 ---
 title: "Venice doesn't stand on water. It stands on a forest"
 summary: "Venice's palaces and churches rest on countless wooden piles driven into mud. So why doesn't the wood rot?"
-date: 2026-12-19T09:00:00+03:00
+date: 2026-12-15T09:00:00+03:00
 category: "Cities"
 minutes: 4
 cover: "Venice stands on a forest"
 accent: "forest"
 color: mavi
 key: venedik-kazik
+kind: bilgi
 sources:
   - name: "Pagella vd. (2025), Traditional wooden foundation piles in Amsterdam and Venice, Wood Material Science & Engineering"
     url: https://repository.tudelft.nl/file/File_a5ecfdac-472d-415d-ab48-3ed48f3a2c64

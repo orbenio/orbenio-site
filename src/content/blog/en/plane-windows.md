@@ -1,13 +1,14 @@
 ---
 title: "Why aren’t plane windows square?"
 summary: "In 1954, two jet airliners broke up in mid-air. The culprit was the corner of a window."
-date: 2026-12-16T09:00:00+03:00
+date: 2026-12-12T09:55:00+03:00
 category: "Interesting facts"
 minutes: 4
 cover: "Why aren’t plane windows square?"
 accent: "square?"
 color: mavi
 key: ucak-pencereleri
+kind: video
 image:
   src: https://upload.wikimedia.org/wikipedia/commons/0/0a/Comet4c_engines_and_windows.jpg
   alt: "The oval windows and wing-buried engines of a later Comet 4C"

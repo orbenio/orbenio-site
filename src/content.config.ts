@@ -18,6 +18,8 @@ const blog = defineCollection({
     color: z.enum(['sari', 'mavi', 'pembe', 'lavanta']).default('sari'),
     // Aynı yazının diğer dillerdeki karşılığını bulmak için ortak anahtar
     key: z.string(),
+    // video: o günün videosunun yazısı · bilgi: videodan bağımsız yazı (günlük bültende gider) · kose: köşe yazısı
+    kind: z.enum(['video', 'bilgi', 'kose']).default('bilgi'),
     video: z.string().optional(),
     sources: z.array(z.object({ name: z.string(), url: z.string().optional() })).default([]),
     // Gerçek fotoğraf (Wikimedia Commons vb.). Lisans ve fotoğrafçı mutlaka yazılmalı.

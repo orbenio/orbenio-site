@@ -1,13 +1,14 @@
 ---
 title: "Venedik suyun üstünde değil, bir ormanın üstünde duruyor"
 summary: "Venedik'in sarayları ve kiliseleri, çamura çakılmış milyonlarca ahşap kazığın üstünde. Peki bu ahşap neden çürümüyor?"
-date: 2026-12-19T09:00:00+03:00
+date: 2026-12-15T09:00:00+03:00
 category: "Şehirler"
 minutes: 4
 cover: "Venedik bir ormanın üstünde"
 accent: "ormanın"
 color: mavi
 key: venedik-kazik
+kind: bilgi
 sources:
   - name: "Pagella vd. (2025), Traditional wooden foundation piles in Amsterdam and Venice, Wood Material Science & Engineering"
     url: https://repository.tudelft.nl/file/File_a5ecfdac-472d-415d-ab48-3ed48f3a2c64

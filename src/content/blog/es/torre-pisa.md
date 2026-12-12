@@ -1,13 +1,14 @@
 ---
 title: "¿Cómo sigue en pie la Torre de Pisa después de tantos siglos?"
 summary: "La torre empezó a inclinarse antes de terminar el tercer piso. Lo que la salvó fue una pausa muy larga en las obras."
-date: 2026-12-17T09:00:00+03:00
+date: 2026-12-12T09:53:00+03:00
 category: "Historia de la arquitectura"
 minutes: 4
 cover: "¿Por qué no se cae la Torre de Pisa?"
 accent: "no se cae"
 color: lavanta
 key: pisa-kulesi
+kind: video
 sources:
   - name: "John Burland, The Leaning Tower of Pisa Revisited (Imperial College London)"
   - name: "Opera della Primaziale Pisana, Torre di Pisa"

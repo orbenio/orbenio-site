@@ -1,13 +1,14 @@
 ---
 title: "La Torre Eiffel iba a desmontarse a los 20 años"
 summary: "El símbolo de París era una estructura temporal construida para una feria. No la salvó su belleza, sino una antena."
-date: 2026-12-14T09:00:00+03:00
+date: 2026-12-13T09:00:00+03:00
 category: "Historia de la arquitectura"
 minutes: 4
 cover: "La Torre Eiffel iba a ser temporal"
 accent: "temporal"
 color: sari
 key: eiffel-gecici
+kind: bilgi
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg/1920px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg
   alt: "La Torre Eiffel en construcción en 1888, fotografía en blanco y negro"

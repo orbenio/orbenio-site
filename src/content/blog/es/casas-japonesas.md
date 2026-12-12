@@ -1,13 +1,14 @@
 ---
 title: "¿Por qué las casas en Japón pierden valor tan rápido?"
 summary: "En muchos países una casa antigua tiene valor. En Japón, el edificio en sí puede considerarse casi sin valor en pocas décadas."
-date: 2026-12-18T09:00:00+03:00
+date: 2026-12-12T09:51:00+03:00
 category: "Interiores"
 minutes: 4
 cover: "¿Por qué las casas japonesas pierden valor?"
 accent: "pierden valor?"
 color: mavi
 key: japon-evleri
+kind: video
 image:
   src: https://upload.wikimedia.org/wikipedia/commons/a/ab/Japanese_room_with_tatami_mats.jpg
   alt: "Una habitación japonesa tradicional con tatamis y puertas shoji"

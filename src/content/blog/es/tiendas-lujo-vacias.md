@@ -1,13 +1,14 @@
 ---
 title: "¿Por qué las tiendas de lujo están tan vacías?"
 summary: "Las tiendas enormes de las calles más caras apenas exponen productos. No es un desperdicio: es diseño."
-date: 2026-12-20T09:00:00+03:00
+date: 2026-12-12T09:49:00+03:00
 category: "Interiores"
 minutes: 4
 cover: "¿Por qué las tiendas de lujo están vacías?"
 accent: "vacías?"
 color: pembe
 key: luks-magazalar
+kind: video
 sources:
   - name: "Sevilla & Townsend (2016), The Space-to-Product Ratio Effect, Journal of Marketing Research"
   - name: "O'Guinn, Tanner & Maeng (2015), Turning to Space, Journal of Consumer Research 42(2)"

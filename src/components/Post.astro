@@ -4,6 +4,8 @@ import Layout from './Layout.astro';
 import PostCard from './PostCard.astro';
 import Newsletter from './Newsletter.astro';
 import Accent from './Accent.astro';
+import Quiz from './Quiz.astro';
+import { questions } from '../data/questions';
 import { t, langs, prefix, colors, formatDate, social, type Lang } from '../i18n';
 import { postsFor, slugOf, isLive } from '../posts';
 const { post, lang } = Astro.props as { post: any; lang: Lang };
@@ -17,6 +19,7 @@ for (const l of langs) {
   const m = all.find((x) => x.id.startsWith(`${l}/`));
   alternates[l] = m ? `${prefix(l)}/blog/${slugOf(m.id)}/` : `${prefix(l)}/blog/`;
 }
+const myQs = questions.map((x, i) => ({ qid: `q${i}`, x })).filter(({ x }) => x.post === d.key);
 const related = (await postsFor(lang)).filter((x) => x.id !== post.id).slice(0, 3);
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const wa = `https://wa.me/?text=${encodeURIComponent(d.title + ' ' + url)}`;
@@ -46,6 +49,16 @@ const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${e
     </div>
     <div class="read prose" style={`margin-top: 56px; --dyk: "${s.didYouKnow}"`}>
       <Content />
+      {myQs.length > 0 && (
+        <div style="margin: 48px 0 0">
+          <p class="eyebrow" style="font-size: 13px">{s.game.eyebrow}</p>
+          <p class="h" style="margin: 8px 0 18px; font-size: 26px; line-height: 1.2">{s.game.quizTitle}</p>
+          <div style="display: flex; flex-direction: column; gap: 16px">
+            {myQs.map(({ qid, x }) => <Quiz lang={lang} qid={qid} q={x.q[lang]} o={x.o.map((o) => o[lang])} a={x.a} why={x.why[lang]} />)}
+          </div>
+          <p style="margin: 14px 0 0; font-size: 15px"><a href={`${prefix(lang)}/${s.game.slug}/`}>{s.game.nav} →</a></p>
+        </div>
+      )}
       <div class="news-inline">
         <p>{s.inlineCta}</p>
         <a class="btn btn-dark" href="#bulten" style="text-decoration: none">{s.inlineBtn}</a>

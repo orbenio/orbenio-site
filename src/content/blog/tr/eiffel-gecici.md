@@ -1,13 +1,14 @@
 ---
 title: "Eiffel Kulesi 20 yıl sonra yıkılacaktı"
 summary: "Paris'in simgesi, bir fuar için kurulan geçici bir yapıydı. Onu kurtaran şey güzelliği değil, bir anten oldu."
-date: 2026-12-14T09:00:00+03:00
+date: 2026-12-13T09:00:00+03:00
 category: "Mimarlık tarihi"
 minutes: 4
 cover: "Eiffel Kulesi geçici olacaktı"
 accent: "geçici"
 color: sari
 key: eiffel-gecici
+kind: bilgi
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg/1920px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg
   alt: "Eiffel Kulesi'nin 1888'deki inşaatı, siyah beyaz fotoğraf"

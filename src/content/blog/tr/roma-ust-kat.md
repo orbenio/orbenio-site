@@ -1,13 +1,14 @@
 ---
 title: "Roma'da üst kat en ucuz kattı."
 summary: "Bugün en pahalı daireler en üst kattadır. Antik Roma'da ise tam tersiydi. Neden?"
-date: 2026-12-12T09:00:00+03:00
+date: 2026-12-12T10:00:00+03:00
 category: "Mimarlık tarihi"
 minutes: 4
 cover: "Roma'da üst kat en ucuz kattı."
 accent: "en ucuz"
 color: sari
 key: roma-ust-kat
+kind: video
 image:
   src: /images/roma-kolezyum.jpg
   alt: "Akşam ışığında Roma'daki Kolezyum"
