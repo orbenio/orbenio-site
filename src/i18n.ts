@@ -23,6 +23,7 @@ export const prefix = (lang: Lang) => (lang === 'tr' ? '' : `/${lang}`);
 export const t = {
   tr: {
     htmlLang: 'tr',
+    emailPh: 'ornek@mail.com',
     newsOk: 'Neredeyse tamam! E-postana gelen onay linkine tıkla.',
     newsErr: 'Bir sorun oldu, lütfen tekrar dene.',
     game: { nav: 'Oyun', slug: 'oyun', title: 'Günün sorusu', eyebrow: 'GÜNÜN SORUSU', sub: 'Her gün tek soru. Her hafta en az bir kez cevapla, serini büyüt.', weekly: 'Haftalık seri', weeks: 'hafta', daily: 'Günlük seri', days: 'gün', points: 'Puan', thisWeek: 'Bu hafta', dayNames: ['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'], correct: 'Doğru!', wrong: 'Bu sefer olmadı.', answerWas: 'Doğru cevap:', readPost: 'Yazının tamamını oku →', comeBack: 'Yeni soru yarın burada. Serini bozma!', done: 'Bugünün sorusunu cevapladın.', share: 'Sonucumu paylaş', shared: 'Kopyalandı', note: 'Serin bu tarayıcıda saklanır.', teaser: 'Bugünün sorusunu cevapla, haftalık serini büyüt.', play: 'Oyna', shareText: 'Orbenio günün sorusu' },
@@ -55,6 +56,7 @@ export const t = {
   },
   en: {
     htmlLang: 'en',
+    emailPh: 'you@email.com',
     newsOk: 'Almost there! Click the confirmation link we just emailed you.',
     newsErr: 'Something went wrong, please try again.',
     game: { nav: 'Play', slug: 'play', title: 'Question of the day', eyebrow: 'QUESTION OF THE DAY', sub: 'One question a day. Answer at least once a week to grow your streak.', weekly: 'Weekly streak', weeks: 'weeks', daily: 'Daily streak', days: 'days', points: 'Points', thisWeek: 'This week', dayNames: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'], correct: 'Correct!', wrong: 'Not this time.', answerWas: 'The answer was:', readPost: 'Read the full article →', comeBack: 'A new question lands here tomorrow. Keep your streak going!', done: 'You’ve answered today’s question.', share: 'Share my result', shared: 'Copied', note: 'Your streak is saved in this browser.', teaser: 'Answer today’s question and grow your weekly streak.', play: 'Play', shareText: 'Orbenio question of the day' },
@@ -87,6 +89,7 @@ export const t = {
   },
   es: {
     htmlLang: 'es',
+    emailPh: 'tu@correo.com',
     newsOk: '¡Casi listo! Haz clic en el enlace de confirmación que te hemos enviado.',
     newsErr: 'Algo ha fallado, inténtalo de nuevo.',
     game: { nav: 'Juego', slug: 'juego', title: 'La pregunta del día', eyebrow: 'LA PREGUNTA DEL DÍA', sub: 'Una pregunta al día. Responde al menos una vez por semana para alargar tu racha.', weekly: 'Racha semanal', weeks: 'semanas', daily: 'Racha diaria', days: 'días', points: 'Puntos', thisWeek: 'Esta semana', dayNames: ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'], correct: '¡Correcto!', wrong: 'Esta vez no.', answerWas: 'La respuesta era:', readPost: 'Lee el artículo completo →', comeBack: 'Mañana hay una pregunta nueva aquí. ¡No rompas tu racha!', done: 'Ya has respondido la pregunta de hoy.', share: 'Compartir mi resultado', shared: 'Copiado', note: 'Tu racha se guarda en este navegador.', teaser: 'Responde la pregunta de hoy y alarga tu racha semanal.', play: 'Jugar', shareText: 'Orbenio, la pregunta del día' },

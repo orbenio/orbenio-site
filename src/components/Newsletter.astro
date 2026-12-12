@@ -12,7 +12,7 @@ const id = `eposta-${Math.random().toString(36).slice(2, 7)}`;
   <form class="newsletter-form" action={`https://app.kit.com/forms/${kitForms[lang]}/subscriptions`} method="post" target="_blank" data-ok={s.newsOk} data-err={s.newsErr}>
     <label for={id}>{s.emailLabel}</label>
     <div class="row">
-      <input id={id} name="email_address" type="email" required placeholder="ornek@mail.com" autocomplete="email" />
+      <input id={id} name="email_address" type="email" required placeholder={s.emailPh} autocomplete="email" />
       <button type="submit">{s.subscribe}</button>
     </div>
     <p class="news-msg" role="status" aria-live="polite" style="margin: 0; font-weight: 700; font-size: 16px"></p>
