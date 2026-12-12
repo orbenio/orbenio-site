@@ -20,6 +20,16 @@ const blog = defineCollection({
     key: z.string(),
     video: z.string().optional(),
     sources: z.array(z.object({ name: z.string(), url: z.string().optional() })).default([]),
+    // Gerçek fotoğraf (Wikimedia Commons vb.). Lisans ve fotoğrafçı mutlaka yazılmalı.
+    image: z.object({
+      src: z.string(),
+      alt: z.string(),
+      credit: z.string(),
+      license: z.string(),
+      licenseUrl: z.string().optional(),
+      source: z.string(),
+      position: z.string().default('center'),
+    }).optional(),
     draft: z.boolean().default(false),
   }),
 });

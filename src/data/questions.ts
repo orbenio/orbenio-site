@@ -115,6 +115,7 @@ export const questions: Question[] = [
     ],
     a: 1,
     why: { tr: '1889 Paris Dünya Fuarı için yapıldı ve 20 yıllığına izin verilmişti. Radyo anteni olarak işe yarayınca yıkılmadı.', en: 'It was built for the 1889 Paris World’s Fair with a 20-year permit. It survived because it proved useful as a radio antenna.', es: 'Se construyó para la Exposición Universal de París de 1889 con un permiso de 20 años. Se salvó porque resultó útil como antena de radio.' },
+    post: 'eiffel-gecici',
   },
   {
     q: { tr: 'Ayasofya’nın bugünkü yapısı kaç yılda tamamlandı?', en: 'How long did it take to build today’s Hagia Sophia?', es: '¿Cuánto se tardó en construir la actual Santa Sofía?' },
@@ -185,6 +186,7 @@ export const questions: Question[] = [
     ],
     a: 1,
     why: { tr: 'Su altında, oksijensiz çamurun içindeki ahşap kazıklar çürümeden yüzyıllardır yükü taşıyor.', en: 'Underwater, in oxygen-poor mud, the wooden piles have carried the load for centuries without rotting.', es: 'Bajo el agua, en un fango pobre en oxígeno, los pilotes de madera llevan siglos soportando la carga sin pudrirse.' },
+    post: 'venedik-kazik',
   },
   {
     q: { tr: 'Kolezyum’un asıl adı neydi?', en: 'What was the Colosseum’s original name?', es: '¿Cuál era el nombre original del Coliseo?' },
@@ -245,6 +247,7 @@ export const questions: Question[] = [
     ],
     a: 1,
     why: { tr: 'Yumuşak volkanik kayaya oyulmuş şehirde havalandırma bacaları, ahırlar ve kayan taş kapılar bulunur. Binlerce kişi saklanabiliyordu.', en: 'Carved into soft volcanic rock, it has ventilation shafts, stables and rolling stone doors, and could shelter thousands.', es: 'Excavada en roca volcánica blanda, tiene conductos de ventilación, establos y puertas de piedra rodantes, y podía albergar a miles.' },
+    post: 'derinkuyu',
   },
   {
     q: { tr: 'Geleneksel Japon evlerinde oda büyüklüğü neyle ölçülür?', en: 'In traditional Japanese homes, what is room size measured in?', es: 'En las casas japonesas tradicionales, ¿con qué se mide el tamaño de una habitación?' },
@@ -255,6 +258,7 @@ export const questions: Question[] = [
     ],
     a: 0,
     why: { tr: 'Bir oda “6 tatami” ya da “8 tatami” diye tanımlanır. Bugün bile emlak ilanlarında bu ölçü kullanılır.', en: 'A room is described as “6 tatami” or “8 tatami”. Property listings still use this measure today.', es: 'Una habitación se describe como de «6 tatamis» u «8 tatamis». Los anuncios inmobiliarios aún usan esta medida.' },
+    post: 'japon-evleri',
   },
   {
     q: { tr: 'Londra’da Leinster Gardens 23–24 numaralı evlerin sırrı nedir?', en: 'What is the secret of 23–24 Leinster Gardens in London?', es: '¿Cuál es el secreto de los números 23–24 de Leinster Gardens, en Londres?' },
@@ -265,6 +269,7 @@ export const questions: Question[] = [
     ],
     a: 1,
     why: { tr: 'Pencereleri boyanmış bu cephenin arkasında, buharlı trenlerin dumanını çıkarmak için açılmış bir metro hattı var.', en: 'Behind this façade with painted windows is an open stretch of Underground line, built to let steam trains vent smoke.', es: 'Tras esta fachada de ventanas pintadas hay un tramo abierto de metro, hecho para que los trenes de vapor soltaran el humo.' },
+    post: 'sahte-cepheler',
   },
   {
     q: { tr: 'Roma betonunu bu kadar dayanıklı yapan malzemelerden biri nedir?', en: 'Which ingredient helped make Roman concrete so durable?', es: '¿Qué ingrediente ayudó a que el hormigón romano fuera tan duradero?' },
@@ -316,6 +321,28 @@ export const questions: Question[] = [
     a: 1,
     why: { tr: 'Kule, Pisa Katedrali’nin ayrı duran çan kulesidir; yanında katedral ve vaftizhane bulunur.', en: 'The tower is the free-standing bell tower of Pisa Cathedral, next to the cathedral and the baptistery.', es: 'La torre es el campanario exento de la catedral de Pisa, junto a la catedral y el baptisterio.' },
     post: 'pisa-kulesi',
+  },
+  {
+    q: { tr: 'Küçük bir odada ayna en iyi nereye konur?', en: 'Where does a mirror work best in a small room?', es: '¿Dónde funciona mejor un espejo en una habitación pequeña?' },
+    o: [
+      { tr: 'Pencerenin karşısına ya da yanına', en: 'Opposite or next to a window', es: 'Frente a una ventana o junto a ella' },
+      { tr: 'Kapının arkasına', en: 'Behind the door', es: 'Detrás de la puerta' },
+      { tr: 'Tavana', en: 'On the ceiling', es: 'En el techo' },
+    ],
+    a: 0,
+    why: { tr: 'Pencereye bakan ayna gün ışığını odaya geri yansıtır ve manzarayı çoğaltır; oda daha ferah görünür.', en: 'A mirror facing a window bounces daylight back into the room and doubles the view, so the room feels more spacious.', es: 'Un espejo frente a una ventana devuelve la luz del día y duplica las vistas, así la habitación parece más amplia.' },
+    post: 'kucuk-oda',
+  },
+  {
+    q: { tr: 'Japonya’da ahşap evlerin vergi amortismanındaki yasal kullanım ömrü kaç yıldır?', en: 'In Japan, what is the legal useful life of a wooden house for tax depreciation?', es: 'En Japón, ¿cuál es la vida útil legal de una casa de madera a efectos fiscales?' },
+    o: [
+      { tr: '22 yıl', en: '22 years', es: '22 años' },
+      { tr: '50 yıl', en: '50 years', es: '50 años' },
+      { tr: '100 yıl', en: '100 years', es: '100 años' },
+    ],
+    a: 0,
+    why: { tr: 'Bu süre evin yıkılacağı anlamına gelmez ama piyasa da binaların hızla değer kaybettiği bu bakışı benimsemiştir.', en: 'It doesn’t mean the house falls down, but the market largely shares this view that buildings lose value fast.', es: 'No significa que la casa se caiga, pero el mercado comparte en gran medida esta idea de que los edificios pierden valor rápido.' },
+    post: 'japon-evleri',
   },
 ];
 

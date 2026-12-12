@@ -8,6 +8,14 @@ cover: "¿Por qué las ventanas de los aviones no son cuadradas?"
 accent: "no son cuadradas?"
 color: mavi
 key: ucak-pencereleri
+image:
+  src: https://upload.wikimedia.org/wikipedia/commons/0/0a/Comet4c_engines_and_windows.jpg
+  alt: "Las ventanas ovaladas y los motores en el ala de un Comet 4C posterior"
+  credit: "Kierant"
+  license: CC BY-SA 2.5
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.5
+  source: https://commons.wikimedia.org/wiki/File:Comet4c_engines_and_windows.jpg
+  position: center 40%
 sources:
   - name: "FAA Lessons Learned: de Havilland Comet G-ALYV"
     url: https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV

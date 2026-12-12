@@ -23,6 +23,7 @@ export const prefix = (lang: Lang) => (lang === 'tr' ? '' : `/${lang}`);
 export const t = {
   tr: {
     htmlLang: 'tr',
+    photo: 'Fotoğraf', inlineCta: 'Bu tür bilgilerin her hafta e‑postana gelmesini ister misin?', inlineBtn: 'Bültene katıl',
     emailPh: 'ornek@mail.com',
     newsOk: 'Neredeyse tamam! E-postana gelen onay linkine tıkla.',
     newsErr: 'Bir sorun oldu, lütfen tekrar dene.',
@@ -56,6 +57,7 @@ export const t = {
   },
   en: {
     htmlLang: 'en',
+    photo: 'Photo', inlineCta: 'Want facts like this in your inbox every week?', inlineBtn: 'Join the newsletter',
     emailPh: 'you@email.com',
     newsOk: 'Almost there! Click the confirmation link we just emailed you.',
     newsErr: 'Something went wrong, please try again.',
@@ -89,6 +91,7 @@ export const t = {
   },
   es: {
     htmlLang: 'es',
+    photo: 'Foto', inlineCta: '¿Quieres datos como este en tu correo cada semana?', inlineBtn: 'Únete al boletín',
     emailPh: 'tu@correo.com',
     newsOk: '¡Casi listo! Haz clic en el enlace de confirmación que te hemos enviado.',
     newsErr: 'Algo ha fallado, inténtalo de nuevo.',

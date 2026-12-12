@@ -33,12 +33,23 @@ const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${e
       </div>
     </div>
     <div class="wrap" style="margin-top: 48px">
-      <div style={`background: ${colors[d.color as keyof typeof colors]}; border-radius: 28px; padding: clamp(32px, 6vw, 72px); min-height: 280px; display: flex; align-items: flex-end`}>
-        <p class="h" style="font-size: clamp(32px, 5vw, 64px); line-height: 1.05; max-width: 900px"><Accent text={d.cover} accent={d.accent} /></p>
-      </div>
+      {d.image ? (
+        <figure style="margin: 0">
+          <img src={d.image.src} alt={d.image.alt} style={`display: block; width: 100%; max-height: 620px; object-fit: cover; object-position: ${d.image.position}; border-radius: 28px; background: ${colors[d.color as keyof typeof colors]}`} />
+          <figcaption class="photo-credit">{s.photo}: {d.image.credit} · <a href={d.image.licenseUrl ?? d.image.source} rel="noopener">{d.image.license}</a> · <a href={d.image.source} rel="noopener">Wikimedia Commons</a></figcaption>
+        </figure>
+      ) : (
+        <div style={`background: ${colors[d.color as keyof typeof colors]}; border-radius: 28px; padding: clamp(32px, 6vw, 72px); min-height: 280px; display: flex; align-items: flex-end`}>
+          <p class="h" style="font-size: clamp(32px, 5vw, 64px); line-height: 1.05; max-width: 900px"><Accent text={d.cover} accent={d.accent} /></p>
+        </div>
+      )}
     </div>
     <div class="read prose" style={`margin-top: 56px; --dyk: "${s.didYouKnow}"`}>
       <Content />
+      <div class="news-inline">
+        <p>{s.inlineCta}</p>
+        <a class="btn btn-dark" href="#bulten" style="text-decoration: none">{s.inlineBtn}</a>
+      </div>
       {d.video && (
         <div style="margin-top: 48px; background: #0E4A36; color: #fff; border-radius: 24px; padding: 32px">
           <p class="eyebrow" style="font-size: 14px">{s.videoOf}</p>
