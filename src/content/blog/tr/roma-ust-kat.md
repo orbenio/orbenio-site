@@ -8,6 +8,11 @@ cover: "Roma'da üst kat en ucuz kattı."
 accent: "en ucuz"
 color: sari
 key: roma-ust-kat
+image:
+  src: /images/roma-kolezyum.jpg
+  alt: "Akşam ışığında Roma'daki Kolezyum"
+  credit: "Orbenio"
+  position: center 60%
 sources:
   - name: "Strabon, Geographika 5.3.7 (Augustus'un yükseklik sınırı)"
   - name: "Juvenalis, Satirler 3 (Roma'da kira evlerinde yangın ve çökme)"

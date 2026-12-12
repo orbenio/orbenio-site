@@ -8,6 +8,11 @@ cover: "In Rome, the top floor was the cheapest."
 accent: "the cheapest"
 color: sari
 key: roma-ust-kat
+image:
+  src: /images/roma-kolezyum.jpg
+  alt: "The Colosseum in Rome at dusk"
+  credit: "Orbenio"
+  position: center 60%
 sources:
   - name: "Strabo, Geography 5.3.7 (Augustus's height limit)"
   - name: "Juvenal, Satire 3 (fires and collapses in Rome's rented blocks)"

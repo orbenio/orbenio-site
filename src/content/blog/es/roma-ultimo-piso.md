@@ -8,6 +8,11 @@ cover: "En Roma, el último piso era el más barato."
 accent: "el más barato"
 color: sari
 key: roma-ust-kat
+image:
+  src: /images/roma-kolezyum.jpg
+  alt: "El Coliseo de Roma al anochecer"
+  credit: "Orbenio"
+  position: center 60%
 sources:
   - name: "Estrabón, Geografía 5.3.7 (el límite de altura de Augusto)"
   - name: "Juvenal, Sátira 3 (incendios y derrumbes en los bloques de alquiler de Roma)"
