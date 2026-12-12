@@ -36,3 +36,7 @@ Sosyal hesap bağlantıları ve tüm arayüz metinleri: `src/i18n.ts`.
 npm install
 npm run dev
 ```
+
+## Günün sorusu (oyun)
+
+Sorular `src/data/questions.ts` içinde. Her gün sıradaki soru gelir (1. soru: `START_DATE`). Yeni soruları listenin sonuna ekle. Seri ve puan ziyaretçinin tarayıcısında saklanır.

@@ -1,0 +1,118 @@
+---
+import Layout from './Layout.astro';
+import Eye from './Eye.astro';
+import { t, langs, prefix, type Lang } from '../i18n';
+import { questions, START_DATE } from '../data/questions';
+import { getCollection } from 'astro:content';
+import { slugOf } from '../posts';
+const { lang } = Astro.props as { lang: Lang };
+const s = t[lang];
+const g = s.game;
+const posts = await getCollection('blog', ({ id }) => id.startsWith(`${lang}/`));
+const postUrl: Record<string, string> = Object.fromEntries(posts.map((p) => [p.data.key, `${prefix(lang)}/blog/${slugOf(p.id)}/`]));
+const data = questions.map((x) => ({ q: x.q[lang], o: x.o.map((o) => o[lang]), a: x.a, why: x.why[lang], post: x.post ? postUrl[x.post] ?? null : null }));
+const alternates = Object.fromEntries(langs.map((l) => [l, `${prefix(l)}/${t[l].game.slug}/`]));
+const cfg = { start: START_DATE, data, g, url: new URL(`${prefix(lang)}/${g.slug}/`, Astro.site).toString() };
+---
+<Layout lang={lang} title={g.title} description={g.sub} alternates={alternates} active="game">
+  <section class="wrap game" style="padding-top: 72px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+    <div style="flex: 2 1 520px; min-width: 0">
+      <p class="eyebrow">{g.eyebrow} · <span id="g-num"></span></p>
+      <h1 class="h hero-h" id="g-q" style="margin-top: 18px; font-size: 44px; line-height: 1.12">…</h1>
+      <div id="g-opts" style="display: flex; flex-direction: column; gap: 12px; margin-top: 32px"></div>
+      <div id="g-result" hidden style="margin-top: 28px; background: #F5F7F6; border-radius: 24px; padding: 28px">
+        <p class="h" id="g-verdict" style="font-size: 26px"></p>
+        <p id="g-why" style="margin: 12px 0 0; font-size: 18px; line-height: 1.6"></p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; align-items: center">
+          <a id="g-post" class="btn btn-dark" href="#" hidden>{g.readPost}</a>
+          <button id="g-share" type="button" class="btn" style="background: #fff; color: #0E4A36; cursor: pointer; font: inherit; font-weight: 700; font-size: 17px">{g.share}</button>
+        </div>
+        <p style="margin: 18px 0 0; font-size: 16px; font-weight: 700">{g.comeBack}</p>
+      </div>
+    </div>
+    <aside style="flex: 1 1 300px; min-width: 0; background: #FFE135; border-radius: 28px; padding: 32px">
+      <div style="display: flex; justify-content: space-between; align-items: center"><p class="eyebrow" style="font-size: 14px">{g.weekly.toLocaleUpperCase(s.htmlLang)}</p><Eye size={44} /></div>
+      <p class="h" style="font-size: 72px; line-height: 1; margin-top: 12px"><span id="g-weeks">0</span> <span style="font-size: 24px">{g.weeks}</span></p>
+      <p style="margin: 22px 0 10px; font-weight: 700; font-size: 14px; letter-spacing: 0.08em">{g.thisWeek.toLocaleUpperCase(s.htmlLang)}</p>
+      <div id="g-week" style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px"></div>
+      <div style="display: flex; gap: 24px; margin-top: 24px; font-size: 15px">
+        <div><p style="margin: 0; font-weight: 700">{g.daily}</p><p class="h" style="font-size: 28px; margin-top: 4px"><span id="g-days">0</span></p></div>
+        <div><p style="margin: 0; font-weight: 700">{g.points}</p><p class="h" style="font-size: 28px; margin-top: 4px"><span id="g-points">0</span></p></div>
+      </div>
+      <p style="margin: 20px 0 0; font-size: 13px">{g.note}</p>
+    </aside>
+  </section>
+  <script id="g-cfg" type="application/json" set:html={JSON.stringify(cfg)} />
+  <script>
+    import { loadState, saveState, todayKey, dayIndex, stats, weekDays } from '../game-state';
+    const cfg = JSON.parse(document.getElementById('g-cfg')!.textContent!);
+    const { data, g } = cfg;
+    const today = todayKey();
+    const idx = dayIndex(cfg.start, today);
+    const q = data[((idx % data.length) + data.length) % data.length];
+    const $ = (id: string) => document.getElementById(id)!;
+    $('g-num').textContent = '#' + (idx + 1);
+    $('g-q').textContent = q.q;
+    let st = loadState();
+
+    function paintStats() {
+      const x = stats(st, today);
+      $('g-weeks').textContent = String(x.weeks);
+      $('g-days').textContent = String(x.days);
+      $('g-points').textContent = String(st.points);
+      const wk = $('g-week'); wk.innerHTML = '';
+      weekDays(today).forEach((d, i) => {
+        const on = !!st.answers[d];
+        const cell = document.createElement('div');
+        cell.style.cssText = `text-align:center;font-size:12px;font-weight:700;padding:10px 0;border-radius:12px;${on ? 'background:#0E4A36;color:#fff' : 'background:rgba(255,255,255,.6)'}${d === today ? ';outline:2px solid #0E4A36' : ''}`;
+        cell.textContent = g.dayNames[i];
+        wk.appendChild(cell);
+      });
+    }
+
+    function showResult(choice: number) {
+      const ok = choice === q.a;
+      const btns = $('g-opts').querySelectorAll('button');
+      btns.forEach((b, i) => {
+        (b as HTMLButtonElement).disabled = true;
+        b.style.cursor = 'default';
+        if (i === q.a) { b.style.background = '#0E4A36'; b.style.color = '#fff'; }
+        else if (i === choice) { b.style.background = '#FF7AC0'; }
+        else { b.style.opacity = '0.55'; }
+      });
+      $('g-verdict').textContent = ok ? g.correct : g.wrong;
+      $('g-why').textContent = (ok ? '' : g.answerWas + ' ' + q.o[q.a] + '. ') + q.why;
+      const pl = $('g-post') as HTMLAnchorElement;
+      if (q.post) { pl.href = q.post; pl.hidden = false; }
+      $('g-result').hidden = false;
+      $('g-share').onclick = async () => {
+        const x = stats(st, today);
+        const text = `${g.shareText} #${idx + 1}: ${ok ? '✅' : '❌'} · ${g.weekly}: ${x.weeks} ${g.weeks}\n${cfg.url}`;
+        try {
+          if (navigator.share) await navigator.share({ text });
+          else { await navigator.clipboard.writeText(text); $('g-share').textContent = g.shared; }
+        } catch {}
+      };
+    }
+
+    q.o.forEach((label: string, i: number) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = label;
+      b.style.cssText = 'text-align:left;padding:20px 24px;border:2px solid #0E4A36;border-radius:18px;background:#fff;color:#0E4A36;font:inherit;font-weight:700;font-size:19px;cursor:pointer;transition:background .3s ease-in-out';
+      b.addEventListener('click', () => {
+        if (st.answers[today]) return;
+        const ok = i === q.a;
+        st.answers[today] = { c: i, ok };
+        st.points += ok ? 10 : 3;
+        saveState(st);
+        paintStats();
+        showResult(i);
+      });
+      $('g-opts').appendChild(b);
+    });
+
+    paintStats();
+    if (st.answers[today]) showResult(st.answers[today].c);
+  </script>
+</Layout>

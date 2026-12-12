@@ -33,6 +33,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <a href={`${p}/`} aria-label="Orbenio"><img src="/logo.svg" alt="Orbenio" width="165" height="40" style="height: 40px; width: auto; display: block" /></a>
       <nav>
         <a href={`${p}/blog/`} class:list={[{ acc: active === 'blog' }]}>{s.nav.blog}</a>
+        <a href={`${p}/${s.game.slug}/`} class:list={[{ acc: active === 'game' }]}>{s.game.nav}</a>
         <a href={`${p}/#videolar`}>{s.nav.videos}</a>
         <a href={`${p}/#hakkimizda`}>{s.nav.about}</a>
         <a href={`${p}/#iletisim`}>{s.nav.contact}</a>

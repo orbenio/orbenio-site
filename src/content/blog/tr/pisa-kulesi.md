@@ -1,0 +1,34 @@
+---
+title: "Pisa Kulesi yüzyıllardır nasıl ayakta?"
+summary: "Kule daha üçüncü katta eğilmeye başladı. Onu kurtaran şey, inşaata verilen uzun bir ara oldu."
+date: 2026-12-12T08:00:00+03:00
+category: "Mimarlık tarihi"
+minutes: 4
+cover: "Pisa Kulesi neden yıkılmıyor?"
+accent: "yıkılmıyor?"
+color: lavanta
+key: pisa-kulesi
+sources:
+  - name: "John Burland, The Leaning Tower of Pisa Revisited (Imperial College London)"
+  - name: "Opera della Primaziale Pisana, Torre di Pisa"
+---
+
+Pisa Kulesi'nin yapımına 1173'te başlandı. Daha üçüncü kat bitmeden kule eğilmeye başladı. Sebep zemindi: kule, yumuşak kil ve kumdan oluşan bir toprağın üstüne, sığ bir temelle oturtulmuştu.
+
+## Savaş, kuleyi kurtardı
+
+Pisa o sırada komşu şehirlerle savaştaydı ve inşaat neredeyse bir asır durdu. Bu ara bir şans oldu. Kulenin ağırlığı altındaki toprak yavaş yavaş sıkıştı ve sağlamlaştı. Uzmanlara göre inşaat ara vermeden sürseydi, kule daha o zaman yıkılabilirdi.
+
+## Eğriyi düzeltmeye çalışan ustalar
+
+Yapım yeniden başladığında ustalar üst katları eğikliğe karşı biraz dik açıyla yükseltti. Bu yüzden kule aslında hafifçe muz gibi kavislidir. Kule, 14. yüzyılda çan katıyla tamamlandı.
+
+## 20. yüzyılda: yıkılmak üzere
+
+Eğiklik yüzyıllar boyunca yavaşça arttı. 1990'da kule ziyaretçilere kapatıldı. Mühendisler kuleyi itmek yerine akıllıca bir yol seçti: kuzey tarafın altından çok az miktarda toprak çektiler. Kule kendi ağırlığıyla yavaşça geri oturdu.
+
+> Kurtarma çalışmasıyla kulenin tepesi yaklaşık 40 cm geri çekildi. Kule 2001'de yeniden açıldı.
+
+## Ders: zemin her şeydir
+
+Bir binanın ne kadar güzel olduğu kadar, neyin üstüne oturduğu da önemlidir. Pisa'yı ünlü yapan eğiklik, aslında bir zemin hatasıdır. Onu ayakta tutan ise hem tesadüf hem de mühendislik.
