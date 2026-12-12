@@ -96,6 +96,227 @@ export const questions: Question[] = [
     why: { tr: 'Düz lentoda yük ortada ve köşelerde toplanır. Kemer ise yükü kavis boyunca yanlara aktarır; Roma köprüleri bu yüzden ayakta.', en: 'With a flat lintel the load gathers in the middle and corners. An arch passes it sideways along the curve, which is why Roman bridges still stand.', es: 'Con un dintel plano la carga se acumula en el centro y las esquinas. El arco la lleva hacia los lados; por eso siguen en pie los puentes romanos.' },
     post: 'ucak-pencereleri',
   },
+  {
+    q: { tr: 'Roma’daki Pantheon’un kubbesi neden bugün bile rekor sayılır?', en: 'Why is the dome of Rome’s Pantheon still a record holder today?', es: '¿Por qué la cúpula del Panteón de Roma sigue siendo un récord hoy?' },
+    o: [
+      { tr: 'Dünyanın en büyük donatısız beton kubbesi', en: 'It is the world’s largest unreinforced concrete dome', es: 'Es la mayor cúpula de hormigón sin armar del mundo' },
+      { tr: 'Tamamen altınla kaplı', en: 'It is fully covered in gold', es: 'Está totalmente cubierta de oro' },
+      { tr: 'En yüksek kubbe o', en: 'It is the tallest dome', es: 'Es la cúpula más alta' },
+    ],
+    a: 0,
+    why: { tr: 'Yaklaşık 1900 yıllık kubbe, içinde çelik olmayan betondan yapılmış en büyük kubbe olmayı sürdürüyor.', en: 'Nearly 1,900 years old, it is still the largest dome made of concrete with no steel inside.', es: 'Con casi 1.900 años, sigue siendo la mayor cúpula de hormigón sin acero en su interior.' },
+  },
+  {
+    q: { tr: 'Eiffel Kulesi ilk yapıldığında nasıl planlanmıştı?', en: 'How was the Eiffel Tower originally planned?', es: '¿Cómo se planeó originalmente la Torre Eiffel?' },
+    o: [
+      { tr: 'Kalıcı bir kilise kulesi olarak', en: 'As a permanent church tower', es: 'Como el campanario permanente de una iglesia' },
+      { tr: 'Geçici bir fuar yapısı olarak', en: 'As a temporary fair structure', es: 'Como una estructura temporal para una feria' },
+      { tr: 'Askeri gözetleme kulesi olarak', en: 'As a military watchtower', es: 'Como una torre de vigilancia militar' },
+    ],
+    a: 1,
+    why: { tr: '1889 Paris Dünya Fuarı için yapıldı ve 20 yıllığına izin verilmişti. Radyo anteni olarak işe yarayınca yıkılmadı.', en: 'It was built for the 1889 Paris World’s Fair with a 20-year permit. It survived because it proved useful as a radio antenna.', es: 'Se construyó para la Exposición Universal de París de 1889 con un permiso de 20 años. Se salvó porque resultó útil como antena de radio.' },
+  },
+  {
+    q: { tr: 'Ayasofya’nın bugünkü yapısı kaç yılda tamamlandı?', en: 'How long did it take to build today’s Hagia Sophia?', es: '¿Cuánto se tardó en construir la actual Santa Sofía?' },
+    o: [
+      { tr: 'Yaklaşık 5 yılda', en: 'About 5 years', es: 'Unos 5 años' },
+      { tr: 'Yaklaşık 50 yılda', en: 'About 50 years', es: 'Unos 50 años' },
+      { tr: 'Yaklaşık 150 yılda', en: 'About 150 years', es: 'Unos 150 años' },
+    ],
+    a: 0,
+    why: { tr: '532’de başlayan yapı 537’de açıldı. Dev kubbe için bu, şaşırtıcı derecede kısa bir süre.', en: 'Work began in 532 and it opened in 537, astonishingly fast for such a huge dome.', es: 'Las obras empezaron en 532 y se inauguró en 537, una rapidez asombrosa para una cúpula tan enorme.' },
+  },
+  {
+    q: { tr: 'Çin Seddi Ay’dan çıplak gözle görülebilir mi?', en: 'Can the Great Wall of China be seen from the Moon with the naked eye?', es: '¿Se puede ver la Gran Muralla China desde la Luna a simple vista?' },
+    o: [
+      { tr: 'Evet, kolayca', en: 'Yes, easily', es: 'Sí, fácilmente' },
+      { tr: 'Sadece gece', en: 'Only at night', es: 'Solo de noche' },
+      { tr: 'Hayır, bu bir efsane', en: 'No, it’s a myth', es: 'No, es un mito' },
+    ],
+    a: 2,
+    why: { tr: 'Duvar çok uzun ama dar ve çevresiyle aynı renkte. Ay’dan görmek mümkün değil.', en: 'The wall is very long but narrow and the same colour as its surroundings. It can’t be seen from the Moon.', es: 'La muralla es muy larga pero estrecha y del mismo color que su entorno. No se ve desde la Luna.' },
+  },
+  {
+    q: { tr: 'Londra’daki “Big Ben” aslında neyin adıdır?', en: 'What does the name “Big Ben” in London actually refer to?', es: '¿A qué se refiere realmente el nombre «Big Ben» en Londres?' },
+    o: [
+      { tr: 'Saat kulesinin kendisi', en: 'The clock tower itself', es: 'La propia torre del reloj' },
+      { tr: 'Kulenin içindeki büyük çan', en: 'The great bell inside the tower', es: 'La gran campana de la torre' },
+      { tr: 'Parlamento binası', en: 'The Parliament building', es: 'El edificio del Parlamento' },
+    ],
+    a: 1,
+    why: { tr: 'Big Ben büyük çanın adı. Kulenin resmî adı 2012’den beri Elizabeth Kulesi.', en: 'Big Ben is the name of the great bell. The tower has officially been called the Elizabeth Tower since 2012.', es: 'Big Ben es el nombre de la gran campana. La torre se llama oficialmente Torre Elizabeth desde 2012.' },
+  },
+  {
+    q: { tr: 'Özgürlük Heykeli neden yeşil?', en: 'Why is the Statue of Liberty green?', es: '¿Por qué la Estatua de la Libertad es verde?' },
+    o: [
+      { tr: 'Bakır yüzeyi zamanla oksitlendi', en: 'Its copper skin oxidised over time', es: 'Su piel de cobre se oxidó con el tiempo' },
+      { tr: 'Yeşile boyandı', en: 'It was painted green', es: 'La pintaron de verde' },
+      { tr: 'Yosun kapladı', en: 'It is covered in moss', es: 'Está cubierta de musgo' },
+    ],
+    a: 0,
+    why: { tr: 'Heykel ilk yapıldığında bakır rengindeydi. Havayla tepkimeye giren bakır, onu koruyan yeşil bir pas tabakası oluşturdu.', en: 'When it was new it was copper-coloured. The copper reacted with the air and formed a green protective patina.', es: 'Al principio tenía color cobre. El cobre reaccionó con el aire y formó una pátina verde protectora.' },
+  },
+  {
+    q: { tr: 'Mimar Sinan hangi eserine “ustalık eserim” demiştir?', en: 'Which building did Mimar Sinan call his “masterpiece”?', es: '¿Qué edificio llamó Mimar Sinan su «obra maestra»?' },
+    o: [
+      { tr: 'Şehzade Camii', en: 'Şehzade Mosque', es: 'Mezquita Şehzade' },
+      { tr: 'Süleymaniye Camii', en: 'Süleymaniye Mosque', es: 'Mezquita de Süleymaniye' },
+      { tr: 'Selimiye Camii', en: 'Selimiye Mosque', es: 'Mezquita Selimiye' },
+    ],
+    a: 2,
+    why: { tr: 'Sinan, Şehzade’yi çıraklık, Süleymaniye’yi kalfalık, Edirne’deki Selimiye’yi ustalık eseri olarak anar.', en: 'Sinan called Şehzade his apprentice work, Süleymaniye his journeyman work and Selimiye in Edirne his masterpiece.', es: 'Sinan llamó a Şehzade su obra de aprendiz, a Süleymaniye su obra de oficial y a Selimiye, en Edirne, su obra maestra.' },
+  },
+  {
+    q: { tr: 'Gotik katedrallerdeki “uçan payandalar” ne işe yarar?', en: 'What do “flying buttresses” do on Gothic cathedrals?', es: '¿Para qué sirven los «arbotantes» de las catedrales góticas?' },
+    o: [
+      { tr: 'Duvarları dışa iten yükü dışarıdan karşılar', en: 'They take the outward push of the walls from outside', es: 'Reciben desde fuera el empuje de los muros' },
+      { tr: 'Yağmur suyunu toplar', en: 'They collect rainwater', es: 'Recogen el agua de lluvia' },
+      { tr: 'Sadece süs içindir', en: 'They are only decoration', es: 'Son solo decoración' },
+    ],
+    a: 0,
+    why: { tr: 'Tonozların ağırlığını dışarıdaki payandalara aktarınca duvarlar incelir ve dev vitray pencerelere yer açılır.', en: 'By carrying the vaults’ load to outside supports, the walls could be thinner and hold huge stained-glass windows.', es: 'Al llevar el peso de las bóvedas a apoyos exteriores, los muros pudieron ser más finos y tener enormes vidrieras.' },
+  },
+  {
+    q: { tr: 'Venedik’in binaları neyin üzerinde duruyor?', en: 'What are Venice’s buildings standing on?', es: '¿Sobre qué se apoyan los edificios de Venecia?' },
+    o: [
+      { tr: 'Yüzen platformların', en: 'Floating platforms', es: 'Plataformas flotantes' },
+      { tr: 'Çamura çakılmış ahşap kazıkların', en: 'Wooden piles driven into the mud', es: 'Pilotes de madera clavados en el fango' },
+      { tr: 'Çelik ayakların', en: 'Steel legs', es: 'Patas de acero' },
+    ],
+    a: 1,
+    why: { tr: 'Su altında, oksijensiz çamurun içindeki ahşap kazıklar çürümeden yüzyıllardır yükü taşıyor.', en: 'Underwater, in oxygen-poor mud, the wooden piles have carried the load for centuries without rotting.', es: 'Bajo el agua, en un fango pobre en oxígeno, los pilotes de madera llevan siglos soportando la carga sin pudrirse.' },
+  },
+  {
+    q: { tr: 'Kolezyum’un asıl adı neydi?', en: 'What was the Colosseum’s original name?', es: '¿Cuál era el nombre original del Coliseo?' },
+    o: [
+      { tr: 'Flavius Amfitiyatrosu', en: 'The Flavian Amphitheatre', es: 'El Anfiteatro Flavio' },
+      { tr: 'Büyük Sirk', en: 'The Great Circus', es: 'El Gran Circo' },
+      { tr: 'Sezar Arenası', en: 'Caesar’s Arena', es: 'La Arena de César' },
+    ],
+    a: 0,
+    why: { tr: 'Flavius hanedanı tarafından yaptırıldı. “Kolezyum” adının yakınındaki dev Nero heykelinden geldiği düşünülür.', en: 'It was built by the Flavian dynasty. The name “Colosseum” is thought to come from a giant statue of Nero nearby.', es: 'Lo construyó la dinastía Flavia. Se cree que el nombre «Coliseo» viene de una estatua gigante de Nerón cercana.' },
+  },
+  {
+    q: { tr: 'San Francisco’daki Golden Gate Köprüsü’nün renginin adı nedir?', en: 'What is the name of the Golden Gate Bridge’s colour?', es: '¿Cómo se llama el color del puente Golden Gate?' },
+    o: [
+      { tr: 'Altın sarısı', en: 'Golden yellow', es: 'Amarillo dorado' },
+      { tr: 'Uluslararası Turuncu', en: 'International Orange', es: 'Naranja Internacional' },
+      { tr: 'Pas kırmızısı', en: 'Rust red', es: 'Rojo óxido' },
+    ],
+    a: 1,
+    why: { tr: 'Adı “altın” olsa da köprü turuncudur. Bu renk siste görünür kalsın ve çevreyle uyum sağlasın diye seçildi.', en: 'Despite its name, the bridge is orange, chosen to stay visible in fog and blend with the landscape.', es: 'Pese a su nombre, el puente es naranja, elegido para verse en la niebla y armonizar con el paisaje.' },
+  },
+  {
+    q: { tr: 'Barselona’daki Sagrada Família’nın mimarı kimdir?', en: 'Who is the architect of the Sagrada Família in Barcelona?', es: '¿Quién es el arquitecto de la Sagrada Família de Barcelona?' },
+    o: [
+      { tr: 'Antoni Gaudí', en: 'Antoni Gaudí', es: 'Antoni Gaudí' },
+      { tr: 'Le Corbusier', en: 'Le Corbusier', es: 'Le Corbusier' },
+      { tr: 'Santiago Calatrava', en: 'Santiago Calatrava', es: 'Santiago Calatrava' },
+    ],
+    a: 0,
+    why: { tr: 'Gaudí 1883’te projeyi devraldı ve hayatının son yıllarını ona adadı. Yapım bugün hâlâ sürüyor.', en: 'Gaudí took over the project in 1883 and devoted his last years to it. Construction is still going on today.', es: 'Gaudí asumió el proyecto en 1883 y le dedicó sus últimos años. Las obras siguen hoy en marcha.' },
+  },
+  {
+    q: { tr: 'Şelalenin üstüne kurulmuş ünlü “Fallingwater” evinin mimarı kimdir?', en: 'Who designed the famous “Fallingwater” house built over a waterfall?', es: '¿Quién diseñó la famosa casa «Fallingwater», construida sobre una cascada?' },
+    o: [
+      { tr: 'Mies van der Rohe', en: 'Mies van der Rohe', es: 'Mies van der Rohe' },
+      { tr: 'Frank Lloyd Wright', en: 'Frank Lloyd Wright', es: 'Frank Lloyd Wright' },
+      { tr: 'Zaha Hadid', en: 'Zaha Hadid', es: 'Zaha Hadid' },
+    ],
+    a: 1,
+    why: { tr: 'Wright, evi şelaleye bakacak şekilde değil, doğrudan şelalenin üstüne yerleştirdi. Ev doğanın bir parçası gibi durur.', en: 'Wright placed the house right on top of the waterfall instead of facing it, so it feels part of nature.', es: 'Wright puso la casa justo encima de la cascada en lugar de frente a ella, así parece parte de la naturaleza.' },
+  },
+  {
+    q: { tr: 'Şanlıurfa’daki Göbekli Tepe hakkında hangisi doğru?', en: 'Which is true about Göbekli Tepe in Şanlıurfa, Türkiye?', es: '¿Qué es cierto sobre Göbekli Tepe, en Şanlıurfa (Turquía)?' },
+    o: [
+      { tr: 'Bir Roma kalesidir', en: 'It is a Roman fort', es: 'Es un fuerte romano' },
+      { tr: 'Stonehenge’den binlerce yıl daha eskidir', en: 'It is thousands of years older than Stonehenge', es: 'Es miles de años más antiguo que Stonehenge' },
+      { tr: 'Ortaçağ’da yapılmıştır', en: 'It was built in the Middle Ages', es: 'Se construyó en la Edad Media' },
+    ],
+    a: 1,
+    why: { tr: 'Yaklaşık 11.000 yıllık bu dikili taşlar, tarımdan bile önce yapılmış anıtsal yapılardır.', en: 'Around 11,000 years old, its standing stones are monumental structures built even before farming.', es: 'Con unos 11.000 años, sus piedras son estructuras monumentales levantadas incluso antes de la agricultura.' },
+  },
+  {
+    q: { tr: 'Kapadokya’daki Derinkuyu nedir?', en: 'What is Derinkuyu in Cappadocia?', es: '¿Qué es Derinkuyu, en Capadocia?' },
+    o: [
+      { tr: 'Bir peri bacası', en: 'A fairy chimney', es: 'Una chimenea de hadas' },
+      { tr: 'Çok katlı bir yeraltı şehri', en: 'A multi-level underground city', es: 'Una ciudad subterránea de varios niveles' },
+      { tr: 'Bir krater gölü', en: 'A crater lake', es: 'Un lago de cráter' },
+    ],
+    a: 1,
+    why: { tr: 'Yumuşak volkanik kayaya oyulmuş şehirde havalandırma bacaları, ahırlar ve kayan taş kapılar bulunur. Binlerce kişi saklanabiliyordu.', en: 'Carved into soft volcanic rock, it has ventilation shafts, stables and rolling stone doors, and could shelter thousands.', es: 'Excavada en roca volcánica blanda, tiene conductos de ventilación, establos y puertas de piedra rodantes, y podía albergar a miles.' },
+  },
+  {
+    q: { tr: 'Geleneksel Japon evlerinde oda büyüklüğü neyle ölçülür?', en: 'In traditional Japanese homes, what is room size measured in?', es: 'En las casas japonesas tradicionales, ¿con qué se mide el tamaño de una habitación?' },
+    o: [
+      { tr: 'Tatami hasırı sayısıyla', en: 'The number of tatami mats', es: 'El número de esteras de tatami' },
+      { tr: 'Pencere sayısıyla', en: 'The number of windows', es: 'El número de ventanas' },
+      { tr: 'Kapı sayısıyla', en: 'The number of doors', es: 'El número de puertas' },
+    ],
+    a: 0,
+    why: { tr: 'Bir oda “6 tatami” ya da “8 tatami” diye tanımlanır. Bugün bile emlak ilanlarında bu ölçü kullanılır.', en: 'A room is described as “6 tatami” or “8 tatami”. Property listings still use this measure today.', es: 'Una habitación se describe como de «6 tatamis» u «8 tatamis». Los anuncios inmobiliarios aún usan esta medida.' },
+  },
+  {
+    q: { tr: 'Londra’da Leinster Gardens 23–24 numaralı evlerin sırrı nedir?', en: 'What is the secret of 23–24 Leinster Gardens in London?', es: '¿Cuál es el secreto de los números 23–24 de Leinster Gardens, en Londres?' },
+    o: [
+      { tr: 'Kraliyet ailesine ait gizli bir sığınak', en: 'A secret royal shelter', es: 'Un refugio secreto de la realeza' },
+      { tr: 'Arkası boş, metroyu gizleyen sahte bir cephe', en: 'A fake façade hiding the Underground', es: 'Una fachada falsa que oculta el metro' },
+      { tr: 'Londra’nın en eski evleri', en: 'London’s oldest houses', es: 'Las casas más antiguas de Londres' },
+    ],
+    a: 1,
+    why: { tr: 'Pencereleri boyanmış bu cephenin arkasında, buharlı trenlerin dumanını çıkarmak için açılmış bir metro hattı var.', en: 'Behind this façade with painted windows is an open stretch of Underground line, built to let steam trains vent smoke.', es: 'Tras esta fachada de ventanas pintadas hay un tramo abierto de metro, hecho para que los trenes de vapor soltaran el humo.' },
+  },
+  {
+    q: { tr: 'Roma betonunu bu kadar dayanıklı yapan malzemelerden biri nedir?', en: 'Which ingredient helped make Roman concrete so durable?', es: '¿Qué ingrediente ayudó a que el hormigón romano fuera tan duradero?' },
+    o: [
+      { tr: 'Volkanik kül', en: 'Volcanic ash', es: 'Ceniza volcánica' },
+      { tr: 'Çelik lif', en: 'Steel fibres', es: 'Fibras de acero' },
+      { tr: 'Plastik', en: 'Plastic', es: 'Plástico' },
+    ],
+    a: 0,
+    why: { tr: 'Pozzuoli çevresinden gelen volkanik kül, kireçle tepkimeye girerek özellikle deniz suyunda çok sağlam bir yapı oluşturur.', en: 'Volcanic ash from around Pozzuoli reacts with lime to form a very strong material, especially in seawater.', es: 'La ceniza volcánica de la zona de Pozzuoli reacciona con la cal y forma un material muy resistente, sobre todo en agua de mar.' },
+  },
+  {
+    q: { tr: 'Mısır’daki Büyük Piramit hakkında hangisi doğru?', en: 'Which is true about the Great Pyramid of Giza?', es: '¿Qué es cierto sobre la Gran Pirámide de Guiza?' },
+    o: [
+      { tr: 'Binlerce yıl dünyanın en yüksek yapısıydı', en: 'It was the world’s tallest structure for thousands of years', es: 'Fue la estructura más alta del mundo durante miles de años' },
+      { tr: 'Romalılar tarafından yapıldı', en: 'The Romans built it', es: 'La construyeron los romanos' },
+      { tr: 'İçi tamamen boştur', en: 'It is completely hollow', es: 'Está completamente hueca' },
+    ],
+    a: 0,
+    why: { tr: 'Yaklaşık 3.800 yıl boyunca insan yapımı en yüksek yapı olarak kaldı; bu unvanı bir Orta Çağ katedrali aldı.', en: 'It remained the tallest human-made structure for about 3,800 years, until a medieval cathedral took the title.', es: 'Fue la estructura humana más alta durante unos 3.800 años, hasta que una catedral medieval le quitó el título.' },
+  },
+  {
+    q: { tr: 'Floransa Katedrali’nin dev kubbesini kim tasarladı?', en: 'Who designed the huge dome of Florence Cathedral?', es: '¿Quién diseñó la enorme cúpula de la catedral de Florencia?' },
+    o: [
+      { tr: 'Michelangelo', en: 'Michelangelo', es: 'Miguel Ángel' },
+      { tr: 'Filippo Brunelleschi', en: 'Filippo Brunelleschi', es: 'Filippo Brunelleschi' },
+      { tr: 'Leonardo da Vinci', en: 'Leonardo da Vinci', es: 'Leonardo da Vinci' },
+    ],
+    a: 1,
+    why: { tr: 'Brunelleschi, kubbeyi dev bir ahşap iskele kalıbı kurmadan, tuğlaları balıksırtı düzende örerek yükseltti.', en: 'Brunelleschi raised the dome without a full wooden centring frame, laying bricks in a herringbone pattern.', es: 'Brunelleschi levantó la cúpula sin una cimbra de madera completa, colocando los ladrillos en espiga.' },
+  },
+  {
+    q: { tr: 'Tac Mahal ne amaçla yapıldı?', en: 'What was the Taj Mahal built as?', es: '¿Para qué se construyó el Taj Mahal?' },
+    o: [
+      { tr: 'Bir saray', en: 'A palace', es: 'Un palacio' },
+      { tr: 'Bir anıt mezar', en: 'A mausoleum', es: 'Un mausoleo' },
+      { tr: 'Bir kale', en: 'A fortress', es: 'Una fortaleza' },
+    ],
+    a: 1,
+    why: { tr: 'Babür imparatoru Şah Cihan, onu eşi Mümtaz Mahal’in anısına bir anıt mezar olarak yaptırdı.', en: 'The Mughal emperor Shah Jahan built it as a mausoleum in memory of his wife Mumtaz Mahal.', es: 'El emperador mogol Shah Jahan lo construyó como mausoleo en memoria de su esposa Mumtaz Mahal.' },
+  },
+  {
+    q: { tr: 'Pisa Kulesi aslında neyin parçası?', en: 'What is the Leaning Tower of Pisa actually part of?', es: '¿De qué forma parte realmente la Torre de Pisa?' },
+    o: [
+      { tr: 'Bir kalenin gözetleme kulesi', en: 'A castle’s watchtower', es: 'La torre de vigilancia de un castillo' },
+      { tr: 'Katedralin çan kulesi', en: 'The cathedral’s bell tower', es: 'El campanario de la catedral' },
+      { tr: 'Bir deniz feneri', en: 'A lighthouse', es: 'Un faro' },
+    ],
+    a: 1,
+    why: { tr: 'Kule, Pisa Katedrali’nin ayrı duran çan kulesidir; yanında katedral ve vaftizhane bulunur.', en: 'The tower is the free-standing bell tower of Pisa Cathedral, next to the cathedral and the baptistery.', es: 'La torre es el campanario exento de la catedral de Pisa, junto a la catedral y el baptisterio.' },
+    post: 'pisa-kulesi',
+  },
 ];
 
 export function dayKey(d = new Date()) {
