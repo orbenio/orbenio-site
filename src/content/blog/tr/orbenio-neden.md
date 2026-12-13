@@ -9,6 +9,7 @@ accent: "neden"
 color: lavanta
 key: orbenio-neden
 kind: kose
+draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "İç mimar, Orbenio'nun kurucusu"

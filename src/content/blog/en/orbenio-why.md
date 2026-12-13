@@ -9,6 +9,7 @@ accent: "Why"
 color: lavanta
 key: orbenio-neden
 kind: kose
+draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "Interior architect, founder of Orbenio"
