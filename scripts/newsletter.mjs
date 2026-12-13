@@ -100,9 +100,12 @@ ${big && p.quote ? `<p style="margin:0 0 16px;padding:16px;border-radius:12px;ba
 async function sendBroadcast({ lang, subject, preview, description, html, tagId }) {
   if (await alreadySent(description)) { console.log(`Zaten gönderilmiş: ${description}`); return; }
   const now = new Date();
+  // Site 07:00'de kurulur; mail Kit üzerinden tam 09:00'da (İstanbul, UTC+3) çıkar. Geç kalınırsa 2 dk sonra.
+  const nine = new Date(`${dayKey(now)}T09:00:00+03:00`);
+  const sendAt = new Date(Math.max(nine.getTime(), now.getTime() + 2 * 60000));
   await kit('POST', '/broadcasts', {
     subject, preview_text: preview, description, content: html, public: false,
-    published_at: now.toISOString(), send_at: new Date(now.getTime() + 2 * 60000).toISOString(),
+    published_at: now.toISOString(), send_at: sendAt.toISOString(),
     thumbnail_url: null, thumbnail_alt: null, email_address: null,
     subscriber_filter: [{ all: [{ type: 'tag', ids: [tagId] }], any: null, none: null }],
   });

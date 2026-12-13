@@ -1,7 +1,7 @@
 ---
 title: "Venice doesn't stand on water. It stands on a forest"
 summary: "Venice's palaces and churches rest on countless wooden piles driven into mud. So why doesn't the wood rot?"
-date: 2026-12-15T09:00:00+03:00
+date: 2026-12-15T07:00:00+03:00
 category: "Cities"
 minutes: 4
 cover: "Venice stands on a forest"

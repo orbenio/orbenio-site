@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 import type { Lang } from './i18n';
 
-// Tarihi gelmemiş yazılar yayınlanmaz. Site her sabah 09:00'da (TR) yeniden kurulur.
+// Tarihi gelmemiş yazılar yayınlanmaz. Site her sabah 07:00'de (TR) yeniden kurulur.
 export const isLive = (d: { date: Date; draft: boolean }) => !d.draft && d.date.getTime() <= Date.now();
 
 export async function postsFor(lang: Lang) {
