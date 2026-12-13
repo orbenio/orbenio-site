@@ -9,7 +9,10 @@ accent: "yıkılmıyor?"
 color: lavanta
 key: pisa-kulesi
 kind: video
+video: https://www.youtube.com/shorts/mp68MACVJjU
 sources:
+  - name: "University of Bristol: 500-year-old Leaning Tower of Pisa mystery unveiled by engineers (2018)"
+    url: https://www.bristol.ac.uk/news/2018/may/tower-of-pisa.html
   - name: "John Burland, The Leaning Tower of Pisa Revisited (Imperial College London)"
   - name: "Opera della Primaziale Pisana, Torre di Pisa"
 ---
@@ -29,6 +32,10 @@ Yapım yeniden başladığında ustalar üst katları eğikliğe karşı biraz d
 Eğiklik yüzyıllar boyunca yavaşça arttı. 1990'da kule ziyaretçilere kapatıldı. Mühendisler kuleyi itmek yerine akıllıca bir yol seçti: kuzey tarafın altından çok az miktarda toprak çektiler. Kule kendi ağırlığıyla yavaşça geri oturdu.
 
 > Kurtarma çalışmasıyla kulenin tepesi yaklaşık 40 cm geri çekildi. Kule 2001'de yeniden açıldı.
+
+## Eğdiren toprak, koruyan toprak
+
+Kule eğik ve narin olduğu halde 1280'den bu yana bölgeyi vuran en az dört güçlü depremi hasarsız atlattı. 2018'de 16 mühendisten oluşan bir ekibin yaptığı bir çalışma bunun sırrını açıkladı: Kulenin yüksekliği ve sertliği ile altındaki yumuşak toprak bir araya gelince, kule depremin titreşimiyle aynı ritimde sallanmıyor. Yani kuleyi eğen yumuşak toprak, depremde onu koruyan şey oluyor.
 
 ## Ders: zemin her şeydir
 

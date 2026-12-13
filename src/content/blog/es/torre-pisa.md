@@ -9,7 +9,10 @@ accent: "no se cae"
 color: lavanta
 key: pisa-kulesi
 kind: video
+video: https://www.youtube.com/shorts/7mIg9V9HiHo
 sources:
+  - name: "University of Bristol: 500-year-old Leaning Tower of Pisa mystery unveiled by engineers (2018)"
+    url: https://www.bristol.ac.uk/news/2018/may/tower-of-pisa.html
   - name: "John Burland, The Leaning Tower of Pisa Revisited (Imperial College London)"
   - name: "Opera della Primaziale Pisana, Torre di Pisa"
 ---
@@ -29,6 +32,10 @@ Cuando se reanudaron las obras, los constructores levantaron los pisos superiore
 La inclinación aumentó poco a poco durante siglos. En 1990 la torre se cerró a los visitantes. En lugar de empujarla, los ingenieros eligieron un método ingenioso: retiraron cantidades muy pequeñas de tierra bajo el lado norte. La torre volvió a asentarse despacio con su propio peso.
 
 > Con el rescate, la parte superior de la torre retrocedió unos 40 cm. Reabrió en 2001.
+
+## La tierra que la inclina también la salva
+
+Pese a estar inclinada y ser frágil, la torre ha resistido sin daños al menos cuatro terremotos fuertes que han sacudido la zona desde 1280. Un estudio de 2018 de un equipo de 16 ingenieros explicó por qué: la combinación de la altura y la rigidez de la torre con el suelo blando sobre el que se apoya hace que no vibre al mismo ritmo que el terremoto. El mismo suelo blando que la inclinó es el que la protege cuando tiembla la tierra.
 
 ## La lección: el suelo lo es todo
 

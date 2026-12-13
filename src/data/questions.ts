@@ -344,6 +344,105 @@ export const questions: Question[] = [
     why: { tr: 'Bu süre evin yıkılacağı anlamına gelmez ama piyasa da binaların hızla değer kaybettiği bu bakışı benimsemiştir.', en: 'It doesn’t mean the house falls down, but the market largely shares this view that buildings lose value fast.', es: 'No significa que la casa se caiga, pero el mercado comparte en gran medida esta idea de que los edificios pierden valor rápido.' },
     post: 'japon-evleri',
   },
+  {
+    q: { tr: 'Süleymaniye Camii’nde kandillerin isi nerede toplanıyordu?', en: 'Where was the lamp soot collected in the Süleymaniye Mosque?', es: '¿Dónde se recogía el hollín de las lámparas en la mezquita de Süleymaniye?' },
+    o: [
+      { tr: 'Minarelerin tepesinde', en: 'At the top of the minarets', es: 'En lo alto de los minaretes' },
+      { tr: 'Ana giriş kapısının üstündeki bir odada', en: 'In a room above the main entrance', es: 'En una sala sobre la entrada principal' },
+      { tr: 'Avludaki şadırvanda', en: 'In the courtyard fountain', es: 'En la fuente del patio' },
+    ],
+    a: 1,
+    why: { tr: 'Hava akımı isi giriş kapısının üstündeki odaya taşıyordu; duvarlar temiz kalıyordu.', en: 'The air current carried the soot into the room above the entrance, keeping the walls clean.', es: 'La corriente de aire llevaba el hollín a la sala sobre la entrada y los muros seguían limpios.' },
+    post: 'suleymaniye-is',
+  },
+  {
+    q: { tr: 'Süleymaniye’de toplanan is neye dönüştürülüyordu?', en: 'What was the soot collected at Süleymaniye turned into?', es: '¿En qué se convertía el hollín recogido en Süleymaniye?' },
+    o: [
+      { tr: 'Boyaya', en: 'Wall paint', es: 'Pintura de pared' },
+      { tr: 'Gübreye', en: 'Fertiliser', es: 'Abono' },
+      { tr: 'Mürekkebe', en: 'Ink', es: 'Tinta' },
+    ],
+    a: 2,
+    why: { tr: 'İs, zamk ve suyla karıştırılınca hat ve kitap yazımında kullanılan siyah mürekkep elde edilir.', en: 'Mixed with gum and water, soot makes the black ink used for calligraphy and books.', es: 'Mezclado con goma y agua, el hollín da la tinta negra de la caligrafía y los libros.' },
+    post: 'suleymaniye-is',
+  },
+  {
+    q: { tr: 'Amsterdam’daki bazı kanal evleri neden bilerek öne eğik yapıldı?', en: 'Why were some Amsterdam canal houses built leaning forward on purpose?', es: '¿Por qué algunas casas de los canales de Ámsterdam se construyeron inclinadas a propósito?' },
+    o: [
+      { tr: 'Kancayla çekilen eşyalar cepheye çarpmasın diye', en: 'So goods hoisted with the hook wouldn’t hit the facade', es: 'Para que lo que se subía con el gancho no chocara con la fachada' },
+      { tr: 'Yağmur suyu kanala aksın diye', en: 'So rainwater would run into the canal', es: 'Para que la lluvia cayera al canal' },
+      { tr: 'Daha az vergi ödemek için', en: 'To pay less tax', es: 'Para pagar menos impuestos' },
+    ],
+    a: 0,
+    why: { tr: 'Eğim sayesinde çatıdaki kancayla çekilen yük, duvardan ve camlardan uzakta yükselir.', en: 'Thanks to the lean, loads pulled up by the roof hook rise clear of the wall and windows.', es: 'Gracias a la inclinación, la carga sube lejos del muro y de los cristales.' },
+    post: 'amsterdam-egik',
+  },
+  {
+    q: { tr: 'İngiltere’de pencere vergisi hangi yıl kaldırıldı?', en: 'In what year was the window tax repealed in England?', es: '¿En qué año se abolió el impuesto sobre las ventanas en Inglaterra?' },
+    o: [
+      { tr: '1696', en: '1696', es: '1696' },
+      { tr: '1926', en: '1926', es: '1926' },
+      { tr: '1851', en: '1851', es: '1851' },
+    ],
+    a: 2,
+    why: { tr: '1696’da başlayan vergi, ışıksızlığın sağlığa zararını anlatan doktorların baskısıyla 1851’de kaldırıldı.', en: 'Introduced in 1696, it was repealed in 1851 after doctors argued that lack of light harmed health.', es: 'Creado en 1696, se abolió en 1851 tras la presión de los médicos sobre los daños de la falta de luz.' },
+    post: 'pencere-vergisi',
+  },
+  {
+    q: { tr: '"Gün ışığında soygun" deyiminin pencere vergisinden geldiği doğru mu?', en: 'Is it true that "daylight robbery" comes from the window tax?', es: '¿Es cierto que "daylight robbery" viene del impuesto sobre las ventanas?' },
+    o: [
+      { tr: 'Evet, kesin olarak biliniyor', en: 'Yes, it’s well documented', es: 'Sí, está bien documentado' },
+      { tr: 'Bunu destekleyen bir kanıt yok', en: 'There’s no evidence for it', es: 'No hay pruebas de ello' },
+      { tr: 'Deyim Fransızcadan geliyor', en: 'It comes from French', es: 'Viene del francés' },
+    ],
+    a: 1,
+    why: { tr: 'Bu açıklama çok yaygın ama bilimsel bir dayanağı bulunmuyor.', en: 'The story is popular, but no scholarly source supports it.', es: 'La historia es muy popular, pero ninguna fuente académica la respalda.' },
+    post: 'pencere-vergisi',
+  },
+  {
+    q: { tr: 'Taipei 101’in tepesindeki dev küre ne kadar ağır?', en: 'How heavy is the giant sphere at the top of Taipei 101?', es: '¿Cuánto pesa la enorme esfera de lo alto del Taipei 101?' },
+    o: [
+      { tr: '660 ton', en: '660 tonnes', es: '660 toneladas' },
+      { tr: '66 ton', en: '66 tonnes', es: '66 toneladas' },
+      { tr: '6.600 ton', en: '6,600 tonnes', es: '6.600 toneladas' },
+    ],
+    a: 0,
+    why: { tr: '660 tonluk sarkaç, dünyanın en büyük ayarlı kütle sönümleyicisi olarak Guinness rekoru sahibi.', en: 'The 660-tonne pendulum holds the Guinness record for the largest tuned mass damper.', es: 'El péndulo de 660 toneladas tiene el récord Guinness al mayor amortiguador de masa sintonizado.' },
+    post: 'taipei-sarkac',
+  },
+  {
+    q: { tr: 'Roma betonundaki beyaz kireç taneleri ne işe yarıyor?', en: 'What do the white lime lumps in Roman concrete do?', es: '¿Para qué sirven los grumos blancos de cal del hormigón romano?' },
+    o: [
+      { tr: 'Betonu daha beyaz gösteriyor', en: 'They make the concrete look whiter', es: 'Hacen que el hormigón parezca más blanco' },
+      { tr: 'Çatlaklara su girince çözünüp onları dolduruyor', en: 'They dissolve and fill cracks when water gets in', es: 'Se disuelven y rellenan las grietas cuando entra agua' },
+      { tr: 'Hiçbir işe yaramıyor, karıştırma hatası', en: 'Nothing, they’re a mixing mistake', es: 'Nada, son un error de mezcla' },
+    ],
+    a: 1,
+    why: { tr: 'MIT’nin 2023 çalışmasına göre bu taneler betona kendini onarma özelliği veriyor.', en: 'According to MIT’s 2023 study, these lumps give the concrete its self-healing ability.', es: 'Según el estudio del MIT de 2023, estos grumos dan al hormigón su capacidad de autorrepararse.' },
+    post: 'roma-betonu',
+  },
+  {
+    q: { tr: 'İngilizcedeki "kiosk" kelimesi hangi yapıdan geliyor?', en: 'Which building does the English word "kiosk" come from?', es: '¿De qué edificio viene la palabra "quiosco"?' },
+    o: [
+      { tr: 'Roma tapınağından', en: 'A Roman temple', es: 'De un templo romano' },
+      { tr: 'Japon çay evinden', en: 'A Japanese tea house', es: 'De una casa de té japonesa' },
+      { tr: 'Osmanlı bahçe köşkünden', en: 'The Ottoman garden pavilion (köşk)', es: 'Del pabellón de jardín otomano (köşk)' },
+    ],
+    a: 2,
+    why: { tr: 'Farsça kökenli köşk kelimesi Türkçeden İtalyanca ve Fransızcaya, oradan da İngilizceye geçti.', en: 'The Persian-rooted word köşk passed from Turkish into Italian and French, then into English.', es: 'La palabra köşk, de origen persa, pasó del turco al italiano y al francés, y de ahí a otros idiomas.' },
+    post: 'kiosk-kosk',
+  },
+  {
+    q: { tr: 'Pisa Kulesi depremlerde neden yıkılmadı?', en: 'Why hasn’t the Leaning Tower of Pisa collapsed in earthquakes?', es: '¿Por qué la Torre de Pisa no se ha caído con los terremotos?' },
+    o: [
+      { tr: 'İçinde çelik bir iskelet var', en: 'It has a steel frame inside', es: 'Tiene una estructura de acero dentro' },
+      { tr: 'Yumuşak toprak sayesinde depremle aynı ritimde sallanmıyor', en: 'Thanks to the soft soil it doesn’t shake in step with the quake', es: 'Gracias al suelo blando no vibra al ritmo del terremoto' },
+      { tr: 'Bölgede hiç deprem olmadı', en: 'There have been no earthquakes there', es: 'Nunca ha habido terremotos allí' },
+    ],
+    a: 1,
+    why: { tr: '2018’deki çalışmaya göre kuleyi eğen yumuşak toprak, depremde onu koruyan şey oluyor.', en: 'A 2018 study found the same soft soil that tilts the tower protects it in earthquakes.', es: 'Un estudio de 2018 halló que el mismo suelo blando que la inclina la protege en los terremotos.' },
+    post: 'pisa-kulesi',
+  },
 ];
 
 export function dayKey(d = new Date()) {

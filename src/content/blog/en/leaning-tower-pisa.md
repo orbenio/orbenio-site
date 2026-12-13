@@ -9,7 +9,10 @@ accent: "fall?"
 color: lavanta
 key: pisa-kulesi
 kind: video
+video: https://www.youtube.com/shorts/AV4NuaOWW6Q
 sources:
+  - name: "University of Bristol: 500-year-old Leaning Tower of Pisa mystery unveiled by engineers (2018)"
+    url: https://www.bristol.ac.uk/news/2018/may/tower-of-pisa.html
   - name: "John Burland, The Leaning Tower of Pisa Revisited (Imperial College London)"
   - name: "Opera della Primaziale Pisana, Torre di Pisa"
 ---
@@ -29,6 +32,10 @@ When work resumed, the builders made the upper floors slightly steeper to compen
 The lean grew slowly over the centuries. In 1990 the tower was closed to visitors. Rather than pushing it, engineers chose a clever approach: they removed very small amounts of soil from under the north side. The tower slowly settled back under its own weight.
 
 > The rescue work pulled the top of the tower back by about 40 cm. It reopened in 2001.
+
+## The soil that tilts it also saves it
+
+Leaning and fragile as it is, the tower has come through at least four strong earthquakes that have hit the region since 1280 without damage. A 2018 study by a team of 16 engineers explained why: the combination of the tower's height and stiffness with the soft soil beneath it means the tower doesn't vibrate in step with earthquake shaking. The same soft soil that made it lean is what protects it in an earthquake.
 
 ## The lesson: the ground is everything
 
