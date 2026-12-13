@@ -115,7 +115,7 @@ async function sendBroadcast({ lang, subject, preview, description, html, tagId 
 async function daily() {
   const today = dayKey(new Date());
   for (const lang of ['tr', 'en', 'es']) {
-    const post = loadPosts(lang).find((p) => p.data.kind === 'bilgi' && dayKey(p.date) === today && p.date <= new Date());
+    const post = loadPosts(lang).find((p) => p.data.kind === 'bilgi' && dayKey(p.date) === today);
     if (!post) { console.log(`[${lang}] Bugün günlük bülten için bilgi yazısı yok.`); continue; }
     const tag = await syncTag(TXT[lang].dailyTag, FORMS.daily[lang]);
     if (!tag.count) { console.log(`[${lang}] Günlük abone yok.`); continue; }
@@ -126,7 +126,7 @@ async function daily() {
 async function weekly() {
   const now = new Date(); const today = dayKey(now); const weekAgo = new Date(now.getTime() - 7 * 86400000);
   for (const lang of ['tr', 'en', 'es']) {
-    const posts = loadPosts(lang).filter((p) => p.date <= now && p.date > weekAgo).sort((a, b) => b.date - a.date);
+    const posts = loadPosts(lang).filter((p) => dayKey(p.date) <= today && dayKey(p.date) > dayKey(weekAgo)).sort((a, b) => b.date - a.date);
     if (!posts.length) { console.log(`[${lang}] Bu hafta yazı yok.`); continue; }
     const tag = await syncTag(TXT[lang].weeklyTag, FORMS.weekly[lang]);
     if (!tag.count) { console.log(`[${lang}] Haftalık abone yok.`); continue; }
