@@ -1,6 +1,6 @@
 ---
 title: "Hola, soy Yaren. ¿Por qué creé Orbenio?"
-summary: "En un taller de vidrieras vi cómo cambiaban los colores cuando la luz atravesaba el cristal. Orbenio nació de las ganas de compartir esa diferencia con todos."
+summary: "Un detalle diminuto puede cambiar tu forma de ver todo un espacio. Orbenio nació de las ganas de compartir esa diferencia con todos."
 date: 2026-12-13T21:30:00+03:00
 category: "Columna"
 minutes: 3
@@ -9,14 +9,13 @@ accent: "Por qué"
 color: lavanta
 key: orbenio-neden
 kind: kose
-draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "Arquitecta de interiores, fundadora de Orbenio"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 
-Cuando fui a un taller de vidrieras, elegir los colores era la parte más divertida. Pero cuando la luz llegaba por detrás del cristal, ya no estaba mirando el mismo color que había visto sobre la mesa. Es una de las cosas que más me gustan de la arquitectura de interiores: cuando cambia la luz o un material, el lugar que acababas de mirar se te muestra de otra manera. Una vez que ves esa diferencia, empiezas a buscarla también en otros espacios.
+Una de las cosas que más me gustan de la arquitectura de interiores es cómo un detalle diminuto puede cambiar mi forma de ver todo un espacio. A veces mi mirada se queda en un motivo de azulejos que se repite a lo largo de una pared; otras, en el borde ligeramente irregular de una cerámica hecha a mano. Y a veces el color que deja en el suelo la luz que atraviesa una vidriera me hace descubrir un rincón en el que no me fijé al entrar en la habitación. Cuando empiezas a mirar así, ves algo nuevo incluso en los lugares por los que pasas cada día.
 
 Eso es, más o menos, lo que quería cuando creé Orbenio. Que leas un artículo y, al día siguiente, entres en una tienda y mires su espacio de otra forma. Que veas un vídeo y descubras un detalle que nunca habías notado en un edificio por delante del que pasas desde hace años. Para mí, eso es el conocimiento útil: no se queda donde lo lees, se mezcla con tu vida diaria.
 

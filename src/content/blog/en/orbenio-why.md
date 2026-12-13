@@ -1,6 +1,6 @@
 ---
 title: "Hi, I'm Yaren. Why did I start Orbenio?"
-summary: "In a stained-glass workshop, I saw colours change once the light came through the glass. Orbenio grew out of wanting to share that kind of difference with everyone."
+summary: "A tiny detail can change the way you see an entire space. Orbenio grew out of wanting to share that difference with everyone."
 date: 2026-12-13T21:30:00+03:00
 category: "Column"
 minutes: 3
@@ -9,14 +9,13 @@ accent: "Why"
 color: lavanta
 key: orbenio-neden
 kind: kose
-draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "Interior architect, founder of Orbenio"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 
-When I visited a stained-glass workshop, choosing the colours was the most enjoyable part. But once light came through from behind the glass, I was no longer looking at the same colour I had seen on the table. That is one of the things I love most about interior architecture: when the light or a material changes, the place you were just looking at appears to you in a different way. Once you have seen that difference, you start looking for it in other spaces too.
+One of the things I love most about interior architecture is how a tiny detail can change the way I see an entire space. Sometimes my eye catches on a tile pattern repeating along a wall, sometimes on the slightly uneven edge of a handmade ceramic. And sometimes the colour that light leaves on the floor after passing through stained glass makes me notice a corner I never looked at when I first walked into the room. Once you start looking this way, you see something new even in places you pass every day.
 
 That is more or less what I wanted when I started Orbenio. That you read an article and, the next day, walk into a shop and see its space differently. That you watch a video and notice a detail you had never seen on a building you have walked past for years. For me, that is what useful knowledge is: it doesn't stay where you read it, it becomes part of your daily life.
 
