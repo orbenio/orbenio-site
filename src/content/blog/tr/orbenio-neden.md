@@ -13,6 +13,7 @@ draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "İç mimar, Orbenio'nun kurucusu"
+  photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 
 Bir vitray atölyesine gittiğimde renk seçmek işin en keyifli kısmıydı. Ama camın arkasına ışık geldiğinde, masada gördüğüm renkle artık aynı şeye bakmıyordum. İç mimarlıkta en sevdiğim şeylerden biri de bu: Işık ya da bir malzeme değişince, az önce baktığın yer sana başka türlü görünüyor. Farkı bir kere gördün mü, onu başka mekânlarda da aramaya başlıyorsun.

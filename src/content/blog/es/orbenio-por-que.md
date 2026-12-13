@@ -13,6 +13,7 @@ draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "Arquitecta de interiores, fundadora de Orbenio"
+  photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 
 Cuando fui a un taller de vidrieras, elegir los colores era la parte más divertida. Pero cuando la luz llegaba por detrás del cristal, ya no estaba mirando el mismo color que había visto sobre la mesa. Es una de las cosas que más me gustan de la arquitectura de interiores: cuando cambia la luz o un material, el lugar que acababas de mirar se te muestra de otra manera. Una vez que ves esa diferencia, empiezas a buscarla también en otros espacios.

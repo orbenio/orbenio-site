@@ -13,6 +13,7 @@ draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "Interior architect, founder of Orbenio"
+  photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 
 When I visited a stained-glass workshop, choosing the colours was the most enjoyable part. But once light came through from behind the glass, I was no longer looking at the same colour I had seen on the table. That is one of the things I love most about interior architecture: when the light or a material changes, the place you were just looking at appears to you in a different way. Once you have seen that difference, you start looking for it in other spaces too.
