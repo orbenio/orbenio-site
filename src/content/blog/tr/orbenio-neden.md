@@ -9,6 +9,13 @@ accent: "neden"
 color: lavanta
 key: orbenio-neden
 kind: kose
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Stained-glass_window_light_%40_%C3%89glise_des_Jacobins_de_Toulouse.jpg/1920px-Stained-glass_window_light_%40_%C3%89glise_des_Jacobins_de_Toulouse.jpg
+  alt: "Vitraydan geçen ışığın kiremit rengi zemine düşürdüğü renkli lekeler, Toulouse'daki Jacobins Kilisesi"
+  credit: "Rémih, Église des Jacobins de Toulouse"
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: https://commons.wikimedia.org/wiki/File:Stained-glass_window_light_%40_%C3%89glise_des_Jacobins_de_Toulouse.jpg
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "İç mimar, Orbenio'nun kurucusu"
