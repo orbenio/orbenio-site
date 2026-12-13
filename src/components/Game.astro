@@ -14,6 +14,11 @@ const groups = posts
   .map((p) => ({ title: p.data.title, url: `${prefix(lang)}/blog/${slugOf(p.id)}/`, items: qs.filter((q) => q.post === p.data.key) }))
   .filter((gr) => gr.items.length > 0);
 const bonus = qs.filter((q) => !q.post);
+// Yazı soruları (en yeni yazı önce), sonra genel sorular. Sayfada 5'er 5'er açılır, günde en fazla 30.
+const all = [
+  ...groups.flatMap((gr) => gr.items.map((q) => ({ ...q, url: gr.url, title: gr.title }))),
+  ...bonus.map((q) => ({ ...q, url: null as string | null, title: g.bonusTitle })),
+];
 const alternates = Object.fromEntries(langs.map((l) => [l, `${prefix(l)}/${t[l].game.slug}/`]));
 ---
 <Layout lang={lang} title={g.title} description={g.sub} alternates={alternates} active="game">
@@ -23,25 +28,13 @@ const alternates = Object.fromEntries(langs.map((l) => [l, `${prefix(l)}/${t[l].
       <h1 class="h hero-h" style="margin-top: 18px; font-size: 52px; line-height: 1.08">{g.title}</h1>
       <p style="margin: 18px 0 0; font-size: 20px; line-height: 1.5; max-width: 620px">{g.sub}</p>
 
-      {groups.map((gr) => (
-        <div style="margin-top: 48px">
-          <p class="eyebrow" style="font-size: 13px">{g.fromPost}</p>
-          <h2 class="h" style="margin-top: 8px; font-size: 26px; line-height: 1.2"><a href={gr.url}>{gr.title}</a></h2>
-          <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 18px">
-            {gr.items.map((q) => <Quiz lang={lang} qid={q.qid} q={q.q} o={q.o} a={q.a} why={q.why} postUrl={gr.url} />)}
-          </div>
-        </div>
-      ))}
-
-      {bonus.length > 0 && (
-        <div style="margin-top: 56px">
-          <p class="eyebrow" style="font-size: 13px">{g.bonusEyebrow}</p>
-          <h2 class="h" style="margin-top: 8px; font-size: 26px">{g.bonusTitle}</h2>
-          <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 18px">
-            {bonus.map((q) => <Quiz lang={lang} qid={q.qid} q={q.q} o={q.o} a={q.a} why={q.why} />)}
-          </div>
-        </div>
-      )}
+      <div id="game-list" style="display: flex; flex-direction: column; gap: 18px; margin-top: 40px">
+        {all.map((q) => <Quiz lang={lang} qid={q.qid} q={q.q} o={q.o} a={q.a} why={q.why} postUrl={q.url} postTitle={q.title} />)}
+      </div>
+      <div class="game-next" id="game-next" hidden data-batch={g.batchDone} data-all={g.allDone} data-max={g.dayMax}>
+        <p id="game-next-msg" class="h" style="font-size: 24px; line-height: 1.25"></p>
+        <button type="button" id="game-more" class="btn btn-dark">{g.more}</button>
+      </div>
     </div>
     <aside class="game-aside" style="flex: 1 1 300px; min-width: 0; background: #FFE135; border-radius: 28px; padding: 32px">
       <div style="display: flex; justify-content: space-between; align-items: center"><p class="eyebrow" style="font-size: 14px">{g.weekly.toLocaleUpperCase(s.htmlLang)}</p><Eye size={44} /></div>
@@ -54,4 +47,40 @@ const alternates = Object.fromEntries(langs.map((l) => [l, `${prefix(l)}/${t[l].
       <p style="margin: 12px 0 0; font-size: 13px">{g.note}</p>
     </aside>
   </section>
+  <script>
+    import { loadState, todayKey } from '../game-state';
+    const BATCH = 5, DAY_MAX = 30;
+    const list = document.getElementById('game-list');
+    if (list) {
+      const next = document.getElementById('game-next')!;
+      const msg = document.getElementById('game-next-msg')!;
+      const more = document.getElementById('game-more') as HTMLButtonElement;
+      const cards = [...list.querySelectorAll<HTMLElement>('.quiz')];
+      const answered = () => loadState().answers;
+      let shown: HTMLElement[] = [];
+      const todayCount = () => Object.values(answered()).filter((x: any) => x.d === todayKey()).length;
+      const open = () => {
+        const a = answered();
+        const left = DAY_MAX - todayCount();
+        const pool = cards.filter((c) => !a[c.dataset.qid!]);
+        shown = pool.slice(0, Math.max(0, Math.min(BATCH, left)));
+        cards.forEach((c) => (c.hidden = !shown.includes(c)));
+        update();
+      };
+      const update = () => {
+        const a = answered();
+        const batchDone = shown.every((c) => a[c.dataset.qid!]);
+        const remaining = cards.filter((c) => !a[c.dataset.qid!]).length;
+        const ds = next.dataset;
+        if (!batchDone) { next.hidden = true; return; }
+        next.hidden = false;
+        if (remaining === 0) { msg.textContent = ds.all!; more.hidden = true; }
+        else if (todayCount() >= DAY_MAX) { msg.textContent = ds.max!; more.hidden = true; }
+        else { msg.textContent = shown.length ? ds.batch! : ''; more.hidden = false; }
+      };
+      more.addEventListener('click', () => { open(); list.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+      document.addEventListener('quiz-answered', update);
+      open();
+    }
+  </script>
 </Layout>

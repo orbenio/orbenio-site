@@ -6,6 +6,7 @@ const { lang, qid, q, o, a, why, postUrl, postTitle } = Astro.props;
 const g = t[lang].game;
 ---
 <div class="quiz" data-qid={qid} data-a={a} data-ok={g.correct} data-no={g.wrong} data-was={g.answerWas}>
+  {postTitle && postUrl && <p class="quiz-from">{g.fromPost}: <a href={postUrl}>{postTitle}</a></p>}
   <p class="quiz-q">{q}</p>
   <div class="quiz-opts">
     {o.map((label, i) => <button type="button" data-i={i}>{label}</button>)}
@@ -45,6 +46,7 @@ const g = t[lang].game;
       const c = Number(b.dataset.i);
       s.answers[id] = { c, ok: c === Number(el.dataset.a), d: todayKey() };
       saveState(s); show(el, c); paintStats();
+      document.dispatchEvent(new CustomEvent('quiz-answered'));
     }));
   });
   paintStats();
