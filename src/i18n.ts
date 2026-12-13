@@ -27,6 +27,7 @@ export const t = {
   tr: {
     htmlLang: 'tr',
     freqLabel: 'Ne sıklıkla?', freqDaily: 'Günlük', freqDailyHint: 'Her sabah 09:00’da günün yazısı', freqWeekly: 'Haftalık', freqWeeklyHint: 'Pazar sabahı haftanın özeti',
+    push: { btn: 'Yeni yazı çıkınca bildirim al', short: 'Bildirim al', on: 'Bildirimler açık ✓', or: 'Ya da e-posta yerine:', denied: 'Bildirimler engelli. Tarayıcı ayarlarından orbenio.agency için izin verebilirsin.', ios: 'iPhone\'da önce Paylaş → Ana Ekrana Ekle, sonra siteyi oradan açıp butona bas.', unsupported: 'Bu tarayıcı bildirimleri desteklemiyor.' },
     column: 'Köşe yazısı', columnsTitle: 'Köşe yazıları', columnsSub: 'Her hafta gerçek bir kişi, kendi gözünden.', writer: 'Yazan', photo: 'Fotoğraf', inlineCta: 'Bu tür bilgilerin her hafta e‑postana gelmesini ister misin?', inlineBtn: 'Bültene katıl',
     emailPh: 'ornek@mail.com',
     newsOk: 'Neredeyse tamam! E-postana gelen onay linkine tıkla.',
@@ -62,6 +63,7 @@ export const t = {
   en: {
     htmlLang: 'en',
     freqLabel: 'How often?', freqDaily: 'Daily', freqDailyHint: 'Today’s article every morning at 9:00 (Istanbul)', freqWeekly: 'Weekly', freqWeeklyHint: 'The week in review on Sunday morning',
+    push: { btn: 'Get notified about new articles', short: 'Notifications', on: 'Notifications on ✓', or: 'Or instead of email:', denied: 'Notifications are blocked. You can allow them for orbenio.agency in your browser settings.', ios: 'On iPhone, first tap Share → Add to Home Screen, then open the site from there and tap the button.', unsupported: 'This browser does not support notifications.' },
     column: 'Column', columnsTitle: 'Columns', columnsSub: 'Every week, a real person, through their own eyes.', writer: 'Written by', photo: 'Photo', inlineCta: 'Want facts like this in your inbox every week?', inlineBtn: 'Join the newsletter',
     emailPh: 'you@email.com',
     newsOk: 'Almost there! Click the confirmation link we just emailed you.',
@@ -97,6 +99,7 @@ export const t = {
   es: {
     htmlLang: 'es',
     freqLabel: '¿Con qué frecuencia?', freqDaily: 'Diario', freqDailyHint: 'El artículo del día cada mañana a las 9:00 (Estambul)', freqWeekly: 'Semanal', freqWeeklyHint: 'El resumen de la semana el domingo por la mañana',
+    push: { btn: 'Recibir avisos de nuevos artículos', short: 'Avisos', on: 'Avisos activados ✓', or: 'O en lugar del correo:', denied: 'Los avisos están bloqueados. Puedes permitirlos para orbenio.agency en los ajustes del navegador.', ios: 'En iPhone, primero toca Compartir → Añadir a pantalla de inicio, abre la web desde allí y toca el botón.', unsupported: 'Este navegador no admite avisos.' },
     column: 'Columna', columnsTitle: 'Columnas', columnsSub: 'Cada semana, una persona real, desde su propia mirada.', writer: 'Escrito por', photo: 'Foto', inlineCta: '¿Quieres datos como este en tu correo cada semana?', inlineBtn: 'Únete al boletín',
     emailPh: 'tu@correo.com',
     newsOk: '¡Casi listo! Haz clic en el enlace de confirmación que te hemos enviado.',
@@ -130,6 +133,9 @@ export const t = {
     metaDesc: 'Orbenio: un artículo nuevo cada día sobre arquitectura, historia y ciudades. Aprende algo nuevo cada día.',
   },
 } as const;
+
+// OneSignal web bildirimleri (App ID gizli değildir)
+export const oneSignalAppId = '57b79b31-22fd-4740-a537-d0d9186de440';
 
 export const colors = { sari: '#FFE135', mavi: '#4CC9FF', pembe: '#FF7AC0', lavanta: '#B79BFF' };
 

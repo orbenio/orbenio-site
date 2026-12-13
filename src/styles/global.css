@@ -119,3 +119,10 @@ img { max-width: 100%; }
 .author-by { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #3E6F5E; }
 .author-name { font-size: 20px; font-weight: 800; margin-top: 2px !important; }
 .author-role { font-size: 15px; color: #3E6F5E; margin-top: 2px !important; }
+.head-bell { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--yesil); background: #fff; font-size: 19px; cursor: pointer; line-height: 1; }
+.head-bell.on { background: #FFE135; }
+.push-box { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 4px; padding-top: 18px; border-top: 1px dashed #B9C9C2; font-size: 15px; }
+.push-btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border: 1.5px solid var(--yesil); border-radius: 999px; background: #fff; color: var(--yesil); font: inherit; font-weight: 700; cursor: pointer; }
+.news .push-btn.on { background: #fff; color: var(--yesil); }
+.push-msg { flex-basis: 100%; margin: 0; font-size: 14px; font-weight: 700; }
+.push-msg:empty { display: none; }

@@ -57,3 +57,8 @@ jobs:
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: node scripts/newsletter.mjs auto
+      - name: Web bildirimi (yeni yazılar)
+        if: always()
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: node scripts/push.mjs

@@ -23,5 +23,10 @@ const weekly = `https://app.kit.com/forms/${kitForms.weekly[lang]}/subscriptions
       <button type="submit">{s.subscribe}</button>
     </div>
     <p class="news-msg" role="status" aria-live="polite" style="margin: 0; font-weight: 700; font-size: 16px"></p>
+    <div class="push-box">
+      <span>{s.push.or}</span>
+      <button type="button" class="push-btn" data-push>🔔 <span>{s.push.btn}</span></button>
+      <p class="push-msg" role="status" aria-live="polite"></p>
+    </div>
   </form>
 </div>

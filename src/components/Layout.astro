@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { t, langs, prefix, social, handles, type Lang } from '../i18n';
+import { t, langs, prefix, social, handles, oneSignalAppId, type Lang } from '../i18n';
 interface Props { lang: Lang; title?: string; description?: string; alternates?: Partial<Record<Lang, string>>; active?: string }
 const { lang, title, description, alternates, active } = Astro.props;
 const s = t[lang];
@@ -25,9 +25,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:site_name" content="Orbenio" />
   <meta property="og:url" content={canonical} />
   <meta name="theme-color" content="#FF5A1F" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icon-256.png" />
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
   <link rel="preload" href="/fonts/Unbounded-ExtraBold.woff2" as="font" type="font/woff2" crossorigin />
 </head>
-<body>
+<body data-lang={lang} data-push-on={s.push.on} data-push-btn={s.push.btn} data-push-denied={s.push.denied} data-push-ios={s.push.ios} data-push-unsupported={s.push.unsupported} data-os-app={oneSignalAppId}>
   <header class="site-header">
     <div class="wrap">
       <a href={`${p}/`} aria-label="Orbenio"><img src="/logo.svg" alt="Orbenio" width="165" height="40" style="height: 40px; width: auto; display: block" /></a>
@@ -42,6 +45,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         <div class="langs">
           {langs.map((l) => <a href={alt[l]} class:list={[{ on: l === lang }]} hreflang={l} lang={l}>{l.toUpperCase()}</a>)}
         </div>
+        <button type="button" class="head-bell" data-push data-compact aria-label={s.push.btn} title={s.push.btn}>🔔</button>
         <a class="head-cta" href="#bulten">{s.join}</a>
       </div>
     </div>
@@ -89,6 +93,37 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         } finally { btn.disabled = false; }
       });
     });
+    // Web bildirimleri (OneSignal). Abone olanlara her sabah yeni yazılar için bildirim gider; dil etiketiyle.
+    (() => {
+      const b = document.body.dataset;
+      const btns = document.querySelectorAll<HTMLButtonElement>('[data-push]');
+      const say = (t: string) => document.querySelectorAll<HTMLElement>('.push-msg').forEach((m) => (m.textContent = t));
+      const paint = (on: boolean) => btns.forEach((x) => {
+        x.classList.toggle('on', on);
+        if (x.dataset.compact === undefined) (x.querySelector('span') as HTMLElement).textContent = on ? b.pushOn! : b.pushBtn!;
+        else x.title = on ? b.pushOn! : b.pushBtn!;
+      });
+      const w = window as any;
+      w.OneSignalDeferred = w.OneSignalDeferred || [];
+      w.OneSignalDeferred.push(async (OS: any) => {
+        await OS.init({ appId: b.osApp, serviceWorkerParam: { scope: '/' }, serviceWorkerPath: 'OneSignalSDKWorker.js' });
+        const sync = () => { const on = !!OS.User.PushSubscription.optedIn; paint(on); if (on) OS.User.addTag('lang', b.lang); };
+        sync();
+        OS.User.PushSubscription.addEventListener('change', sync);
+        btns.forEach((x) => x.addEventListener('click', async () => {
+          if (x.dataset.compact !== undefined && !OS.User.PushSubscription.optedIn) { document.getElementById('bulten')?.scrollIntoView({ behavior: 'smooth' }); }
+          const ios = /iPhone|iPad/.test(navigator.userAgent) && !(navigator as any).standalone;
+          if (!OS.Notifications.isPushSupported()) { say(ios ? b.pushIos! : b.pushUnsupported!); return; }
+          if (OS.User.PushSubscription.optedIn) { say(b.pushOn!); return; }
+          if (Notification.permission === 'denied') { say(b.pushDenied!); return; }
+          await OS.User.PushSubscription.optIn();
+          sync();
+          if (Notification.permission === 'denied') say(b.pushDenied!); else if (OS.User.PushSubscription.optedIn) say(b.pushOn!);
+        }));
+      });
+      // SDK yüklenemezse (engelleyici vb.) butonlar yine de bir şey söylesin
+      btns.forEach((x) => x.addEventListener('click', () => { if (!w.OneSignal) say(b.pushUnsupported!); }));
+    })();
     document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => {
       b.addEventListener('click', async () => {
         try { await navigator.clipboard.writeText(location.href); b.textContent = b.dataset.done || 'OK'; } catch {}
