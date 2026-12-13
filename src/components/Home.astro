@@ -12,6 +12,7 @@ const p = prefix(lang);
 const posts = await postsFor(lang);
 const latest = posts[0];
 const rest = posts.slice(0, 6);
+const columns = posts.filter((x) => x.data.kind === 'kose').slice(0, 3);
 const accounts = [
   social.youtube && { name: 'YouTube', label: 'Orbenio', href: social.youtube },
   { name: 'Instagram', label: handles[lang], href: social.instagram[lang] },
@@ -58,6 +59,15 @@ const channels = [
       <div style="text-align: center; margin-top: 44px"><a class="btn" href={`${p}/blog/`}>{s.allPosts}</a></div>
     </div>
   </section>
+
+  {columns.length > 0 && (
+    <section id="kose" class="wrap" style="padding-top: 88px">
+      <h2 class="h h2-big" style="font-size: 48px">{s.columnsTitle}</h2>
+      <p style="margin: 12px 0 0; font-size: 19px">{s.columnsSub}</p>
+      <div class="grid" style="margin-top: 44px">{columns.map((post) => <PostCard post={post} lang={lang} bg="#F5F7F6" />)}</div>
+    </section>
+  )}
+
 
   <section class="wrap" style="padding-top: 88px; padding-bottom: 8px">
     <a href={`${p}/${s.game.slug}/`} style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; background: #B79BFF; border-radius: 32px; padding: 48px">

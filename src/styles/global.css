@@ -112,3 +112,10 @@ img { max-width: 100%; }
 .freq b { font-size: 16px; }
 .freq small { font-size: 13px; line-height: 1.35; }
 .freq label:has(input:checked) { background: var(--yesil); color: #fff; }
+.author-box { display: flex; align-items: center; gap: 18px; margin: 48px 0 0; padding: 22px 24px; background: #F5F7F6; border-radius: 22px; }
+.author-box img, .author-ini { width: 64px; height: 64px; border-radius: 50%; flex: none; object-fit: cover; }
+.author-ini { display: flex; align-items: center; justify-content: center; background: #B79BFF; color: #0E4A36; font-weight: 800; font-size: 22px; }
+.author-box p { margin: 0; }
+.author-by { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #3E6F5E; }
+.author-name { font-size: 20px; font-weight: 800; margin-top: 2px !important; }
+.author-role { font-size: 15px; color: #3E6F5E; margin-top: 2px !important; }

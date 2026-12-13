@@ -27,7 +27,7 @@ export const t = {
   tr: {
     htmlLang: 'tr',
     freqLabel: 'Ne sıklıkla?', freqDaily: 'Günlük', freqDailyHint: 'Her sabah 09:00’da günün yazısı', freqWeekly: 'Haftalık', freqWeeklyHint: 'Pazar sabahı haftanın özeti',
-    photo: 'Fotoğraf', inlineCta: 'Bu tür bilgilerin her hafta e‑postana gelmesini ister misin?', inlineBtn: 'Bültene katıl',
+    column: 'Köşe yazısı', columnsTitle: 'Köşe yazıları', columnsSub: 'Her hafta gerçek bir kişi, kendi gözünden.', writer: 'Yazan', photo: 'Fotoğraf', inlineCta: 'Bu tür bilgilerin her hafta e‑postana gelmesini ister misin?', inlineBtn: 'Bültene katıl',
     emailPh: 'ornek@mail.com',
     newsOk: 'Neredeyse tamam! E-postana gelen onay linkine tıkla.',
     newsErr: 'Bir sorun oldu, lütfen tekrar dene.',
@@ -62,7 +62,7 @@ export const t = {
   en: {
     htmlLang: 'en',
     freqLabel: 'How often?', freqDaily: 'Daily', freqDailyHint: 'Today’s article every morning at 9:00 (Istanbul)', freqWeekly: 'Weekly', freqWeeklyHint: 'The week in review on Sunday morning',
-    photo: 'Photo', inlineCta: 'Want facts like this in your inbox every week?', inlineBtn: 'Join the newsletter',
+    column: 'Column', columnsTitle: 'Columns', columnsSub: 'Every week, a real person, through their own eyes.', writer: 'Written by', photo: 'Photo', inlineCta: 'Want facts like this in your inbox every week?', inlineBtn: 'Join the newsletter',
     emailPh: 'you@email.com',
     newsOk: 'Almost there! Click the confirmation link we just emailed you.',
     newsErr: 'Something went wrong, please try again.',
@@ -97,7 +97,7 @@ export const t = {
   es: {
     htmlLang: 'es',
     freqLabel: '¿Con qué frecuencia?', freqDaily: 'Diario', freqDailyHint: 'El artículo del día cada mañana a las 9:00 (Estambul)', freqWeekly: 'Semanal', freqWeeklyHint: 'El resumen de la semana el domingo por la mañana',
-    photo: 'Foto', inlineCta: '¿Quieres datos como este en tu correo cada semana?', inlineBtn: 'Únete al boletín',
+    column: 'Columna', columnsTitle: 'Columnas', columnsSub: 'Cada semana, una persona real, desde su propia mirada.', writer: 'Escrito por', photo: 'Foto', inlineCta: '¿Quieres datos como este en tu correo cada semana?', inlineBtn: 'Únete al boletín',
     emailPh: 'tu@correo.com',
     newsOk: '¡Casi listo! Haz clic en el enlace de confirmación que te hemos enviado.',
     newsErr: 'Algo ha fallado, inténtalo de nuevo.',

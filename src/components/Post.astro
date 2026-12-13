@@ -32,7 +32,7 @@ const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${e
       <h1 class="h art-h" style="margin-top: 24px; font-size: 54px; line-height: 1.08"><Accent text={d.title} accent={d.accent} /></h1>
       <p style="margin: 22px 0 0; font-size: 21px; line-height: 1.5">{d.summary}</p>
       <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; padding: 18px 0; border-top: 1px solid #E6ECE9; border-bottom: 1px solid #E6ECE9; font-size: 15px; font-weight: 700">
-        <span>Orbenio</span><time datetime={d.date.toISOString()}>{formatDate(d.date, lang)}</time><span>{d.minutes} {s.minReadLong}</span>
+        <span>{d.author ? d.author.name : 'Orbenio'}</span><time datetime={d.date.toISOString()}>{formatDate(d.date, lang)}</time><span>{d.minutes} {s.minReadLong}</span>
       </div>
     </div>
     <div class="wrap" style="margin-top: 48px">
@@ -49,6 +49,12 @@ const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${e
     </div>
     <div class="read prose" style={`margin-top: 56px; --dyk: "${s.didYouKnow}"`}>
       <Content />
+      {d.author && (
+        <div class="author-box">
+          {d.author.photo ? <img src={d.author.photo} alt={d.author.name} /> : <span class="author-ini">{d.author.name.split(' ').map((w: string) => w[0]).slice(0, 2).join('')}</span>}
+          <div><p class="author-by">{s.writer}</p><p class="author-name">{d.author.name}</p>{d.author.role && <p class="author-role">{d.author.role}</p>}</div>
+        </div>
+      )}
       {myQs.length > 0 && (
         <div style="margin: 48px 0 0">
           <p class="eyebrow" style="font-size: 13px">{s.game.eyebrow}</p>
