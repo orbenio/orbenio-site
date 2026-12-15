@@ -11,3 +11,13 @@ export async function postsFor(lang: Lang) {
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 export const slugOf = (id: string) => id.split('/').slice(1).join('/');
+
+// Ana sayfada bir hafta boyunca en üstte sabit duran yazılar: en son eğitim yazısı ve en son haftalık blog.
+const WEEK = 7 * 24 * 3600 * 1000;
+export function pinnedOf(posts: any[]) {
+  const fresh = (x: any) => x && Date.now() - x.data.date.getTime() < WEEK;
+  const egitim = posts.find((x) => x.data.kind === 'egitim');
+  const kose = posts.find((x) => x.data.kind === 'kose');
+  return { egitim: fresh(egitim) ? egitim : undefined, kose: fresh(kose) ? kose : undefined, daily: posts.find((x) => x.data.kind === 'video' || x.data.kind === 'bilgi') };
+}
+export const thumbOf = (x: any) => x.data.thumb ?? x.data.author?.photo ?? x.data.image?.src;

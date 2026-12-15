@@ -6,14 +6,16 @@ import Accent from './Accent.astro';
 import Eye from './Eye.astro';
 import Strip from './Strip.astro';
 import { t, prefix, social, handles, colors, type Lang } from '../i18n';
-import { postsFor, slugOf } from '../posts';
+import { postsFor, slugOf, pinnedOf, thumbOf } from '../posts';
 import { featured } from '../data/products';
 const { lang } = Astro.props as { lang: Lang };
 const s = t[lang];
 const fp = featured[lang];
 const p = prefix(lang);
 const posts = await postsFor(lang);
-const latest = posts[0];
+const pin = pinnedOf(posts);
+const latest = pin.daily;
+const L = { tr: { egitim: 'EĞİTİM', kose: 'HAFTALIK BLOG' }, en: { egitim: 'LEARNING', kose: 'WEEKLY BLOG' }, es: { egitim: 'FORMACIÓN', kose: 'BLOG SEMANAL' } }[lang];
 const rest = posts.slice(0, 6);
 const columns = [...posts.filter((x) => x.data.kind === 'egitim').slice(0, 1), ...posts.filter((x) => x.data.kind === 'kose')].slice(0, 3);
 const accounts = [
@@ -39,8 +41,25 @@ const channels = [
         <a class="btn" href="#videolar">{s.watch}</a>
       </div>
     </div>
-    {latest && (
-      <a class="feature" href={`${p}/blog/${slugOf(latest.id)}/`} style={`flex: 1 1 420px; min-width: 0; display: block; background: ${colors[latest.data.color]}; border-radius: 28px; padding: 44px`}>
+    <div class="hero-side" style="flex: 1 1 420px; min-width: 0">
+      {pin.egitim && (
+        <a class="hero-edu" href={`${p}/blog/${slugOf(pin.egitim.id)}/`}>
+          {pin.egitim.data.image && <img src={pin.egitim.data.image.src} alt="" style={`object-position:${pin.egitim.data.image.position}`} />}
+          <span class="hero-edu-in">
+            <span class="hero-tag">{L.egitim}</span>
+            <span class="h hero-edu-t"><Accent text={pin.egitim.data.cover} accent={pin.egitim.data.accent} /></span>
+            {pin.egitim.data.author && <span class="hero-by">{pin.egitim.data.author.photo && <img src={pin.egitim.data.author.photo} alt="" />}{pin.egitim.data.author.name}</span>}
+          </span>
+        </a>
+      )}
+      {pin.kose && (
+        <a class="hero-mini" href={`${p}/blog/${slugOf(pin.kose.id)}/`} style="background: #B79BFF">
+          <span class="hero-mini-pic">{thumbOf(pin.kose) && <img src={thumbOf(pin.kose)} alt="" />}</span>
+          <span><span class="hero-tag hero-tag-d">{L.kose}</span><span class="hero-mini-t">{pin.kose.data.title}</span></span>
+        </a>
+      )}
+      {latest && (
+      <a class:list={["feature", { "feature-sm": pin.egitim || pin.kose }]} href={`${p}/blog/${slugOf(latest.id)}/`} style={`display: block; background: ${colors[latest.data.color]}; border-radius: 28px; padding: ${pin.egitim || pin.kose ? "28px 32px" : "44px"}`}>
         <p class="eyebrow" style="font-size: 14px">{s.thisWeek}</p>
         <p class="h" style="margin-top: 22px; font-size: 44px; line-height: 1.08"><Accent text={latest.data.cover} accent={latest.data.accent} /></p>
         <p style="margin: 22px 0 0; font-size: 18px; line-height: 1.5; max-width: 400px">{latest.data.summary}</p>
@@ -49,7 +68,8 @@ const channels = [
           <Eye size={64} />
         </div>
       </a>
-    )}
+      )}
+    </div>
   </section>
 
   {columns.length > 0 && (

@@ -9,6 +9,7 @@ accent: "neden"
 color: lavanta
 key: orbenio-neden
 kind: kose
+thumb: /icon-256.png
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Stained-glass_window_light_%40_%C3%89glise_des_Jacobins_de_Toulouse.jpg/1920px-Stained-glass_window_light_%40_%C3%89glise_des_Jacobins_de_Toulouse.jpg
   alt: "Vitraydan geçen ışığın kiremit rengi zemine düşürdüğü renkli lekeler, Toulouse'daki Jacobins Kilisesi"

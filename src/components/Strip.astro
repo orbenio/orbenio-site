@@ -1,7 +1,7 @@
 ---
 // Ana sayfanın en üstünde yatay kayan şerit: haftalık köşe yazısı ve eğitim yazıları önde, ardından günlük yazılar.
 import { prefix, colors, type Lang } from '../i18n';
-import { slugOf } from '../posts';
+import { slugOf, pinnedOf, thumbOf } from '../posts';
 const { posts, lang } = Astro.props as { posts: any[]; lang: Lang };
 const L = {
   tr: { kose: 'Haftalık blog', egitim: 'Eğitim', video: 'Günün videosu', bilgi: 'Günlük yazı', label: 'Şimdi Orbenio’da', pause: 'Şeridi durdur' },
@@ -10,7 +10,8 @@ const L = {
 }[lang];
 const tone: Record<string, string> = { kose: '#B79BFF', egitim: '#FF5A1F', video: '#0E4A36', bilgi: '#FFD84D' };
 const ink: Record<string, string> = { kose: '#0E4A36', egitim: '#fff', video: '#fff', bilgi: '#0E4A36' };
-const pinned = ['egitim', 'kose'].map((k) => posts.find((x) => x.data.kind === k)).filter(Boolean);
+const pin = pinnedOf(posts);
+const pinned = [pin.egitim, pin.kose].filter(Boolean);
 const items = [...pinned, ...posts.filter((x) => !pinned.includes(x))].slice(0, 10);
 const p = prefix(lang);
 ---
@@ -25,8 +26,8 @@ const p = prefix(lang);
         {[0, 1].map((n) => items.map((x, i) => (
           <li aria-hidden={n === 1 ? 'true' : undefined}>
             <a class={`strip-card strip-${x.data.kind}`} href={`${p}/blog/${slugOf(x.id)}/`} tabindex={n === 1 ? -1 : undefined} style={`--r:${i % 2 ? '1.2deg' : '-1.2deg'}`}>
-              <span class="strip-pic" style={`background:${colors[x.data.color as keyof typeof colors]}`}>
-                {x.data.image ? <img src={x.data.image.src} alt="" loading="lazy" decoding="async" style={`object-position:${x.data.image.position}`} /> : x.data.author?.photo ? <img src={x.data.author.photo} alt="" loading="lazy" /> : <span class="strip-ini">{x.data.accent ?? x.data.cover.split(' ')[0]}</span>}
+              <span class="strip-pic" style={`background:${x.data.thumb ? '#fff' : colors[x.data.color as keyof typeof colors]}`}>
+                {thumbOf(x) ? <img src={thumbOf(x)} alt="" loading="lazy" decoding="async" style={x.data.thumb || x.data.author?.photo ? '' : `object-position:${x.data.image.position}`} /> : <span class="strip-ini">{x.data.accent ?? x.data.cover.split(' ')[0]}</span>}
               </span>
               <span class="strip-txt">
                 <span class="strip-tag" style={`background:${tone[x.data.kind]};color:${ink[x.data.kind]}`}>{L[x.data.kind as 'kose']}</span>

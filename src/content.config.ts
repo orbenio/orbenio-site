@@ -21,6 +21,8 @@ const blog = defineCollection({
     // video: o günün videosunun yazısı · bilgi: videodan bağımsız yazı (günlük bültende gider) · kose: köşe yazısı (haftalık) · egitim: eğitim yazısı (altında başvuru formu çıkar)
     kind: z.enum(['video', 'bilgi', 'kose', 'egitim']).default('bilgi'),
     video: z.string().optional(),
+    // Kayan şeritteki küçük yuvarlak resim (ör. /icon-256.png). Yoksa yazarın fotoğrafı, o da yoksa kapak görseli.
+    thumb: z.string().optional(),
     // Köşe yazılarında yazar (kind: kose). photo: /images/yazarlar/... (isteğe bağlı)
     author: z.object({ name: z.string(), role: z.string().optional(), photo: z.string().optional() }).optional(),
     sources: z.array(z.object({ name: z.string(), url: z.string().optional() })).default([]),
