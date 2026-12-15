@@ -9,6 +9,12 @@ accent: "mimar"
 color: lavanta
 key: yapay-zeka-sef
 kind: egitim
+image:
+  src: /images/yazilar/yapay-zeka-orkestra.jpg
+  alt: "Bir konser salonunda kadın şef batonunu kaldırmış; batondan çıkan ışık iplikleri ışıktan yapılmış piyanoya, kemanlara ve çellolara uzanıyor"
+  credit: "Orbenio, Google Gemini ile üretildi"
+  generated: true
+  position: "30% center"
 draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
