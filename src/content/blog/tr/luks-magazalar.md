@@ -9,6 +9,14 @@ accent: "bomboş?"
 color: pembe
 key: luks-magazalar
 kind: video
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Brutarchitekt,_Flagship-Store_Miami.jpg/1920px-Brutarchitekt,_Flagship-Store_Miami.jpg
+  alt: "Miami'de geniş, sade ve neredeyse boş bir amiral mağaza iç mekânı"
+  credit: "Brutarchitekt"
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: https://commons.wikimedia.org/wiki/File:Brutarchitekt,_Flagship-Store_Miami.jpg
+  position: "center"
 sources:
   - name: "Sevilla & Townsend (2016), The Space-to-Product Ratio Effect, Journal of Marketing Research"
   - name: "O'Guinn, Tanner & Maeng (2015), Turning to Space, Journal of Consumer Research 42(2)"

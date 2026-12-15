@@ -9,6 +9,14 @@ accent: "büyük"
 color: pembe
 key: kucuk-oda
 kind: video
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sunny_Room_in_old_Apartment.jpg/1280px-Sunny_Room_in_old_Apartment.jpg
+  alt: "Beyaz duvarlı, büyük pencereli, güneş alan sade bir oda"
+  credit: "epSos.de"
+  license: CC BY 2.0
+  licenseUrl: https://creativecommons.org/licenses/by/2.0/
+  source: https://commons.wikimedia.org/wiki/File:Sunny_Room_in_old_Apartment.jpg
+  position: "center"
 ---
 
 Bir odanın ne kadar büyük göründüğü yalnızca metrekaresine bağlı değil. Göz; ışığa, çizgilere, boşluklara ve tekrarlara bakarak mekânı "ölçer". İç mimarlar da bu algıyla oynar. İşte duvar yıkmadan uygulayabileceğin yedi yöntem.

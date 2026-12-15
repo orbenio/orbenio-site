@@ -9,6 +9,14 @@ accent: "impuesto"
 color: pembe
 key: pencere-vergisi
 kind: bilgi
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/A_Window_Tax_frontage_-_geograph.org.uk_-_6709514.jpg/1920px-A_Window_Tax_frontage_-_geograph.org.uk_-_6709514.jpg
+  alt: "Ventanas tapiadas con ladrillo en la fachada de una antigua casa en Inglaterra"
+  credit: "Bob Harvey"
+  license: CC BY-SA 2.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/2.0/
+  source: https://commons.wikimedia.org/wiki/File:A_Window_Tax_frontage_-_geograph.org.uk_-_6709514.jpg
+  position: "center"
 sources:
   - name: "The National Archives (UK): Window tax"
     url: https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/

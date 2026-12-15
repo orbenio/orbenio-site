@@ -9,6 +9,14 @@ accent: "no se cae"
 color: lavanta
 key: pisa-kulesi
 kind: video
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Leaning_Tower_of_Pisa_SB.jpeg/1920px-The_Leaning_Tower_of_Pisa_SB.jpeg
+  alt: "La Torre de Pisa, claramente inclinada contra un cielo azul"
+  credit: "Saffron Blaze"
+  license: CC BY-SA 3.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
+  source: https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_SB.jpeg
+  position: "center 40%"
 video: https://www.youtube.com/shorts/7mIg9V9HiHo
 sources:
   - name: "University of Bristol: 500-year-old Leaning Tower of Pisa mystery unveiled by engineers (2018)"

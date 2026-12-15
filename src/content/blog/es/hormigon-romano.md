@@ -9,6 +9,14 @@ accent: "repara"
 color: lavanta
 key: roma-betonu
 kind: bilgi
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Pantheon_(Rome)_-_Dome_interior.jpg/1920px-Pantheon_(Rome)_-_Dome_interior.jpg
+  alt: "La cúpula de hormigón con casetones del Panteón de Roma y su óculo abierto"
+  credit: "Livioandronico2013"
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Dome_interior.jpg
+  position: "center"
 sources:
   - name: "MIT News: Riddle solved: Why was Roman concrete so durable?"
     url: https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106

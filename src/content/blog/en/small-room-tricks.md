@@ -9,6 +9,14 @@ accent: "big?"
 color: pembe
 key: kucuk-oda
 kind: video
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sunny_Room_in_old_Apartment.jpg/1280px-Sunny_Room_in_old_Apartment.jpg
+  alt: "A simple sunny room with white walls and large windows"
+  credit: "epSos.de"
+  license: CC BY 2.0
+  licenseUrl: https://creativecommons.org/licenses/by/2.0/
+  source: https://commons.wikimedia.org/wiki/File:Sunny_Room_in_old_Apartment.jpg
+  position: "center"
 ---
 
 How big a room looks doesn't depend only on its floor area. The eye "measures" a space by looking at light, lines, empty space and repetition. Interior designers play with that perception. Here are seven ways to do it without knocking down a single wall.

@@ -9,6 +9,14 @@ accent: "forest"
 color: mavi
 key: venedik-kazik
 kind: bilgi
+image:
+  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ca'_Rezzonico_(Venice).jpg/1920px-Ca'_Rezzonico_(Venice).jpg
+  alt: "Ca' Rezzonico palace on the Grand Canal in Venice, its facade rising straight out of the water"
+  credit: "Didier Descouens"
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice).jpg
+  position: "center 60%"
 sources:
   - name: "Pagella vd. (2025), Traditional wooden foundation piles in Amsterdam and Venice, Wood Material Science & Engineering"
     url: https://repository.tudelft.nl/file/File_a5ecfdac-472d-415d-ab48-3ed48f3a2c64
