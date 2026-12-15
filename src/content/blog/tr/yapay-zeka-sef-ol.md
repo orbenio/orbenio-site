@@ -15,7 +15,6 @@ image:
   credit: "Orbenio, Google Gemini ile üretildi"
   generated: true
   position: "30% center"
-draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "İç mimar, Orbenio'nun kurucusu"
