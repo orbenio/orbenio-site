@@ -3,7 +3,8 @@
 import type { Lang } from '../i18n';
 
 const etsy = (id: string) => `https://www.etsy.com/listing/${id}`;
-const etsyImg = (a: string, b: string, c: string) => `https://i.etsystatic.com/69634561/r/il/${a}/${b}/il_794xN.${b}_${c}.jpg`;
+// size: 794 (kartlar) ya da 1588 (büyük vitrin görseli)
+const etsyImg = (a: string, b: string, c: string, size = 794) => `https://i.etsystatic.com/69634561/r/il/${a}/${b}/il_${size}xN.${b}_${c}.jpg`;
 const shopier = (id: string) => `https://www.shopier.com/orbenio/${id}`;
 const shopierImg = (h: string) => `https://cdn.shopier.app/pictures_large/orbenio_${h}.webp`;
 
@@ -36,7 +37,7 @@ export const featured: Record<Lang, Featured> = {
     title: '2027 Digital Planner',
     blurb: 'Bring your whole 2027 into one planner, from yearly goals to daily priorities. A hyperlinked PDF for GoodNotes and iPad, plus printable A4 and US Letter.',
     url: etsy('4639672243'),
-    img: etsyImg('07ac3a', '9083819451', '6bc5'),
+    img: etsyImg('07ac3a', '9083819451', '6bc5', 1588),
     gallery: [etsyImg('9595df', '9083819463', '4pjm'), etsyImg('1fdc48', '9083819459', '1zr4'), etsyImg('365e8d', '9035998696', 'olxo'), etsyImg('1ec1cd', '9083819457', 'hp6r')],
     features: [
       'Year at a glance, your 2027 goals and special days',
@@ -51,7 +52,7 @@ export const featured: Record<Lang, Featured> = {
     title: 'Planificador digital 2027 en español',
     blurb: 'Reúne todo tu 2027 en un solo planificador, de los objetivos del año a las prioridades de cada día. PDF con enlaces para GoodNotes e iPad, y versión imprimible en A4 y Letter.',
     url: etsy('4639899455'),
-    img: etsyImg('84dec3', '9037743214', 'eod0'),
+    img: etsyImg('84dec3', '9037743214', 'eod0', 1588),
     gallery: [etsyImg('ae9ff4', '9085562413', '2wew'), etsyImg('76fd00', '9085562407', '42rd'), etsyImg('8babc5', '9085562409', '7jgj'), etsyImg('5a57d1', '9085562411', 'kttb')],
     features: [
       'Vista del año, tus objetivos de 2027 y fechas especiales',
