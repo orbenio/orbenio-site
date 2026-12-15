@@ -4,9 +4,9 @@ import { prefix, colors, type Lang } from '../i18n';
 import { slugOf } from '../posts';
 const { posts, lang } = Astro.props as { posts: any[]; lang: Lang };
 const L = {
-  tr: { kose: 'Haftalık yazı', egitim: 'Eğitim', video: 'Günün videosu', bilgi: 'Günlük yazı', label: 'Şimdi Orbenio’da', pause: 'Şeridi durdur' },
-  en: { kose: 'Weekly column', egitim: 'Learning', video: 'Video of the day', bilgi: 'Daily read', label: 'Now on Orbenio', pause: 'Pause the strip' },
-  es: { kose: 'Columna semanal', egitim: 'Formación', video: 'Vídeo del día', bilgi: 'Lectura diaria', label: 'Ahora en Orbenio', pause: 'Pausar la cinta' },
+  tr: { kose: 'Haftalık blog', egitim: 'Eğitim', video: 'Günün videosu', bilgi: 'Günlük yazı', label: 'Şimdi Orbenio’da', pause: 'Şeridi durdur' },
+  en: { kose: 'Weekly blog', egitim: 'Learning', video: 'Video of the day', bilgi: 'Daily read', label: 'Now on Orbenio', pause: 'Pause the strip' },
+  es: { kose: 'Blog semanal', egitim: 'Formación', video: 'Vídeo del día', bilgi: 'Lectura diaria', label: 'Ahora en Orbenio', pause: 'Pausar la cinta' },
 }[lang];
 const tone: Record<string, string> = { kose: '#B79BFF', egitim: '#FF5A1F', video: '#0E4A36', bilgi: '#FFD84D' };
 const ink: Record<string, string> = { kose: '#0E4A36', egitim: '#fff', video: '#fff', bilgi: '#0E4A36' };
