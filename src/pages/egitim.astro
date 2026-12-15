@@ -1,0 +1,104 @@
+---
+// Yaren'in kişiye özel yapay zeka eğitimi. Yalnızca Türkçe. Fiyat yok; başvuru formu FormSubmit üzerinden studio@ adresine gider.
+import Layout from '../components/Layout.astro';
+const FORM = 'https://formsubmit.co/ajax/studio@orbenio.agency';
+const areas = [
+  ['01', 'Dijital temel', 'Telefon, bulut, uygulamalar ve dijital düzen.'],
+  ['02', 'Yapay zeka asistanı', 'Doğru soru sormak, iyi komut yazmak, güvenilir sonuç almak.'],
+  ['03', 'Üretkenlik ve iş akışı', 'Yazışma, planlama ve belge işlerinde zaman kazanmak.'],
+  ['04', 'İçerik üretimi', 'Metin, görsel ve videoda yapay zeka desteği.'],
+  ['05', 'Dijitalleşme ve arşiv', 'Basılı kaynakları düzenli bir dijital arşive dönüştürmek.'],
+  ['06', 'Güvenlik ve doğruluk', 'Verilerini korumak, yapay zekanın çıktısını doğrulamak.'],
+];
+const steps = [
+  ['Tanışma', 'Ücretsiz bir ön görüşmede ne istediğini ve nereden başlayacağını konuşuruz.'],
+  ['Program', 'Sana, işine ve kullandığın araçlara göre bir ders planı hazırlarım.'],
+  ['Uygulama', 'Birebir derslerde kendi işlerin üzerinde çalışırız; örnek değil, gerçek iş.'],
+  ['Takip', 'Öğrendiklerin alışkanlığa dönüşsün diye bir süre sonra birlikte kontrol ederiz.'],
+];
+const packages = [
+  ['BAŞLANGIÇ', 'Temel', '3 ders', 'Telefonunu, dijital araçları ve yapay zeka asistanını günlük hayatta rahatça kullanman için sağlam bir başlangıç.', ['Dijital temel', 'Yapay zeka asistanı', 'Günlük kullanım']],
+  ['İŞ VE ÜRETKENLİK', 'Profesyonel', '5 ders + 1 takip', 'Yapay zekayı işinde verimli kullanman için: daha hızlı belge, düzenli yazışma, kalıcı bir iş akışı.', ['Yapay zeka asistanı', 'Üretkenlik ve iş akışı', 'Dijitalleşme ve arşiv']],
+  ['BAŞTAN SONA', 'Komple', '10 ders + 2 takip', 'Bütün modüller, sana özel bir proje, hazır komut kiti ve bir ay boyunca mesajla destek.', ['Bütün modüller', 'Kişiye özel proje', 'Hazır komut kiti']],
+];
+---
+<Layout lang="tr" title="Kişiye özel yapay zeka eğitimi · Orbenio" description="Yaren ile birebir, sana özel yapay zeka ve dijital araç eğitimi. Yüz yüze (Osmaniye) ya da online." active="egitim">
+  <section class="wrap" style="padding-top: 64px">
+    <p class="eyebrow" style="font-size: 14px">ORBENIO EĞİTİM · YAREN İLE BİREBİR</p>
+    <h1 class="h h2-big" style="margin-top: 14px; font-size: 52px; line-height: 1.08">Yapay zekayı <span class="acc">kendi işine</span> göre kullanmayı öğren.</h1>
+    <p style="margin: 18px 0 0; font-size: 20px; line-height: 1.55; max-width: 760px">Her araç için ayrı ayrı ders almak yerine, hepsini bir arada yönetmeyi öğreniyorsun. Derslerin konusu da hızı da sana göre belirleniyor. Yüz yüze (Osmaniye) ya da online.</p>
+    <a class="btn btn-dark" href="#basvuru" style="margin-top: 28px">Ücretsiz ön görüşme iste →</a>
+  </section>
+
+  <section class="wrap" style="padding-top: 72px">
+    <h2 class="h" style="font-size: 36px">Neler öğrenebilirsin?</h2>
+    <div class="edu-grid" style="margin-top: 28px">
+      {areas.map(([n, t, d]) => <div class="edu-card"><p class="edu-num">{n}</p><p class="h" style="font-size: 22px; margin-top: 8px">{t}</p><p style="margin: 8px 0 0; font-size: 16px; line-height: 1.5">{d}</p></div>)}
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 72px">
+    <h2 class="h" style="font-size: 36px">Nasıl ilerliyoruz?</h2>
+    <ol class="edu-steps">
+      {steps.map(([t, d]) => <li><p class="h" style="font-size: 22px">{t}</p><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5">{d}</p></li>)}
+    </ol>
+  </section>
+
+  <section class="wrap" style="padding-top: 72px">
+    <h2 class="h" style="font-size: 36px">Programlar</h2>
+    <p style="margin: 10px 0 0; font-size: 17px">Her program ön görüşmede sana göre uyarlanıyor. Bir ders 90 dakika. Ücret bilgisini ön görüşmede paylaşıyorum.</p>
+    <div class="edu-grid" style="margin-top: 28px">
+      {packages.map(([e, t, s, d, l]) => <div class="edu-card edu-pack"><p class="edu-num">{e}</p><p class="h" style="font-size: 28px; margin-top: 8px">{t}</p><p style="margin: 4px 0 0; font-weight: 800">{s}</p><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.5">{d}</p><ul class="shop-list" style="margin-top: 12px; font-size: 16px">{(l as string[]).map((x) => <li>{x}</li>)}</ul></div>)}
+    </div>
+    <p style="margin: 18px 0 0; font-size: 14px; color: #3E6F5E">Yapay zeka uygulamalarının üyelik ve kullanım ücretleri eğitime dahil değildir.</p>
+  </section>
+
+  <section class="wrap" id="basvuru" style="padding-top: 80px; padding-bottom: 96px">
+    <div class="edu-form-box">
+      <h2 class="h" style="font-size: 36px">Ön görüşme iste</h2>
+      <p style="margin: 10px 0 0; font-size: 17px; line-height: 1.5">Birkaç bilgi bırak, sana dönüp ücretsiz ön görüşme için bir zaman ayarlayalım.</p>
+      <form id="edu-form" action={FORM} method="POST" class="edu-form">
+        <input type="hidden" name="_subject" value="Orbenio Eğitim: yeni başvuru" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" />
+        <label>Ad soyad<input name="Ad soyad" required autocomplete="name" /></label>
+        <label>Telefon<input name="Telefon" type="tel" required autocomplete="tel" /></label>
+        <label>E-posta<input name="E-posta" type="email" required autocomplete="email" /></label>
+        <fieldset><legend>Hangi konuda?</legend>
+          {areas.map(([, t]) => <label class="chk"><input type="checkbox" name="Konu" value={t} /> {t}</label>)}
+          <label class="chk"><input type="checkbox" name="Konu" value="Henüz bilmiyorum" /> Henüz bilmiyorum</label>
+        </fieldset>
+        <label>Hangi araçlarla? <span>(ör. ChatGPT, Claude, Canva, telefon… bilmiyorsan boş bırak)</span><input name="Araçlar" /></label>
+        <fieldset><legend>Nasıl?</legend>
+          <label class="chk"><input type="radio" name="Format" value="Yüz yüze (Osmaniye)" /> Yüz yüze (Osmaniye)</label>
+          <label class="chk"><input type="radio" name="Format" value="Online" /> Online</label>
+          <label class="chk"><input type="radio" name="Format" value="Fark etmez" checked /> Fark etmez</label>
+        </fieldset>
+        <label>Eklemek istediklerin <span>(neyi kolaylaştırmak istiyorsun?)</span><textarea name="Not" rows="4"></textarea></label>
+        <label class="chk"><input type="checkbox" required /> Bilgilerimin yalnızca benimle iletişim kurmak için kullanılmasını kabul ediyorum.</label>
+        <button type="submit" class="btn btn-dark">Gönder</button>
+        <p class="edu-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  <script>
+    const f = document.getElementById('edu-form') as HTMLFormElement | null;
+    f?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const msg = f.querySelector('.edu-msg') as HTMLElement;
+      const btn = f.querySelector('button') as HTMLButtonElement;
+      const data = new FormData(f);
+      const konu = data.getAll('Konu').join(', ');
+      data.delete('Konu'); data.set('Konu', konu || '-');
+      btn.disabled = true; msg.textContent = 'Gönderiliyor…';
+      try {
+        const r = await fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: data });
+        if (!r.ok) throw new Error(String(r.status));
+        f.reset(); msg.textContent = 'Teşekkürler! Mesajın ulaştı, en kısa sürede sana döneceğim.';
+      } catch {
+        msg.textContent = 'Bir sorun oldu. Lütfen studio@orbenio.agency adresine yaz.';
+      } finally { btn.disabled = false; }
+    });
+  </script>
+</Layout>

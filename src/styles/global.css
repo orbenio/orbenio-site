@@ -144,3 +144,23 @@ img { max-width: 100%; }
 .shop-teaser { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; background: #FFE135; border-radius: 32px; padding: 32px; }
 .shop-teaser img { flex: 1 1 280px; min-width: 0; max-width: 420px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; background: #fff; }
 .shop-teaser-body { flex: 1 1 320px; min-width: 0; }
+.edu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.edu-card { background: #F5F7F6; border-radius: 22px; padding: 22px 24px; }
+.edu-card p { margin: 0; }
+.edu-pack { background: #fff; border: 1.5px solid #E6ECE9; }
+.edu-num { font-size: 13px; font-weight: 800; letter-spacing: .08em; color: #FF5A1F; }
+.edu-steps { list-style: none; counter-reset: s; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+.edu-steps li { counter-increment: s; border-top: 3px solid #0E4A36; padding-top: 14px; }
+.edu-steps li::before { content: counter(s); font-weight: 800; font-size: 28px; color: #FF5A1F; }
+.edu-form-box { background: #FFE135; border-radius: 32px; padding: 40px; }
+.edu-form { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; max-width: 640px; }
+.edu-form label { display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 16px; }
+.edu-form label span { font-weight: 400; font-size: 14px; }
+.edu-form input:not([type=checkbox]):not([type=radio]), .edu-form textarea { font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #0E4A36; border-radius: 14px; background: #fff; }
+.edu-form fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.edu-form legend { font-weight: 700; margin-bottom: 8px; width: 100%; }
+.edu-form .chk { flex-direction: row; align-items: center; gap: 8px; font-weight: 400; }
+.edu-form button { align-self: flex-start; }
+.edu-msg { margin: 0; font-weight: 700; }
+.edu-msg:empty { display: none; }
+.edu-form button { font: inherit; font-weight: 700; cursor: pointer; }
