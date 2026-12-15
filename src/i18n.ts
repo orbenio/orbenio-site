@@ -3,7 +3,11 @@ export type Lang = (typeof langs)[number];
 
 // Sosyal hesaplar: boş bırakılan bağlantı sitede gösterilmez.
 export const social = {
-  youtube: '', // örn. https://www.youtube.com/@orbenio
+  youtube: {
+    tr: 'https://www.youtube.com/@orbenio_tr',
+    en: 'https://www.youtube.com/@orbenio.studio',
+    es: 'https://www.youtube.com/@orbenio_es',
+  },
   instagram: {
     tr: 'https://www.instagram.com/orbenio.tr/',
     en: 'https://www.instagram.com/orbenio.studio/',
@@ -28,6 +32,7 @@ export const t = {
     htmlLang: 'tr',
     freqLabel: 'Ne sıklıkla?', freqDaily: 'Günlük', freqDailyHint: 'Her sabah 09:00’da günün yazısı', freqWeekly: 'Haftalık', freqWeeklyHint: 'Pazar sabahı haftanın özeti',
     push: { btn: 'Yeni yazı çıkınca bildirim al', short: 'Bildirim al', on: 'Bildirimler açık ✓', or: 'Ya da e-posta yerine:', denied: 'Bildirimler engelli. Tarayıcı ayarlarından orbenio.agency için izin verebilirsin.', ios: 'iPhone\'da önce Paylaş → Ana Ekrana Ekle, sonra siteyi oradan açıp butona bas.', unsupported: 'Bu tarayıcı bildirimleri desteklemiyor.' },
+    shop: { nav: 'Mağaza', slug: 'magaza', eyebrow: 'ORBENIO DÜKKÂNI', hello: 'Merhaba! Yeni yıl ajandamız hazır.', sub: 'Bir iç mimarın gözüyle hazırladığımız sade, ferah sayfalar. Aşağıdan inceleyebilir, beğenirsen Shopier üzerinden hemen satın alabilirsin.', inside: 'İçinde neler var?', buy: "Shopier'da incele ve satın al", view: "Shopier'da incele", more: 'Diğer ürünlerimiz', all: "Shopier'daki tüm ürünler →", note: 'Bunlar dijital ürünlerdir: satın aldıktan sonra PDF dosyalarını indirirsin, kargo gönderilmez. Ödeme ve teslimat Shopier üzerinden yapılır.', soon: 'Yakında Türkçe: çocuklar için duygu kartları ve Haftanın Bilgisi kartları.', teaserTitle: 'Yeni yıl ajandamız hazır', teaserText: '2027 planlayıcımızı ve diğer yazdırılabilir ürünlerimizi incele.', teaserBtn: 'Dükkâna git' },
     column: 'Köşe yazısı', columnsTitle: 'Köşe yazıları', columnsSub: 'Her hafta gerçek bir kişi, kendi gözünden.', writer: 'Yazan', photo: 'Fotoğraf', inlineCta: 'Bu tür bilgilerin her hafta e‑postana gelmesini ister misin?', inlineBtn: 'Bültene katıl',
     emailPh: 'ornek@mail.com',
     newsOk: 'Neredeyse tamam! E-postana gelen onay linkine tıkla.',
@@ -64,6 +69,7 @@ export const t = {
     htmlLang: 'en',
     freqLabel: 'How often?', freqDaily: 'Daily', freqDailyHint: 'Today’s article every morning at 9:00 (Istanbul)', freqWeekly: 'Weekly', freqWeeklyHint: 'The week in review on Sunday morning',
     push: { btn: 'Get notified about new articles', short: 'Notifications', on: 'Notifications on ✓', or: 'Or instead of email:', denied: 'Notifications are blocked. You can allow them for orbenio.agency in your browser settings.', ios: 'On iPhone, first tap Share → Add to Home Screen, then open the site from there and tap the button.', unsupported: 'This browser does not support notifications.' },
+    shop: { nav: 'Shop', slug: 'shop', eyebrow: 'THE ORBENIO SHOP', hello: 'Hello! Our new-year planner is here.', sub: 'Calm, airy pages designed with an interior architect\'s eye. Take a look below, and if you like it, you can buy it on Etsy.', inside: 'What\'s inside?', buy: 'View and buy on Etsy', view: 'View on Etsy', more: 'More from Orbenio', all: 'All products on Etsy →', note: 'These are digital products: after buying you download the PDF files, nothing is shipped. Payment and download happen on Etsy.', soon: '', teaserTitle: 'Our new-year planner is here', teaserText: 'Take a look at our 2027 planner and our other printables.', teaserBtn: 'Visit the shop' },
     column: 'Column', columnsTitle: 'Columns', columnsSub: 'Every week, a real person, through their own eyes.', writer: 'Written by', photo: 'Photo', inlineCta: 'Want facts like this in your inbox every week?', inlineBtn: 'Join the newsletter',
     emailPh: 'you@email.com',
     newsOk: 'Almost there! Click the confirmation link we just emailed you.',
@@ -100,6 +106,7 @@ export const t = {
     htmlLang: 'es',
     freqLabel: '¿Con qué frecuencia?', freqDaily: 'Diario', freqDailyHint: 'El artículo del día cada mañana a las 9:00 (Estambul)', freqWeekly: 'Semanal', freqWeeklyHint: 'El resumen de la semana el domingo por la mañana',
     push: { btn: 'Recibir avisos de nuevos artículos', short: 'Avisos', on: 'Avisos activados ✓', or: 'O en lugar del correo:', denied: 'Los avisos están bloqueados. Puedes permitirlos para orbenio.agency en los ajustes del navegador.', ios: 'En iPhone, primero toca Compartir → Añadir a pantalla de inicio, abre la web desde allí y toca el botón.', unsupported: 'Este navegador no admite avisos.' },
+    shop: { nav: 'Tienda', slug: 'tienda', eyebrow: 'LA TIENDA DE ORBENIO', hello: '¡Hola! Ya está aquí nuestra agenda para el nuevo año.', sub: 'Páginas sencillas y luminosas, diseñadas con la mirada de una arquitecta de interiores. Échales un vistazo y, si te gustan, puedes comprarlas en Etsy.', inside: '¿Qué incluye?', buy: 'Ver y comprar en Etsy', view: 'Ver en Etsy', more: 'Más productos de Orbenio', all: 'Todos los productos en Etsy →', note: 'Son productos digitales: tras la compra descargas los archivos PDF, no se envía nada. El pago y la descarga se hacen en Etsy.', soon: '', teaserTitle: 'Ya está aquí nuestra agenda 2027', teaserText: 'Descubre nuestro planificador 2027 y nuestros otros imprimibles.', teaserBtn: 'Ir a la tienda' },
     column: 'Columna', columnsTitle: 'Columnas', columnsSub: 'Cada semana, una persona real, desde su propia mirada.', writer: 'Escrito por', photo: 'Foto', inlineCta: '¿Quieres datos como este en tu correo cada semana?', inlineBtn: 'Únete al boletín',
     emailPh: 'tu@correo.com',
     newsOk: '¡Casi listo! Haz clic en el enlace de confirmación que te hemos enviado.',

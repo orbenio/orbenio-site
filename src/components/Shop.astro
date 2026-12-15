@@ -1,0 +1,53 @@
+---
+import Layout from './Layout.astro';
+import { t, prefix, type Lang } from '../i18n';
+import { featured, products, shopUrl } from '../data/products';
+const { lang } = Astro.props as { lang: Lang };
+const s = t[lang];
+const p = prefix(lang);
+const f = featured[lang];
+const items = products[lang];
+const alternates = { tr: `/${t.tr.shop.slug}/`, en: `/en/${t.en.shop.slug}/`, es: `/es/${t.es.shop.slug}/` };
+---
+<Layout lang={lang} title={`${s.shop.nav} · Orbenio`} description={s.shop.sub} alternates={alternates} active="shop">
+  <section class="wrap" style="padding-top: 64px">
+    <p class="eyebrow" style="font-size: 14px">{s.shop.eyebrow}</p>
+    <h1 class="h h2-big" style="margin-top: 14px; font-size: 52px; line-height: 1.08">{s.shop.hello}</h1>
+    <p style="margin: 18px 0 0; font-size: 20px; line-height: 1.5; max-width: 760px">{s.shop.sub}</p>
+  </section>
+
+  <section class="wrap shop-feature" style="padding-top: 40px">
+    <div class="shop-gallery">
+      <a href={f.url} rel="noopener" class="shop-main"><img src={f.img} alt={f.title} /></a>
+      <div class="shop-thumbs">
+        {f.gallery.map((g) => <a href={f.url} rel="noopener"><img src={g} alt={f.title} loading="lazy" /></a>)}
+      </div>
+    </div>
+    <div class="shop-info">
+      <h2 class="h" style="font-size: 34px; line-height: 1.15">{f.title}</h2>
+      <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.55">{f.blurb}</p>
+      <p style="margin: 26px 0 10px; font-weight: 800; font-size: 17px">{s.shop.inside}</p>
+      <ul class="shop-list">{f.features.map((x) => <li>{x}</li>)}</ul>
+      <a class="btn btn-dark" href={f.url} rel="noopener" style="margin-top: 26px">{s.shop.buy} →</a>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top: 80px">
+    <h2 class="h h2-big" style="font-size: 40px">{s.shop.more}</h2>
+    <div class="grid" style="margin-top: 32px">
+      {items.map((it) => (
+        <a href={it.url} rel="noopener" class="shop-card">
+          <img src={it.img} alt={it.title} loading="lazy" />
+          <div style="padding: 20px 22px 24px">
+            <p class="h" style="font-size: 22px; line-height: 1.2">{it.title}</p>
+            <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.5">{it.blurb}</p>
+            <p style="margin: 16px 0 0; font-weight: 800">{s.shop.view} →</p>
+          </div>
+        </a>
+      ))}
+    </div>
+    {s.shop.soon && <p style="margin: 28px 0 0; font-weight: 700; font-size: 17px">{s.shop.soon}</p>}
+    <p style="margin: 18px 0 0"><a href={shopUrl[lang]} rel="noopener" style="font-weight: 800; text-decoration: underline">{s.shop.all}</a></p>
+    <p style="margin: 28px 0 96px; padding: 20px 24px; background: #F5F7F6; border-radius: 18px; font-size: 15px; line-height: 1.5">{s.shop.note}</p>
+  </section>
+</Layout>

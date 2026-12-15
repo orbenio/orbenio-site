@@ -132,3 +132,15 @@ img { max-width: 100%; }
 .game-next p { margin: 0; }
 .quiz[hidden] { display: none; }
 [hidden] { display: none !important; }
+.shop-feature { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }
+.shop-gallery { flex: 1 1 460px; min-width: 0; }
+.shop-main img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 24px; background: #F5F7F6; display: block; }
+.shop-thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+.shop-thumbs img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: #F5F7F6; display: block; }
+.shop-info { flex: 1 1 380px; min-width: 0; }
+.shop-list { margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.55; display: flex; flex-direction: column; gap: 6px; }
+.shop-card { display: block; border: 1.5px solid #E6ECE9; border-radius: 24px; overflow: hidden; background: #fff; }
+.shop-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #F5F7F6; }
+.shop-teaser { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; background: #FFE135; border-radius: 32px; padding: 32px; }
+.shop-teaser img { flex: 1 1 280px; min-width: 0; max-width: 420px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; background: #fff; }
+.shop-teaser-body { flex: 1 1 320px; min-width: 0; }

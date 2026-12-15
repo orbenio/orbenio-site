@@ -6,15 +6,17 @@ import Accent from './Accent.astro';
 import Eye from './Eye.astro';
 import { t, prefix, social, handles, colors, type Lang } from '../i18n';
 import { postsFor, slugOf } from '../posts';
+import { featured } from '../data/products';
 const { lang } = Astro.props as { lang: Lang };
 const s = t[lang];
+const fp = featured[lang];
 const p = prefix(lang);
 const posts = await postsFor(lang);
 const latest = posts[0];
 const rest = posts.slice(0, 6);
 const columns = posts.filter((x) => x.data.kind === 'kose').slice(0, 3);
 const accounts = [
-  social.youtube && { name: 'YouTube', label: 'Orbenio', href: social.youtube },
+  { name: 'YouTube', label: lang === 'tr' ? '@orbenio_tr' : lang === 'en' ? '@orbenio.studio' : '@orbenio_es', href: social.youtube[lang] },
   { name: 'Instagram', label: handles[lang], href: social.instagram[lang] },
   { name: 'TikTok', label: '@orbenio', href: social.tiktok },
 ].filter(Boolean) as { name: string; label: string; href: string }[];
@@ -86,6 +88,19 @@ const channels = [
     const el = document.getElementById('home-weeks');
     if (el) el.textContent = String(stats(loadState()).weeks);
   </script>
+
+
+  <section class="wrap" style="padding-top: 40px; padding-bottom: 8px">
+    <a href={`${p}/${s.shop.slug}/`} class="shop-teaser">
+      <img src={fp.img} alt={fp.title} loading="lazy" />
+      <div class="shop-teaser-body">
+        <p class="eyebrow" style="font-size: 14px">{s.shop.eyebrow}</p>
+        <p class="h" style="margin-top: 12px; font-size: 40px; line-height: 1.1">{s.shop.teaserTitle}</p>
+        <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.5">{s.shop.teaserText}</p>
+        <span class="btn btn-dark" style="margin-top: 24px">{s.shop.teaserBtn} →</span>
+      </div>
+    </a>
+  </section>
 
   <section id="videolar" style="background: #0E4A36; color: #fff; padding: 88px 0">
     <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
