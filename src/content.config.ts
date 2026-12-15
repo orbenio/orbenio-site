@@ -18,8 +18,8 @@ const blog = defineCollection({
     color: z.enum(['sari', 'mavi', 'pembe', 'lavanta']).default('sari'),
     // Aynı yazının diğer dillerdeki karşılığını bulmak için ortak anahtar
     key: z.string(),
-    // video: o günün videosunun yazısı · bilgi: videodan bağımsız yazı (günlük bültende gider) · kose: köşe yazısı
-    kind: z.enum(['video', 'bilgi', 'kose']).default('bilgi'),
+    // video: o günün videosunun yazısı · bilgi: videodan bağımsız yazı (günlük bültende gider) · kose: köşe yazısı (haftalık) · egitim: eğitim yazısı (altında başvuru formu çıkar)
+    kind: z.enum(['video', 'bilgi', 'kose', 'egitim']).default('bilgi'),
     video: z.string().optional(),
     // Köşe yazılarında yazar (kind: kose). photo: /images/yazarlar/... (isteğe bağlı)
     author: z.object({ name: z.string(), role: z.string().optional(), photo: z.string().optional() }).optional(),
@@ -30,6 +30,8 @@ const blog = defineCollection({
       alt: z.string(),
       credit: z.string(),
       license: z.string().optional(),
+      // true: yapay zekayla üretilmiş görsel (alt yazıda "Görsel" yazar)
+      generated: z.boolean().default(false),
       licenseUrl: z.string().optional(),
       source: z.string().optional(),
       position: z.string().default('center'),

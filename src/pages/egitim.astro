@@ -1,7 +1,7 @@
 ---
 // Yaren'in kişiye özel yapay zeka eğitimi. Yalnızca Türkçe. Fiyat yok; başvuru formu FormSubmit üzerinden studio@ adresine gider.
 import Layout from '../components/Layout.astro';
-const FORM = 'https://formsubmit.co/ajax/studio@orbenio.agency';
+import EduForm from '../components/EduForm.astro';
 const areas = [
   ['01', 'Dijital temel', 'Telefon, bulut, uygulamalar ve dijital düzen.'],
   ['02', 'Yapay zeka asistanı', 'Doğru soru sormak, iyi komut yazmak, güvenilir sonuç almak.'],
@@ -54,51 +54,7 @@ const packages = [
   </section>
 
   <section class="wrap" id="basvuru" style="padding-top: 80px; padding-bottom: 96px">
-    <div class="edu-form-box">
-      <h2 class="h" style="font-size: 36px">Ön görüşme iste</h2>
-      <p style="margin: 10px 0 0; font-size: 17px; line-height: 1.5">Birkaç bilgi bırak, sana dönüp ücretsiz ön görüşme için bir zaman ayarlayalım.</p>
-      <form id="edu-form" action={FORM} method="POST" class="edu-form">
-        <input type="hidden" name="_subject" value="Orbenio Eğitim: yeni başvuru" />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" />
-        <label>Ad soyad<input name="Ad soyad" required autocomplete="name" /></label>
-        <label>Telefon<input name="Telefon" type="tel" required autocomplete="tel" /></label>
-        <label>E-posta<input name="E-posta" type="email" required autocomplete="email" /></label>
-        <fieldset><legend>Hangi konuda?</legend>
-          {areas.map(([, t]) => <label class="chk"><input type="checkbox" name="Konu" value={t} /> {t}</label>)}
-          <label class="chk"><input type="checkbox" name="Konu" value="Henüz bilmiyorum" /> Henüz bilmiyorum</label>
-        </fieldset>
-        <label>Hangi araçlarla? <span>(ör. ChatGPT, Claude, Canva, telefon… bilmiyorsan boş bırak)</span><input name="Araçlar" /></label>
-        <fieldset><legend>Nasıl?</legend>
-          <label class="chk"><input type="radio" name="Format" value="Yüz yüze (Osmaniye)" /> Yüz yüze (Osmaniye)</label>
-          <label class="chk"><input type="radio" name="Format" value="Online" /> Online</label>
-          <label class="chk"><input type="radio" name="Format" value="Fark etmez" checked /> Fark etmez</label>
-        </fieldset>
-        <label>Eklemek istediklerin <span>(neyi kolaylaştırmak istiyorsun?)</span><textarea name="Not" rows="4"></textarea></label>
-        <label class="chk"><input type="checkbox" required /> Bilgilerimin yalnızca benimle iletişim kurmak için kullanılmasını kabul ediyorum.</label>
-        <button type="submit" class="btn btn-dark">Gönder</button>
-        <p class="edu-msg" role="status" aria-live="polite"></p>
-      </form>
-    </div>
+    <EduForm />
   </section>
-  <script>
-    const f = document.getElementById('edu-form') as HTMLFormElement | null;
-    f?.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const msg = f.querySelector('.edu-msg') as HTMLElement;
-      const btn = f.querySelector('button') as HTMLButtonElement;
-      const data = new FormData(f);
-      const konu = data.getAll('Konu').join(', ');
-      data.delete('Konu'); data.set('Konu', konu || '-');
-      btn.disabled = true; msg.textContent = 'Gönderiliyor…';
-      try {
-        const r = await fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: data });
-        if (!r.ok) throw new Error(String(r.status));
-        f.reset(); msg.textContent = 'Teşekkürler! Mesajın ulaştı, en kısa sürede sana döneceğim.';
-      } catch {
-        msg.textContent = 'Bir sorun oldu. Lütfen studio@orbenio.agency adresine yaz.';
-      } finally { btn.disabled = false; }
-    });
-  </script>
+
 </Layout>

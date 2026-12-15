@@ -4,6 +4,7 @@ import PostCard from './PostCard.astro';
 import Newsletter from './Newsletter.astro';
 import Accent from './Accent.astro';
 import Eye from './Eye.astro';
+import Strip from './Strip.astro';
 import { t, prefix, social, handles, colors, type Lang } from '../i18n';
 import { postsFor, slugOf } from '../posts';
 import { featured } from '../data/products';
@@ -14,7 +15,7 @@ const p = prefix(lang);
 const posts = await postsFor(lang);
 const latest = posts[0];
 const rest = posts.slice(0, 6);
-const columns = posts.filter((x) => x.data.kind === 'kose').slice(0, 3);
+const columns = [...posts.filter((x) => x.data.kind === 'egitim').slice(0, 1), ...posts.filter((x) => x.data.kind === 'kose')].slice(0, 3);
 const accounts = [
   { name: 'YouTube', label: lang === 'tr' ? '@orbenio_tr' : lang === 'en' ? '@orbenio.studio' : '@orbenio_es', href: social.youtube[lang] },
   { name: 'Instagram', label: handles[lang], href: social.instagram[lang] },
@@ -27,6 +28,7 @@ const channels = [
 ];
 ---
 <Layout lang={lang}>
+  <Strip posts={posts} lang={lang} />
   <section class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding-top: 88px; padding-bottom: 96px">
     <div style="flex: 1 1 520px; min-width: 0">
       <p class="eyebrow" style="margin-bottom: 20px">{s.eyebrow}</p>
@@ -50,6 +52,14 @@ const channels = [
     )}
   </section>
 
+  {columns.length > 0 && (
+    <section id="kose" class="wrap" style="padding-top: 8px; padding-bottom: 88px">
+      <h2 class="h h2-big" style="font-size: 48px">{s.columnsTitle}</h2>
+      <p style="margin: 12px 0 0; font-size: 19px">{s.columnsSub}</p>
+      <div class="grid" style="margin-top: 44px">{columns.map((post) => <PostCard post={post} lang={lang} bg="#F5F7F6" />)}</div>
+    </section>
+  )}
+
   <section id="blog" style="background: #F5F7F6; padding: 88px 0">
     <div class="wrap">
       <h2 class="h h2-big" style="font-size: 48px">{s.blogTitle}</h2>
@@ -62,13 +72,6 @@ const channels = [
     </div>
   </section>
 
-  {columns.length > 0 && (
-    <section id="kose" class="wrap" style="padding-top: 88px">
-      <h2 class="h h2-big" style="font-size: 48px">{s.columnsTitle}</h2>
-      <p style="margin: 12px 0 0; font-size: 19px">{s.columnsSub}</p>
-      <div class="grid" style="margin-top: 44px">{columns.map((post) => <PostCard post={post} lang={lang} bg="#F5F7F6" />)}</div>
-    </section>
-  )}
 
 
   <section class="wrap" style="padding-top: 88px; padding-bottom: 8px">

@@ -1,4 +1,5 @@
 ---
+import EduForm from './EduForm.astro';
 import { render, getCollection } from 'astro:content';
 import Layout from './Layout.astro';
 import PostCard from './PostCard.astro';
@@ -39,7 +40,7 @@ const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${e
       {d.image ? (
         <figure style="margin: 0">
           <img src={d.image.src} alt={d.image.alt} style={`display: block; width: 100%; max-height: 620px; object-fit: cover; object-position: ${d.image.position}; border-radius: 28px; background: ${colors[d.color as keyof typeof colors]}`} />
-          <figcaption class="photo-credit">{s.photo}: {d.image.credit}{d.image.license && <> · <a href={d.image.licenseUrl ?? d.image.source} rel="noopener">{d.image.license}</a></>}{d.image.source && <> · <a href={d.image.source} rel="noopener">Wikimedia Commons</a></>}</figcaption>
+          <figcaption class="photo-credit">{d.image.generated ? (lang === 'tr' ? 'Görsel' : lang === 'en' ? 'Image' : 'Imagen') : s.photo}: {d.image.credit}{d.image.license && <> · <a href={d.image.licenseUrl ?? d.image.source} rel="noopener">{d.image.license}</a></>}{d.image.source && <> · <a href={d.image.source} rel="noopener">Wikimedia Commons</a></>}</figcaption>
         </figure>
       ) : (
         <div style={`background: ${colors[d.color as keyof typeof colors]}; border-radius: 28px; padding: clamp(32px, 6vw, 72px); min-height: 280px; display: flex; align-items: flex-end`}>
@@ -54,6 +55,9 @@ const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${e
           {d.author.photo ? <img src={d.author.photo} alt={d.author.name} /> : <span class="author-ini">{d.author.name.split(' ').map((w: string) => w[0]).slice(0, 2).join('')}</span>}
           <div><p class="author-by">{s.writer}</p><p class="author-name">{d.author.name}</p>{d.author.role && <p class="author-role">{d.author.role}</p>}</div>
         </div>
+      )}
+      {d.kind === 'egitim' && lang === 'tr' && (
+        <div id="basvuru" style="margin-top: 48px"><EduForm source={`Yazı: ${d.title}`} /></div>
       )}
       {myQs.length > 0 && (
         <div style="margin: 48px 0 0">

@@ -164,3 +164,32 @@ img { max-width: 100%; }
 .edu-msg { margin: 0; font-weight: 700; }
 .edu-msg:empty { display: none; }
 .edu-form button { font: inherit; font-weight: 700; cursor: pointer; }
+
+/* Kayan şerit (ana sayfa üstü) */
+.strip{background:#0E4A36;color:#fff;padding:18px 0 22px;overflow:hidden}
+.strip-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.strip-dot{width:10px;height:10px;border-radius:50%;background:#FF5A1F;box-shadow:0 0 0 0 rgba(255,90,31,.6);animation:strip-pulse 1.8s infinite}
+.strip-label{font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.strip-pause{margin-left:auto;display:flex;gap:4px;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:none;cursor:pointer}
+.strip-pause span{width:3px;height:12px;background:#fff;border-radius:2px}
+.strip.is-paused .strip-pause span:first-child{width:0;height:0;background:none;border-left:10px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent;border-radius:0}
+.strip.is-paused .strip-pause span:last-child{display:none}
+.strip-view{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.strip-track{display:flex;gap:18px;width:max-content;margin:0;padding:6px 0;list-style:none;animation:strip-move 60s linear infinite}
+.strip:hover .strip-track,.strip:focus-within .strip-track,.strip.is-paused .strip-track{animation-play-state:paused}
+.strip-card{display:flex;align-items:center;gap:14px;width:340px;padding:10px 16px 10px 10px;background:#fff;color:#0E4A36;border-radius:20px;text-decoration:none;transform:rotate(var(--r));transition:transform .25s ease}
+.strip-card:hover,.strip-card:focus-visible{transform:rotate(0) translateY(-3px) scale(1.03)}
+.strip-kose,.strip-egitim{width:400px;box-shadow:0 0 0 3px #FF5A1F}
+.strip-kose{box-shadow:0 0 0 3px #B79BFF}
+.strip-pic{flex:none;width:76px;height:76px;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.strip-kose .strip-pic,.strip-egitim .strip-pic{width:92px;height:92px;border-radius:50%}
+.strip-pic img{width:100%;height:100%;object-fit:cover}
+.strip-ini{font-family:var(--hf,inherit);font-weight:800;font-size:15px;padding:6px;text-align:center}
+.strip-txt{display:flex;flex-direction:column;gap:6px;min-width:0}
+.strip-tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.strip-title{font-weight:700;font-size:16px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.strip-by{font-size:13px;opacity:.75}
+@keyframes strip-move{to{transform:translateX(calc(-50% - 9px))}}
+@keyframes strip-pulse{70%{box-shadow:0 0 0 10px rgba(255,90,31,0)}100%{box-shadow:0 0 0 0 rgba(255,90,31,0)}}
+@media (max-width:600px){.strip-card{width:280px}.strip-kose,.strip-egitim{width:310px}.strip-track{animation-duration:45s}}
+@media (prefers-reduced-motion:reduce){.strip-track{animation:none}.strip-view{overflow-x:auto}.strip-track li[aria-hidden]{display:none}.strip-pause{display:none}}

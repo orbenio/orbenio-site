@@ -1,14 +1,14 @@
 ---
 title: "Yapay zekayı bir iç mimar gibi kullanmak"
 summary: "Her yeni uygulamayı tek tek öğrenmeye çalışmak yorar. Bir iç mimar gibi düşünmek ise başka bir yol açıyor: işi kendin yapmak yerine projeyi çizip doğru ustalarla yürütmek."
-date: 2026-12-21T07:00:00+03:00
-category: "Köşe yazısı"
+date: 2026-12-16T07:00:00+03:00
+category: "Eğitim"
 minutes: 4
 cover: "Usta değil, mimar ol"
 accent: "mimar"
 color: lavanta
 key: yapay-zeka-sef
-kind: kose
+kind: egitim
 draft: true
 author:
   name: "Yaren Çolakkadıoğlu"
@@ -57,4 +57,4 @@ Hepsinin ortak noktası aynı: değer, tek bir aracı çok iyi kullanmakta deği
 
 Her yeni aracı tek tek öğrenmeye yetişmek mümkün değil, yenileri her ay ortaya çıkıyor. Ama bir kez projeyi çizmeyi ve ekibi yönetmeyi öğrenen, hangi yeni araç gelirse gelsin onu kendi düzenine katabiliyor.
 
-Bunu sen de kendi işine göre kurmak istersen, birebir eğitimlerde tam olarak bunu birlikte yapıyoruz: elinde bir araç listesi değil, kendi yönettiğin çalışan bir sistem kalıyor. Ayrıntılar ve ön görüşme için [eğitim sayfasına](/egitim/) bakabilirsin.
+Bunu sen de kendi işine göre kurmak istersen, birebir eğitimlerde tam olarak bunu birlikte yapıyoruz: elinde bir araç listesi değil, kendi yönettiğin çalışan bir sistem kalıyor. Aşağıdaki formu doldurursan sana dönüp ücretsiz bir ön görüşme ayarlayalım. Ayrıntılar için [eğitim sayfasına](/egitim/) da bakabilirsin.
