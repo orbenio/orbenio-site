@@ -12,6 +12,7 @@ kind: kose
 author:
   name: "Mehmet Şahin"
   role: "Kimyager, atık bertaraf tesisi"
+  photo: /images/yazarlar/mehmet-sahin.jpg
 image:
   src: /images/yazilar/cop-yolculugu.jpg
   alt: "Evlerin önündeki çöp kutularından çöp kamyonuna, arıtma havuzlarına, düzenli depolama sahasına, yakma tesisine ve laboratuvarda çalışan bir kimyagere uzanan atık yolculuğu çizimi"
