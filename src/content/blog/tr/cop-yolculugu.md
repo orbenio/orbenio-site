@@ -21,7 +21,6 @@ image:
   licenseUrl: https://creativecommons.org/licenses/by/3.0/
   source: https://commons.wikimedia.org/wiki/File:Materials_recovery_facility.jpg
   position: "center"
-draft: true
 ---
 
 Her gün evimizde biriken çöpleri poşetleyip kapının önüne bırakıyoruz. Çöp kamyonu geliyor, alıp götürüyor ve biz de görevimizin tamamlandığını düşünüyoruz. Peki, hiç düşündünüz mü? O çöpler nereye gidiyor? Gerçekten ortadan mı kayboluyor?
