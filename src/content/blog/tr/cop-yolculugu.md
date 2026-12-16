@@ -77,4 +77,4 @@ Aslında hayır. Biz yalnızca onu gözümüzün önünden uzaklaştırıyoruz. 
 
 Belki bundan sonra çöp poşetinizi kapının önüne bırakırken bir an durup düşünürsünüz:
 
-> Benim çöpüm şimdi nereye gidecek?
+<blockquote class="soru"><p>Benim çöpüm şimdi nereye gidecek?</p></blockquote>

@@ -220,3 +220,7 @@ img { max-width: 100%; }
 .hero-more{font-weight:700;font-size:15px;border-bottom:2px solid #0E4A36;align-self:flex-start}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-pair{grid-template-columns:1fr}.hero-edu{min-height:320px}.hero-edu-t{font-size:32px}}
 @media (max-width:520px){.hero-card{flex-direction:column}.hero-card-pic{flex-basis:170px}}
+.prose figure { margin: 36px 0; }
+.prose figure img { width: 100%; height: auto; display: block; border-radius: 20px; }
+.prose figure figcaption { margin: 10px 0 0; font-size: 13px; line-height: 1.4; color: #3E6F5E; }
+.prose blockquote.soru::before { content: none; }
