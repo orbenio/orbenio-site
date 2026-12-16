@@ -9,6 +9,12 @@ accent: "12 dilek"
 color: pembe
 key: 12-dilek
 kind: kose
+image:
+  src: /images/yazilar/12-dilek-kavanoz.jpg
+  alt: "Mum ışığında, karlı bir pencerenin önünde katlanmış dilek kâğıtlarıyla dolu bir kavanoza kâğıt atan eller"
+  credit: "Orbenio, Google Gemini ile üretildi"
+  generated: true
+  position: "40% center"
 author:
   name: "Yaren Çolakkadıoğlu"
   role: "İç mimar, Orbenio'nun kurucusu"
