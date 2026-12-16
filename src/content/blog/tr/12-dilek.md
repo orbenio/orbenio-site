@@ -28,7 +28,7 @@ Her yıl 21 Aralık'ta, yılın en uzun gecesinde, bir arkadaşımla birlikte k�
 
 - 12 küçük kâğıt ve bir kalem
 - Bir kavanoz ya da küçük bir kutu
-- Kâğıtları güvenle yakabileceğin yanmaz bir kap (metal bir tabak ya da kül tablası)
+- Kâğıtları yakmak için metal bir tabak
 
 ## Nasıl yapılıyor?
 
@@ -43,10 +43,6 @@ Her yıl 21 Aralık'ta, yılın en uzun gecesinde, bir arkadaşımla birlikte k�
 Bu ritüel bana iki şey hatırlatıyor. Birincisi, her şeyi aynı anda istemek yerine bir şeye odaklanmak. On bir dileği bırakmak, aslında birine yer açmak demek. İkincisi, dilekle sorumluluk arasındaki fark: dilek bekler, sorumluluk harekete geçer. Yılın ilk sabahı elimde tek bir hedefle uyanmak, yılın geri kalanına bir yön veriyor.
 
 Bunu bir arkadaşla yapmak da ayrı bir güzellik katıyor. 1 Ocak'ta birbirimize hangi kâğıdın kaldığını anlatıyor, yıl boyunca birbirimize o sorumluluğu hatırlatıyoruz.
-
-## Bir güvenlik notu
-
-Kâğıtları her zaman yanmaz bir kabın içinde, açık bir pencerenin yakınında ve yanında su bulundurarak yak. Perde, kumaş ve kâğıttan uzak dur. Çocuklarla yapıyorsan yakma kısmını bir yetişkin üstlensin. Yakmak istemezsen kâğıtları açmadan yırtıp atmak da aynı anlamı taşır.
 
 ## Sen de katıl
 
