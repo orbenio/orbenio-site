@@ -4,7 +4,7 @@ import { join, relative } from 'node:path';
 
 const SITE = 'https://orbenio.agency';
 const DIST = 'dist';
-const SKIP = new Set(['404.html']);
+const SKIP = new Set(['404.html', 'dukkan/index.html', 'shop/index.html', 'tienda/index.html']);
 
 function walk(dir) {
   return readdirSync(dir).flatMap((name) => {
