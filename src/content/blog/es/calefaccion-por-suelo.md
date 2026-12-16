@@ -1,7 +1,7 @@
 ---
 title: "La calefacción por suelo tiene 2000 años: Roma y Corea encontraron la misma idea"
 summary: "Dos civilizaciones que no sabían nada una de la otra descubrieron que la forma más cómoda de calentar una casa es desde el suelo."
-date: 2026-12-21T07:00:00+03:00
+date: 2027-01-03T07:00:00+03:00
 category: "Historia de la arquitectura"
 minutes: 3
 cover: "El calor viene de abajo"

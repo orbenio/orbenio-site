@@ -2,17 +2,13 @@
 title: "En uzun gece: 5000 yıllık bir ışık penceresi"
 summary: "Yılın en uzun gecesinde bazı insanlar güneşi bekledi, bazıları da onu içeri almak için taşa bir pencere açtı."
 date: 2026-12-21T07:00:00+03:00
-category: "Haftalık blog"
+category: "Mimarlık tarihi"
 minutes: 5
 cover: "En uzun gece"
 accent: "gece"
 color: mavi
 key: en-uzun-gece
-kind: kose
-author:
-  name: "Yaren Çolakkadıoğlu"
-  role: "İç mimar, Orbenio'nun kurucusu"
-  photo: /images/yazarlar/yaren-colakkadioglu.jpg
+kind: bilgi
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/NewgrangeTombEntrance.jpg/1920px-NewgrangeTombEntrance.jpg
   alt: "İrlanda'daki Newgrange mezarının girişi ve kapının hemen üstündeki dikdörtgen ışık açıklığı"
@@ -29,7 +25,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Yalda_Night
 ---
 
-Bugün kuzey yarımkürede yılın en kısa günü, bu gece de en uzun gecesi. Binlerce yıldır insanlar bu geceyi bir eşik gibi gördü: karanlık en uzun hâline ulaşıyor ve yarından itibaren gün yeniden uzamaya başlıyor. Bu hafta o eşiği iki farklı yerden, bir taş mezardan ve bir ev sofrasından izleyelim. Sonra da yılın dengesine bakalım.
+Bugün kuzey yarımkürede yılın en kısa günü, bu gece de en uzun gecesi. Binlerce yıldır insanlar bu geceyi bir eşik gibi gördü: karanlık en uzun hâline ulaşıyor ve yarından itibaren gün yeniden uzamaya başlıyor. Bugün o eşiği iki farklı yerden, bir taş mezardan ve bir ev sofrasından izleyelim. Sonra da yılın dengesine bakalım.
 
 ## Taşa açılmış bir pencere
 

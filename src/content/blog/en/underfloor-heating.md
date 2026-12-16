@@ -1,7 +1,7 @@
 ---
 title: "Underfloor heating is 2,000 years old: Rome and Korea found the same idea"
 summary: "Two civilisations that knew nothing of each other discovered that the most comfortable way to heat a home is through the floor."
-date: 2026-12-21T07:00:00+03:00
+date: 2027-01-03T07:00:00+03:00
 category: "Architectural history"
 minutes: 3
 cover: "Warmth comes from below"

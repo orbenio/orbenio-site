@@ -1,7 +1,7 @@
 ---
 title: "¿Lo que llamamos basura de verdad desaparece?"
 summary: "Del bote de basura de la cocina a enormes plantas industriales: un viaje que casi nadie ve. Lo cuenta un químico que trabaja en una planta de tratamiento de residuos."
-date: 2027-01-04T07:00:00+03:00
+date: 2026-12-21T07:00:00+03:00
 category: "Blog semanal"
 minutes: 3
 cover: "¿A dónde va la basura?"

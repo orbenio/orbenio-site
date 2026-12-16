@@ -2,17 +2,13 @@
 title: "The longest night: a 5,000-year-old window of light"
 summary: "On the longest night of the year, some people waited for the sun, and others carved a window into stone to let it in."
 date: 2026-12-21T07:00:00+03:00
-category: "Weekly blog"
+category: "Architectural history"
 minutes: 5
 cover: "The longest night"
 accent: "night"
 color: mavi
 key: en-uzun-gece
-kind: kose
-author:
-  name: "Yaren Çolakkadıoğlu"
-  role: "Interior architect, founder of Orbenio"
-  photo: /images/yazarlar/yaren-colakkadioglu.jpg
+kind: bilgi
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/NewgrangeTombEntrance.jpg/1920px-NewgrangeTombEntrance.jpg
   alt: "The entrance to the Newgrange tomb in Ireland, with the rectangular light opening just above the door"
@@ -29,7 +25,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Yalda_Night
 ---
 
-Today is the shortest day of the year in the northern hemisphere, and tonight the longest night. For thousands of years people have treated this night as a threshold: darkness reaches its peak, and from tomorrow the days start growing longer again. This week let's watch that threshold from two places, a stone tomb and a family table, and then look at the balance of the year.
+Today is the shortest day of the year in the northern hemisphere, and tonight the longest night. For thousands of years people have treated this night as a threshold: darkness reaches its peak, and from tomorrow the days start growing longer again. Today let's watch that threshold from two places, a stone tomb and a family table, and then look at the balance of the year.
 
 ## A window cut into stone
 

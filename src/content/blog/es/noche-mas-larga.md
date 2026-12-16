@@ -2,17 +2,13 @@
 title: "La noche más larga: una ventana de luz de 5000 años"
 summary: "En la noche más larga del año, algunos esperaron al sol y otros abrieron una ventana en la piedra para dejarlo entrar."
 date: 2026-12-21T07:00:00+03:00
-category: "Blog semanal"
+category: "Historia de la arquitectura"
 minutes: 5
 cover: "La noche más larga"
 accent: "noche"
 color: mavi
 key: en-uzun-gece
-kind: kose
-author:
-  name: "Yaren Çolakkadıoğlu"
-  role: "Arquitecta de interiores, fundadora de Orbenio"
-  photo: /images/yazarlar/yaren-colakkadioglu.jpg
+kind: bilgi
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/NewgrangeTombEntrance.jpg/1920px-NewgrangeTombEntrance.jpg
   alt: "La entrada de la tumba de Newgrange, en Irlanda, con la abertura rectangular de luz justo encima de la puerta"
@@ -29,7 +25,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Yalda_Night
 ---
 
-Hoy es el día más corto del año en el hemisferio norte, y esta noche la más larga. Durante miles de años la gente ha visto esta noche como un umbral: la oscuridad llega a su punto máximo y, a partir de mañana, los días vuelven a alargarse. Esta semana miremos ese umbral desde dos lugares, una tumba de piedra y una mesa familiar, y luego el equilibrio del año.
+Hoy es el día más corto del año en el hemisferio norte, y esta noche la más larga. Durante miles de años la gente ha visto esta noche como un umbral: la oscuridad llega a su punto máximo y, a partir de mañana, los días vuelven a alargarse. Hoy miremos ese umbral desde dos lugares, una tumba de piedra y una mesa familiar, y luego el equilibrio del año.
 
 ## Una ventana abierta en la piedra
 

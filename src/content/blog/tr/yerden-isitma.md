@@ -1,7 +1,7 @@
 ---
 title: "Yerden ısıtma 2000 yıllık: Roma ve Kore aynı fikri buldu"
 summary: "Birbirinden habersiz iki uygarlık, evi ısıtmanın en rahat yolunun zeminden geçtiğini keşfetti."
-date: 2026-12-21T07:00:00+03:00
+date: 2027-01-03T07:00:00+03:00
 category: "Mimarlık tarihi"
 minutes: 3
 cover: "Sıcaklık yerden gelir"

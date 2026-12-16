@@ -1,7 +1,7 @@
 ---
 title: "Does the stuff we call rubbish really disappear?"
 summary: "From the bin in our kitchen to vast industrial plants, it's a journey most of us never see. A chemist at a waste disposal facility explains."
-date: 2027-01-04T07:00:00+03:00
+date: 2026-12-21T07:00:00+03:00
 category: "Weekly blog"
 minutes: 3
 cover: "Where does rubbish go?"
