@@ -1,7 +1,7 @@
 ---
 title: "En uzun gecede 12 dilek: yeni yıla bir kavanozla hazırlanmak"
-summary: "21 Aralık'ta 12 kâğıda 12 dilek yazıyoruz. Her gün birini açmadan yakıyoruz. Yılbaşı sabahı açılan son kâğıt, artık bir hayal değil, yılın sorumluluğu oluyor."
-date: 2026-12-21T07:00:00+03:00
+summary: "Yarın, yılın en uzun gecesinde 12 kâğıda 12 dilek yazıyoruz. Her gün birini açmadan yakıyoruz. Yılbaşı sabahı açılan son kâğıt, artık bir hayal değil, yılın sorumluluğu oluyor."
+date: 2026-12-20T07:00:00+03:00
 category: "Haftalık blog"
 minutes: 3
 cover: "12 dilek, 1 kavanoz"
@@ -16,7 +16,7 @@ author:
 draft: true
 ---
 
-Her yıl 21 Aralık'ta, yılın en uzun gecesinde, bir arkadaşımla birlikte küçük bir ritüel yapıyoruz. Karanlığın en uzun olduğu gece, yeni yılın ışığını beklemeye başlamak için bana hep doğru bir zaman gibi gelir. Bu yıl ritüeli sizinle de paylaşmak istedim.
+Her yıl 21 Aralık'ta, yılın en uzun gecesinde, bir arkadaşımla birlikte küçük bir ritüel yapıyoruz. Karanlığın en uzun olduğu gece, yeni yılın ışığını beklemeye başlamak için bana hep doğru bir zaman gibi gelir. Bu yıl ritüeli sizinle de paylaşmak istedim. Ritüel yarın akşam başlıyor; malzemeleri hazırlamak için bugün tam zamanı.
 
 ## Ne gerekiyor?
 
@@ -44,4 +44,4 @@ Kâğıtları her zaman yanmaz bir kabın içinde, açık bir pencerenin yakın�
 
 ## Sen de katıl
 
-Bu gece kendi kavanozunu hazırla. İstersen bir arkadaşınla birlikte yap ya da bu yazıyı dileklerini birlikte tutmak istediğin birine gönder. 1 Ocak'ta hangi dileğin kaldığını bizimle de paylaşırsan çok mutlu oluruz.
+Yarın akşam, 21 Aralık'ta kendi kavanozunu hazırla. İstersen bir arkadaşınla birlikte yap ya da bu yazıyı dileklerini birlikte tutmak istediğin birine gönder. 1 Ocak'ta hangi dileğin kaldığını bizimle de paylaşırsan çok mutlu oluruz.
