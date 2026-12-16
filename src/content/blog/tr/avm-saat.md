@@ -1,7 +1,7 @@
 ---
 title: "Alışveriş merkezlerinde neden pencere yok?"
 summary: "AVM'de zamanın nasıl geçtiğini anlamamak tesadüf değil. İlk kapalı alışveriş merkezini tasarlayan mimar bile sonunda bu fikirden pişman oldu."
-date: 2026-12-26T07:00:00+03:00
+date: 2027-02-01T07:00:00+03:00
 category: "Şehirler"
 minutes: 3
 cover: "Zamansız koridorlar"

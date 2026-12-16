@@ -1,7 +1,7 @@
 ---
 title: "Kapı eşikleri neden eskiden yüksekti?"
 summary: "Takılıp sendelediğimiz o çıkıntı bir hata değildi. Rüzgârı, suyu ve tozu kesen bir bariyerdi, aynı zamanda da bir sınır işareti."
-date: 2026-12-22T07:00:00+03:00
+date: 2027-01-05T07:00:00+03:00
 category: "İç mekân"
 minutes: 3
 cover: "Eşiğin iki işi"

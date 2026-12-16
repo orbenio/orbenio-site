@@ -1,7 +1,7 @@
 ---
 title: "Merdivenin gizli formülü"
 summary: "Bazı merdivenler yorar, bazıları fark ettirmeden çıkılır. Farkı 340 yıl önce bir Fransız mimarın yazdığı basit bir formül belirliyor."
-date: 2027-01-03T07:00:00+03:00
+date: 2026-12-26T07:00:00+03:00
 category: "İç mekân"
 minutes: 3
 cover: "2 rıht + 1 basamak"
