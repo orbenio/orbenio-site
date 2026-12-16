@@ -22,7 +22,7 @@ export const featured: Record<Lang, Featured> = {
     title: '2027 Türkçe Dijital Planlayıcı',
     blurb: 'Yıl hedeflerinden günlük önceliklerine kadar 2027\'yi tek bir planlayıcıda topla. GoodNotes ve iPad için köprülü PDF, ayrıca yazdırılabilir A4 ve US Letter.',
     url: shopier('54259568'),
-    img: shopierImg('b50d4ca0660ddbd52a0168249b2d17ed'),
+    img: shopierImg('b81993c45547739ee5b6834102893fe8'),
     gallery: ['20e24a3e85bdf2b7bcdb04221fb746ff', '9a1be78df51a4d225efcd2bacbbcaf80', 'ef0b4c750d07933682c981d1dc83069c', '1874d60bfb4f581350dd9099b5c76ebc'].map(shopierImg),
     features: [
       'Yıllık bakış, 2027 hedeflerin ve özel günler',
@@ -67,8 +67,10 @@ export const featured: Record<Lang, Featured> = {
 
 export const products: Record<Lang, Product[]> = {
   tr: [
-    { title: '2027 Planlayıcı, 3 renkte', blurb: 'Aynı planlayıcı üç renk seçeneğiyle: Terrakota, Lavanta Gece ve Koyu Mod.', url: shopier('54259915'), img: shopierImg('0d3aded4d0ee272829bc857cf9386f1b') },
-    { title: 'Yılbaşı Tombalası ve Yeni Yıl Gecesi Oyun Seti', blurb: 'Yılın son gecesi için tombala, bilgi kartları, zaman kapsülü ve daha fazlası. Yazdırılabilir PDF.', url: shopier('54259442'), img: shopierImg('f5fece06112f12eb7e2afa77ec06fe68') },
+    { title: '2027 Planlayıcı, 3 renkte', blurb: 'Aynı planlayıcı üç renk seçeneğiyle: Terrakota, Lavanta Gece ve Koyu Mod.', url: shopier('54259915'), img: shopierImg('def9ed661441d4cdc549557347455abe') },
+    { title: '2027 Haftalık Ajanda, yan yana iki sayfa', blurb: 'Haftayı iki sayfada yatay gören köprülü Türkçe ajanda. GoodNotes ve iPad için, yazdırılabilir.', url: shopier('54299743'), img: shopierImg('9f252910aff8958be72ce8fad8053b15') },
+    { title: 'Duygular Kart Seti', blurb: 'Çocuklar için yazdırılabilir duygu ve sakinleşme kartları. Evde ve sınıfta kullanmak için, A4 ve Letter.', url: shopier('54302702'), img: shopierImg('52ab6545fb8f15d934c4ddbb6c766244') },
+    { title: 'Yılbaşı Tombalası ve Yeni Yıl Gecesi Oyun Seti', blurb: 'Yılın son gecesi için tombala, bilgi kartları, zaman kapsülü ve daha fazlası. Yazdırılabilir PDF.', url: shopier('54259442'), img: shopierImg('d0a8d140d0e542e3578a5a24616678a0') },
   ],
   en: [
     { title: '2027 Planner in 3 colors', blurb: 'The same planner in Terracotta, Lavender and Dark Mode.', url: etsy('4639920989'), img: etsyImg('273189', '9037914636', 'cwu2') },
