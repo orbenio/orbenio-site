@@ -3,7 +3,7 @@ title: "En uzun gece: 5000 yıllık bir ışık penceresi"
 summary: "Yılın en uzun gecesinde bazı insanlar güneşi bekledi, bazıları da onu içeri almak için taşa bir pencere açtı."
 date: 2026-12-21T07:00:00+03:00
 category: "Haftalık blog"
-minutes: 4
+minutes: 5
 cover: "En uzun gece"
 accent: "gece"
 color: mavi
@@ -30,7 +30,7 @@ sources:
 draft: true
 ---
 
-Bugün kuzey yarımkürede yılın en kısa günü, bu gece de en uzun gecesi. Binlerce yıldır insanlar bu geceyi bir eşik gibi gördü: karanlık en uzun hâline ulaşıyor ve yarından itibaren gün yeniden uzamaya başlıyor. Bu hafta o eşiği iki farklı yerden, bir taş mezardan ve bir ev sofrasından izleyelim.
+Bugün kuzey yarımkürede yılın en kısa günü, bu gece de en uzun gecesi. Binlerce yıldır insanlar bu geceyi bir eşik gibi gördü: karanlık en uzun hâline ulaşıyor ve yarından itibaren gün yeniden uzamaya başlıyor. Bu hafta o eşiği iki farklı yerden, bir taş mezardan ve bir ev sofrasından izleyelim. Sonra da yılın dengesine bakalım.
 
 ## Taşa açılmış bir pencere
 
@@ -46,8 +46,14 @@ Bu gecenin başka bir hikâyesi de İran'da ve Orta Asya'da yaşıyor. Şeb-i Ye
 
 Divan şiirindeki "şeb-i yeldâ" sözü de buradan geliyor: bitmek bilmeyen, uzun ve karanlık gece.
 
+## Yılın dört eşiği: denge
+
+En uzun gece, yılın dört büyük eşiğinden yalnızca biri. Haziranda bunun tam tersini, yılın en uzun gündüzünü yaşarız. Martta ve eylülde ise gece ile gündüz neredeyse eşitlenir. Yıl, bu dört nokta arasında gidip gelen bir terazi gibi.
+
+Bu yüzden en uzun gece bir son değil, bir dönüş noktası. Karanlık en uzun hâline ulaştığı anda dengeye doğru geri dönmeye başlar. Pek çok kültürün bu geceyi bir kutlamayla karşılaması da bundan: ışığın geri geleceğini bilmek, karanlığı bekleyecek gücü verir.
+
 ## İç mimar gözüyle: güneşi planlamak
 
 Newgrange'ı yapanlar güneşin kışın nereden doğduğunu biliyordu. Bugün biz de bir ev tasarlarken aynı soruyu soruyoruz. Kış güneşi alçaktan gelir ve odanın derinlerine kadar girer. Yaz güneşi ise yüksektir. Doğru boyda bir saçak ya da balkon yazın gölge yapar, kışın ise güneşi içeri bırakır.
 
-Ben bir projede önce güneşin gün içindeki yoluna bakarım. Sabah ışığı yatak odasına ve mutfağa, gün boyu ışık oturma alanına, öğleden sonranın sert güneşi ise depoya ya da koridora denk gelsin isterim. Yılın en uzun gecesi, evimizin hangi köşesinin güneşi en çok özlediğini fark etmek için iyi bir zaman.
+Ben bir projede önce güneşin gün içindeki yoluna bakarım. Sabah ışığı yatak odasına ve mutfağa, gün boyu ışık oturma alanına, öğleden sonranın sert güneşi ise depoya ya da koridora denk gelsin isterim. Yılın en uzun gecesi, evimizin hangi köşesinin güneşi en çok özlediğini fark etmek için iyi bir zaman. Mekânda da denge aynı yerden gelir: ışık ile gölge, açıklık ile korunaklılık arasında doğru oran.
