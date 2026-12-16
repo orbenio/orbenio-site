@@ -24,7 +24,6 @@ sources:
     url: https://www.pbs.org/newshour/science/how-chemistry-lights-up-the-sky-for-the-fourth-of-july
   - name: "PBS NOVA: The science of fireworks"
     url: https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors
-draft: true
 ---
 
 Yılbaşı gecesi gökyüzüne bakarken bir şeye dikkat edin: kırmızı, yeşil ve altın sarısı bol, ama gerçekten parlak, saf bir mavi az görülür. Havai fişek ustaları için mavi, yüzyıllardır ulaşılması en zor renk.

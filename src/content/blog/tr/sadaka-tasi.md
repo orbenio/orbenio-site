@@ -26,7 +26,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Community_fridge
   - name: "Wikipedia: Foodsharing.de"
     url: https://en.wikipedia.org/wiki/Foodsharing.de
-draft: true
 ---
 
 Yılın ilk gününde, iyiliğin en zarif biçimlerinden biriyle başlayalım. İstanbul'un eski cami avlularında, insan boyunda taş sütunlar görürsünüz. Üstlerinde küçük bir oyuk vardır. Bunlara sadaka taşı denir.

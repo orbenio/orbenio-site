@@ -24,7 +24,6 @@ sources:
     url: https://www.atlasobscura.com/places/corn-exchange-dualtime-clock
   - name: "Science Museum Group: 'Railway Time' clock"
     url: https://collection.sciencemuseumgroup.org.uk/objects/co224153
-draft: true
 ---
 
 Bu gece milyonlarca insan aynı anda geri sayacak. Herkesin saatinin aynı olması bize çok doğal geliyor. Oysa 200 yıl önce, iki komşu şehirde saat farklıydı.

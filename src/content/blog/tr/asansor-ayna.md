@@ -22,7 +22,6 @@ sources:
     url: https://peerj.com/articles/19913
   - name: "Psychology Today: 3 important reasons why there are mirrors in elevators"
     url: https://www.psychologytoday.com/us/blog/the-clarity/202212/3-important-reasons-why-there-are-mirrors-in-elevators
-draft: true
 ---
 
 Asansöre biner binmez çoğumuz istemsizce aynaya bakarız. Saçımızı düzeltiriz, kıyafetimize göz atarız ve kapı açıldığında yolculuğun ne kadar sürdüğünü fark etmeyiz bile. Bu tesadüf değil.

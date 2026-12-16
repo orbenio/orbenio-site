@@ -24,7 +24,6 @@ sources:
     url: https://amp.cbc.ca/radio/quirks/jan-18-ancient-gum-preserves-genome-a-living-robot-wolf-puppies-play-fetch-and-more-1.5429990/why-does-a-snowfall-damp-sound-so-well-1.5429998
   - name: "Acentech: The Quiet Snow"
     url: https://www.acentech.com/resources/the-quiet-snow/
-draft: true
 ---
 
 Gece kar yağmışsa sabah pencereyi açmadan bile anlarsınız. Araba sesleri boğuklaşır, adımlar duyulmaz, şehir sanki sesini kısar. Bunun bir kısmı insanların evde kalmasından gelir ama asıl sebep karın kendisi.

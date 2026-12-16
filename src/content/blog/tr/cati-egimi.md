@@ -26,7 +26,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Flat_roof
   - name: "Eos: Chinese architecture evolved with changes in snowfall"
     url: https://eos.org/articles/chinese-architecture-evolved-with-changes-in-snowfall
-draft: true
 ---
 
 Bir şehre tepeden baktığınızda çatıların biçimi size o yerin iklimini anlatır. Karlı dağlarda çatılar dik, kurak bölgelerde düzdür. Bu bir zevk meselesi değil, yüzyılların deneyimi.

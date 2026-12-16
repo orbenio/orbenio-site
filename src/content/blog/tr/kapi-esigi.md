@@ -22,7 +22,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Threshold_(architecture)
   - name: "Reeb: Saddle sill"
     url: https://learn.reeb.com/knowledge-base/saddle-sill/
-draft: true
 ---
 
 Eski bir eve girerken ayağımız çoğu zaman eşiğe takılır. Bugün zeminlerin düz devam etmesine alıştığımız için o yükselti bize gereksiz gelir. Oysa eşik, kapının en çok çalışan parçasıydı.

@@ -27,7 +27,6 @@ sources:
     url: https://www.irishtimes.com/ireland/2024/12/20/winter-solstice-what-is-it-and-why-is-newgrange-so-important
   - name: "Wikipedia: Yalda Night"
     url: https://en.wikipedia.org/wiki/Yalda_Night
-draft: true
 ---
 
 Bugün kuzey yarımkürede yılın en kısa günü, bu gece de en uzun gecesi. Binlerce yıldır insanlar bu geceyi bir eşik gibi gördü: karanlık en uzun hâline ulaşıyor ve yarından itibaren gün yeniden uzamaya başlıyor. Bu hafta o eşiği iki farklı yerden, bir taş mezardan ve bir ev sofrasından izleyelim. Sonra da yılın dengesine bakalım.

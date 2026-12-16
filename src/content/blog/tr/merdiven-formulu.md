@@ -22,7 +22,6 @@ sources:
     url: https://www.archdaily.com/892647/how-to-make-calculations-for-staircase-designs
   - name: "Architect Magazine: Esto Gallery, Staircases"
     url: https://www.architectmagazine.com/?p=129125
-draft: true
 ---
 
 Bir merdiveni çıkarken yorulursanız genellikle kendinizi suçlarsınız. Oysa çoğu zaman sorun merdivendedir. Rahat bir merdivenle yoran bir merdiven arasındaki fark birkaç santimetre.

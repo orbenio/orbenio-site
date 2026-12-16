@@ -24,7 +24,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Ondol
   - name: "Wikipedia: Underfloor heating"
     url: https://en.wikipedia.org/wiki/Underfloor_heating
-draft: true
 ---
 
 Yerden ısıtmayı yeni evlerin lüksü sanırız. Oysa fikir 2000 yılı aşkın süredir var ve dünyanın iki ucunda, birbirinden habersiz iki ayrı yerde ortaya çıktı.

@@ -22,7 +22,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Color_temperature
   - name: "Scientific Reports (2025): Tunable LED lamps and estimated melatonin suppression"
     url: https://link.springer.com/10.1038/s41598-025-29882-7
-draft: true
 ---
 
 Elektrik kesildiğinde yakılan mum, aynı odayı bambaşka bir yere çevirir. Bunu çoğumuz romantizmle açıklarız. Oysa asıl sebep, ışığın rengini ölçen bir sayıda saklı.

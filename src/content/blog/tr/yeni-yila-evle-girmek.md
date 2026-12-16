@@ -27,7 +27,6 @@ sources:
     url: https://geographical.co.uk/news/five-very-different-new-years-traditions
   - name: "Daily Art Magazine: New Year traditions around the world"
     url: https://www.dailyartmagazine.com/new-year-traditions-around-the-world/
-draft: true
 ---
 
 Yılbaşı denince aklımıza önce sokaklar, ışıklar ve kalabalık geliyor. Oysa dünyanın pek çok yerinde yeni yıl önce evin içinde karşılanıyor. Bu hafta yıla girerken evle kurulan üç ilişkiye bakalım: boşaltmak, eşikten geçmek ve masada saymak.

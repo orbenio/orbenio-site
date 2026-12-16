@@ -24,7 +24,6 @@ sources:
     url: https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why
   - name: "Encyclopaedia Romana: Consuls"
     url: https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/consuls.html
-draft: true
 ---
 
 İngilizcede January, İspanyolcada enero, Türkçede ise "ocak". Batı dillerindeki adın kökü Roma'ya, iki yüzlü bir tanrıya dayanıyor: Janus.

@@ -26,7 +26,6 @@ sources:
     url: https://www.ikea.com/bh/en/rooms/living-room/how-to/9-tips-how-to-transform-your-home-with-curtains-pub69fdc421/
   - name: "Livingetc: How interior designers use curtains to make a room look bigger"
     url: https://www.livingetc.com/advice/how-to-use-curtains-to-make-room-look-bigger
-draft: true
 ---
 
 Eski konaklara ve apartmanlara girince ilk dikkatimizi çeken şey tavanın yüksekliği olur. Bugünkü dairelerin çoğunda tavan 2,6–2,8 metre civarındayken eski evlerde 3,5 metreyi geçen odalara rastlamak zor değil. Bu bir zenginlik gösterisi gibi görünse de aslında birkaç pratik sebebi vardı.

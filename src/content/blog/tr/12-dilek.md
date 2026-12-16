@@ -19,7 +19,6 @@ author:
   name: "Yaren Çolakkadıoğlu"
   role: "İç mimar, Orbenio'nun kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
-draft: true
 ---
 
 Her yıl 21 Aralık'ta, yılın en uzun gecesinde, bir arkadaşımla birlikte küçük bir ritüel yapıyoruz. Karanlığın en uzun olduğu gece, yeni yılın ışığını beklemeye başlamak için bana hep doğru bir zaman gibi gelir. Bu yıl ritüeli sizinle de paylaşmak istedim. Ritüel yarın akşam başlıyor; malzemeleri hazırlamak için bugün tam zamanı.

@@ -26,7 +26,6 @@ sources:
     url: https://en.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Yeni_Han
   - name: "Ahmet Yaşar, İstanbul Hanları: 18. Yüzyıl Sonu ve 19. Yüzyıl Başı (Osmanlı İstanbulu I, 2014)"
     url: https://www.academia.edu/7839332
-draft: true
 ---
 
 Kapalıçarşı dünyanın en eski ve en büyük kapalı çarşılarından biri. 60'tan fazla sokağında 4000'i aşkın dükkân var. Ama çarşıyı yalnızca vitrinlerden ibaret görürsek hikâyenin yarısını kaçırırız. Asıl iş, vitrinlerin arkasındaki hanlarda yapılıyordu.

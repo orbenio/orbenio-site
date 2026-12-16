@@ -21,7 +21,6 @@ sources:
     url: https://en.wikipedia.org/wiki/Iroquois_Theatre_fire
   - name: "Smithsonian: The Iroquois Theater disaster changed fire safety forever"
     url: https://www.smithsonianmag.com/history/how-theater-blaze-killed-hundreds-forever-changed-way-we-approach-fire-safety-180969315/
-draft: true
 ---
 
 Evinizin dış kapısını büyük ihtimalle içeri doğru çekerek açarsınız. Bir okulun, sinemanın ya da AVM'nin çıkış kapısını ise dışarı doğru itersiniz. Bu fark rastgele değil.
