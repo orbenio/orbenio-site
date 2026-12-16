@@ -1,14 +1,22 @@
 ---
 import '../styles/global.css';
 import { t, langs, prefix, social, handles, oneSignalAppId, type Lang } from '../i18n';
-interface Props { lang: Lang; title?: string; description?: string; alternates?: Partial<Record<Lang, string>>; active?: string }
-const { lang, title, description, alternates, active } = Astro.props;
+interface Props { lang: Lang; title?: string; description?: string; alternates?: Partial<Record<Lang, string>>; active?: string; image?: string; jsonld?: Record<string, unknown> | Record<string, unknown>[]; ogType?: string }
+const { lang, title, description, alternates, active, image, jsonld, ogType } = Astro.props;
 const s = t[lang];
 const p = prefix(lang);
 const alt: Record<string, string> = Object.fromEntries(langs.map((l) => [l, alternates?.[l] ?? `${prefix(l)}/`]));
 const fullTitle = title ? `${title} · Orbenio` : `Orbenio · ${s.slogan}`;
 const desc = description ?? s.metaDesc;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(image ?? '/og-orbenio.png', Astro.site).toString();
+const org = {
+  '@context': 'https://schema.org', '@type': 'Organization', name: 'Orbenio', url: 'https://orbenio.agency/', logo: 'https://orbenio.agency/icon-512.png', email: social.email,
+  slogan: s.slogan,
+  sameAs: [...Object.values(social.youtube), ...Object.values(social.instagram), social.tiktok, social.pinterest, social.etsy, social.shopier],
+};
+const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Orbenio', url: 'https://orbenio.agency/', inLanguage: ['tr', 'en', 'es'] };
+const ld = [org, site, ...(jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [])];
 ---
 <!doctype html>
 <html lang={s.htmlLang}>
@@ -24,6 +32,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:description" content={desc} />
   <meta property="og:site_name" content="Orbenio" />
   <meta property="og:url" content={canonical} />
+  <meta property="og:type" content={ogType ?? 'website'} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:locale" content={s.htmlLang === 'tr' ? 'tr_TR' : s.htmlLang === 'es' ? 'es_419' : 'en_US'} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={ogImage} />
+  <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
   <meta name="theme-color" content="#FF5A1F" />
   <meta name="p:domain_verify" content="35a896b13e814ae817d4c54c5a41a150" />
   <link rel="manifest" href="/manifest.webmanifest" />
@@ -69,6 +83,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
             <a href={social.youtube[lang]} rel="noopener">YouTube</a>
             <a href={social.instagram[lang]} rel="noopener">Instagram {handles[lang]}</a>
             <a href={social.tiktok} rel="noopener">TikTok</a>
+            <a href={social.pinterest} rel="noopener">Pinterest</a>
+            <a href={lang === 'tr' ? social.shopier : social.etsy} rel="noopener">{lang === 'tr' ? 'Shopier' : 'Etsy'}</a>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700">{s.site}</span><a href={`${p}/blog/`}>{s.nav.blog}</a><a href={`${p}/${s.shop.slug}/`}>{s.shop.nav}</a>{lang === 'tr' && <a href="/egitim/">Eğitimler</a>}<a href={`${p}/#videolar`}>{s.nav.videos}</a><a href={`${p}/#hakkimizda`}>{s.nav.about}</a></div>
         </div>

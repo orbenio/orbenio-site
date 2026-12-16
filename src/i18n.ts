@@ -14,6 +14,9 @@ export const social = {
     es: 'https://www.instagram.com/orbenio.es/',
   },
   tiktok: 'https://www.tiktok.com/@orbenio0',
+  pinterest: 'https://www.pinterest.com/orbeniostudio/',
+  etsy: 'https://www.etsy.com/shop/Orbenio',
+  shopier: 'https://www.shopier.com/orbenio',
   email: 'studio@orbenio.agency',
 };
 

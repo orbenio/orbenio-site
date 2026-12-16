@@ -9,6 +9,7 @@ import Quiz from './Quiz.astro';
 import { questions } from '../data/questions';
 import { t, langs, prefix, colors, formatDate, social, type Lang } from '../i18n';
 import { postsFor, slugOf, isLive } from '../posts';
+import { featured } from '../data/products';
 const { post, lang } = Astro.props as { post: any; lang: Lang };
 const s = t[lang];
 const d = post.data;
@@ -23,10 +24,19 @@ for (const l of langs) {
 const myQs = questions.map((x, i) => ({ qid: `q${i}`, x })).filter(({ x }) => x.post === d.key);
 const related = (await postsFor(lang)).filter((x) => x.id !== post.id).slice(0, 3);
 const url = new URL(Astro.url.pathname, Astro.site).toString();
+const fp = featured[lang];
+const p = prefix(lang);
+const articleLd = {
+  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.summary, inLanguage: lang,
+  datePublished: d.date.toISOString(), mainEntityOfPage: url,
+  author: { '@type': d.author ? 'Person' : 'Organization', name: d.author ? d.author.name : 'Orbenio' },
+  publisher: { '@type': 'Organization', name: 'Orbenio', logo: { '@type': 'ImageObject', url: 'https://orbenio.agency/icon-512.png' } },
+  ...(d.image ? { image: new URL(d.image.src, Astro.site).toString() } : {}),
+};
 const wa = `https://wa.me/?text=${encodeURIComponent(d.title + ' ' + url)}`;
 const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${encodeURIComponent(url)}`;
 ---
-<Layout lang={lang} title={d.title} description={d.summary} alternates={alternates} active="blog">
+<Layout lang={lang} title={d.title} description={d.summary} alternates={alternates} active="blog" image={d.image?.src} jsonld={articleLd} ogType="article">
   <article>
     <div class="read" style="padding-top: 64px">
       <p style="margin: 0; font-size: 15px; font-weight: 700"><a href={`${prefix(lang)}/blog/`}>{s.blogTitle}</a> / {d.category}</p>
@@ -93,6 +103,17 @@ const x = `https://x.com/intent/post?text=${encodeURIComponent(d.title)}&url=${e
       </div>
     </div>
   </article>
+  <section class="wrap" style="padding-top: 72px">
+    <a href={`${p}/${s.shop.slug}/?utm_source=blog&utm_medium=post&utm_campaign=shop`} class="shop-teaser">
+      <img src={fp.img} alt={fp.title} loading="lazy" />
+      <div class="shop-teaser-body">
+        <p class="eyebrow" style="font-size: 14px">{s.shop.eyebrow}</p>
+        <p class="h" style="margin-top: 12px; font-size: 36px; line-height: 1.1">{s.shop.teaserTitle}</p>
+        <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.5">{s.shop.teaserText}</p>
+        <span class="btn btn-dark" style="margin-top: 24px">{s.shop.teaserBtn} →</span>
+      </div>
+    </a>
+  </section>
   <section class="wrap" style="padding-top: 80px"><Newsletter lang={lang} next /></section>
   {related.length > 0 && (
     <section class="wrap" style="padding-top: 80px">
