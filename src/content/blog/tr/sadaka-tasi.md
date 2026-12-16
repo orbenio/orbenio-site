@@ -44,7 +44,7 @@ Bu taşlarla ilgili anlatıların çoğu halk hafızasına dayanıyor ve bazı a
 İlginç olan, bu fikrin dünyanın başka yerlerinde de kendiliğinden ortaya çıkması:
 
 - **Askıda ekmek ve askıda kahve:** Napoli'de bir kahve içip iki kahve parası bırakma geleneği, birçok ülkede fırınlarda ve kafelerde askıda ürün uygulamalarına dönüştü.
-- **Paylaşım dolapları:** Almanya'da Foodsharing adlı girişim, sokaklara herkesin yiyecek bırakıp alabildiği buzdolapları ve raflar koydu. Bunlara "Fairteiler" deniyor. Bu topluluk buzdolapları sonra İspanya'ya, İngiltere'ye ve ABD'ye yayıldı. New York'ta bugün yüzü aşkın topluluk buzdolabı var. Birçoğunun üzerinde ihtiyaç kanıtlamanın gerekmediğini söyleyen notlar asılı.
+- **Paylaşım dolapları:** Almanya'da Foodsharing adlı girişim, sokaklara herkesin yiyecek bırakıp alabildiği buzdolapları ve raflar koydu. Bunlara "Fairteiler" deniyor. Bu topluluk buzdolapları sonra İspanya'ya, İngiltere'ye ve ABD'ye yayıldı. New York'ta bugün yüzü aşkın topluluk buzdolabı var. Bazılarının üzerinde, almak için ihtiyaç kanıtlamanın gerekmediğini söyleyen notlar asılı.
 - **Küçük paylaşım rafları:** Kapı önlerine konan küçük dolaplarda konserve, kitap ya da hijyen ürünleri bırakılıyor.
 
 > Taş da olsa, buzdolabı da olsa fikir aynı: iyilik, kimseyi mahcup etmeyecek şekilde tasarlanabilir.
