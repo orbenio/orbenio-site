@@ -8,6 +8,7 @@ const p = prefix(lang);
 const f = featured[lang];
 const items = products[lang];
 const alternates = { tr: `/${t.tr.shop.slug}/`, en: `/en/${t.en.shop.slug}/`, es: `/es/${t.es.shop.slug}/` };
+const u = (x: string) => x + (x.includes('?') ? '&' : '?') + `utm_source=orbenio&utm_medium=site&utm_campaign=magaza-${lang}`;
 ---
 <Layout lang={lang} title={`${s.shop.nav} · Orbenio`} description={s.shop.sub} alternates={alternates} active="shop">
   <section class="wrap" style="padding-top: 64px">
@@ -18,9 +19,9 @@ const alternates = { tr: `/${t.tr.shop.slug}/`, en: `/en/${t.en.shop.slug}/`, es
 
   <section class="wrap shop-feature" style="padding-top: 40px">
     <div class="shop-gallery">
-      <a href={f.url} rel="noopener" class="shop-main"><img src={f.img} alt={f.title} /></a>
+      <a href={u(f.url)} rel="noopener" class="shop-main" data-goatcounter-click={`out-${lang}-vitrin`} data-goatcounter-title={f.title}><img src={f.img} alt={f.title} /></a>
       <div class="shop-thumbs">
-        {f.gallery.map((g) => <a href={f.url} rel="noopener"><img src={g} alt={f.title} loading="lazy" /></a>)}
+        {f.gallery.map((g) => <a href={u(f.url)} rel="noopener" data-goatcounter-click={`out-${lang}-vitrin`} data-goatcounter-title={f.title}><img src={g} alt={f.title} loading="lazy" /></a>)}
       </div>
     </div>
     <div class="shop-info">
@@ -28,7 +29,7 @@ const alternates = { tr: `/${t.tr.shop.slug}/`, en: `/en/${t.en.shop.slug}/`, es
       <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.55">{f.blurb}</p>
       <p style="margin: 26px 0 10px; font-weight: 800; font-size: 17px">{s.shop.inside}</p>
       <ul class="shop-list">{f.features.map((x) => <li>{x}</li>)}</ul>
-      <a class="btn btn-dark" href={f.url} rel="noopener" style="margin-top: 26px">{s.shop.buy} →</a>
+      <a class="btn btn-dark" href={u(f.url)} rel="noopener" data-goatcounter-click={`out-${lang}-vitrin-buton`} data-goatcounter-title={f.title} style="margin-top: 26px">{s.shop.buy} →</a>
     </div>
   </section>
 
@@ -36,7 +37,7 @@ const alternates = { tr: `/${t.tr.shop.slug}/`, en: `/en/${t.en.shop.slug}/`, es
     <h2 class="h h2-big" style="font-size: 40px">{s.shop.more}</h2>
     <div class="grid" style="margin-top: 32px">
       {items.map((it) => (
-        <a href={it.url} rel="noopener" class="shop-card">
+        <a href={u(it.url)} rel="noopener" class="shop-card" data-goatcounter-click={`out-${lang}-${it.url.split('/').pop()}`} data-goatcounter-title={it.title}>
           <img src={it.img} alt={it.title} loading="lazy" />
           <div style="padding: 20px 22px 24px">
             <p class="h" style="font-size: 22px; line-height: 1.2">{it.title}</p>
@@ -47,7 +48,7 @@ const alternates = { tr: `/${t.tr.shop.slug}/`, en: `/en/${t.en.shop.slug}/`, es
       ))}
     </div>
     {s.shop.soon && <p style="margin: 28px 0 0; font-weight: 700; font-size: 17px">{s.shop.soon}</p>}
-    <p style="margin: 18px 0 0"><a href={shopUrl[lang]} rel="noopener" style="font-weight: 800; text-decoration: underline">{s.shop.all}</a></p>
+    <p style="margin: 18px 0 0"><a href={u(shopUrl[lang])} rel="noopener" data-goatcounter-click={`out-${lang}-tum-magaza`} style="font-weight: 800; text-decoration: underline">{s.shop.all}</a></p>
     <p style="margin: 28px 0 96px; padding: 20px 24px; background: #F5F7F6; border-radius: 18px; font-size: 15px; line-height: 1.5">{s.shop.note}</p>
   </section>
 </Layout>
