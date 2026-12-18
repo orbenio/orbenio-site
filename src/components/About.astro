@@ -1,8 +1,8 @@
 ---
 // Hakkımızda: Orbenio'nun adı (orbis + bene), ne paylaştığı ve kurucusu İç Mimar Yaren Çolakkadıoğlu.
-// Google'ın "Orbenio nedir / Yaren Çolakkadıoğlu kimdir" sorularına okuyacağı ana sayfa. Unvan her yerde baş harfleri büyük: "İç Mimar".
+// Google'ın "Orbenio nedir / Orbenio'yu kim kurdu" sorularına okuyacağı ana sayfa (ayrı bir "kimdir" sayfası yok; Yaren'in isteği). Unvan her yerde baş harfleri büyük: "İç Mimar".
 import Layout from './Layout.astro';
-import { t, prefix, aboutPath, founderInstagram, type Lang } from '../i18n';
+import { t, prefix, aboutPath, consultPath, founderInstagram, type Lang } from '../i18n';
 const { lang } = Astro.props as { lang: Lang };
 const s = t[lang];
 const p = prefix(lang);
@@ -19,13 +19,12 @@ const c = {
     links: [['Blog yazıları', '/blog/'], ['Eğitimler', '/egitim/'], ['Bilgi oyunu', '/oyun/'], ['Mağaza', '/magaza/']],
     fh: 'Kurucumuz: ', fhb: 'İç Mimar Yaren Çolakkadıoğlu',
     f1: 'İç Mimar Yaren Çolakkadıoğlu, Orbenio\'nun kurucusudur. Mekânlara, ayrıntılara ve gündelik hayattaki tasarıma İç Mimar gözüyle bakar. Orbenio\'yu bu bakışı herkesle paylaşmak ve fayda alıp vermeye dayanan bir iyilik döngüsü kurmak için kurdu.',
-    f2: 'Orbenio\'daki köşe yazılarını yazar, ürünlerimizi İç Mimar gözüyle hazırlar ve kişiye özel yapay zeka ve dijital araç eğitimleri verir.',
-    why: 'Köşe yazısı: Orbenio\'yu neden kurdum? →', edu: 'Kişiye özel eğitimler →', ig: 'Instagram: @icmyaren →',
+    f2: 'Orbenio\'daki köşe yazılarını yazar, ürünlerimizi İç Mimar gözüyle hazırlar, birebir İç Mimari Danışmanlık ve kişiye özel yapay zeka ve dijital araç eğitimleri verir.',
+    consult: 'İç Mimari Danışmanlık →', why: 'Köşe yazısı: Orbenio\'yu neden kurdum? →', edu: 'Kişiye özel eğitimler →', ig: 'Instagram: @icmyaren →',
     faqh: 'Sık sorulanlar',
     faq: [
       ['Orbenio ne demek?', 'Orbenio, Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden gelir. Fayda alıp vermek üzerine kurulu bir iyilik döngüsünü anlatır.'],
       ['Orbenio\'yu kim kurdu?', 'Orbenio, İç Mimar Yaren Çolakkadıoğlu tarafından kuruldu.'],
-      ['Yaren Çolakkadıoğlu kimdir?', 'İç Mimar Yaren Çolakkadıoğlu, Orbenio\'nun kurucusudur. Mimarlık ve tasarım üzerine yazılarını, kişiye özel eğitimlerini ve hazırladığı dijital ürünleri Orbenio\'nun web sitesinde (orbenio.agency) bulabilirsin.'],
       ['Orbenio\'da neler var?', 'Mimarlık, tasarım, tarih ve şehirler üzerine her gün yeni bir blog yazısı, okuduklarınla ilgili bir bilgi oyunu, eğitim içerikleri ve yazdırılabilir dijital ürünler.'],
     ],
   },
@@ -39,13 +38,12 @@ const c = {
     links: [['Blog', '/en/blog/'], ['Knowledge game', '/en/play/'], ['Shop', '/en/shop/']],
     fh: 'Our founder: ', fhb: 'Interior Architect Yaren Çolakkadıoğlu',
     f1: 'Interior Architect Yaren Çolakkadıoğlu is the founder of Orbenio. She looks at spaces, details and everyday design through an interior architect’s eyes, and founded Orbenio to share that view with everyone and build a cycle of good based on giving and receiving benefit.',
-    f2: 'She writes Orbenio’s column, designs our products with an interior architect’s eye and gives personalised training in AI and digital tools (in Turkish).',
-    why: 'Column: Why I founded Orbenio →', edu: 'Personalised training (Turkish) →', ig: 'Instagram: @icmyaren →',
+    f2: 'She writes Orbenio’s column, designs our products with an interior architect’s eye and offers one-to-one interior architecture consulting and personalised training in AI and digital tools (in Turkish).',
+    consult: 'Interior architecture consulting →', why: 'Column: Why I founded Orbenio →', edu: 'Personalised training (Turkish) →', ig: 'Instagram: @icmyaren →',
     faqh: 'Frequently asked questions',
     faq: [
       ['What does Orbenio mean?', 'Orbenio comes from the Latin “orbis” (cycle, world) and “bene” (good). It stands for a cycle of good built on giving and receiving benefit.'],
       ['Who founded Orbenio?', 'Orbenio was founded by Interior Architect Yaren Çolakkadıoğlu.'],
-      ['Who is Yaren Çolakkadıoğlu?', 'Interior Architect Yaren Çolakkadıoğlu is the founder of Orbenio. You can find her articles on architecture and design, her personalised training and the digital products she designs on the Orbenio website (orbenio.agency).'],
       ['What can I find on Orbenio?', 'A new blog article every day on architecture, design, history and cities, a knowledge game about what you read, educational content and printable digital products.'],
     ],
   },
@@ -59,13 +57,12 @@ const c = {
     links: [['Blog', '/es/blog/'], ['Juego', '/es/juego/'], ['Tienda', '/es/tienda/']],
     fh: 'Nuestra fundadora: ', fhb: 'Arquitecta de Interiores Yaren Çolakkadıoğlu',
     f1: 'La Arquitecta de Interiores Yaren Çolakkadıoğlu es la fundadora de Orbenio. Mira los espacios, los detalles y el diseño cotidiano con ojos de arquitecta de interiores, y fundó Orbenio para compartir esa mirada con todos y crear un ciclo del bien basado en dar y recibir beneficio.',
-    f2: 'Escribe la columna de Orbenio, diseña nuestros productos con mirada de arquitecta de interiores y ofrece formaciones personalizadas en inteligencia artificial y herramientas digitales (en turco).',
-    why: 'Columna: ¿Por qué fundé Orbenio? →', edu: 'Formaciones personalizadas (en turco) →', ig: 'Instagram: @icmyaren →',
+    f2: 'Escribe la columna de Orbenio, diseña nuestros productos con mirada de arquitecta de interiores y ofrece asesoría de interiorismo personalizada y formaciones personalizadas en inteligencia artificial y herramientas digitales (en turco).',
+    consult: 'Asesoría de interiorismo →', why: 'Columna: ¿Por qué fundé Orbenio? →', edu: 'Formaciones personalizadas (en turco) →', ig: 'Instagram: @icmyaren →',
     faqh: 'Preguntas frecuentes',
     faq: [
       ['¿Qué significa Orbenio?', 'Orbenio viene del latín “orbis” (ciclo, mundo) y “bene” (bien). Representa un ciclo del bien basado en dar y recibir beneficio.'],
       ['¿Quién fundó Orbenio?', 'Orbenio fue fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu.'],
-      ['¿Quién es Yaren Çolakkadıoğlu?', 'La Arquitecta de Interiores Yaren Çolakkadıoğlu es la fundadora de Orbenio. En la web de Orbenio (orbenio.agency) encontrarás sus artículos sobre arquitectura y diseño, sus formaciones personalizadas y los productos digitales que diseña.'],
       ['¿Qué encuentro en Orbenio?', 'Un artículo nuevo cada día sobre arquitectura, diseño, historia y ciudades, un juego de preguntas sobre lo que lees, contenidos educativos y productos digitales imprimibles.'],
     ],
   },
@@ -73,8 +70,8 @@ const c = {
 const url = new URL(aboutPath[lang], Astro.site).toString();
 const ld = [
   {
-    '@context': 'https://schema.org', '@type': ['AboutPage', 'ProfilePage'], name: c.title, description: c.desc, url, inLanguage: lang,
-    about: { '@id': 'https://orbenio.agency/#organization' }, mainEntity: { '@id': 'https://orbenio.agency/#yaren' },
+    '@context': 'https://schema.org', '@type': 'AboutPage', name: c.title, description: c.desc, url, inLanguage: lang,
+    about: { '@id': 'https://orbenio.agency/#organization' }, mainEntity: { '@id': 'https://orbenio.agency/#organization' },
   },
   {
     '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang,
@@ -100,6 +97,7 @@ const ld = [
         <p style="margin: 18px 0 0">{c.f1}</p>
         <p style="margin: 18px 0 0">{c.f2}</p>
         <p style="margin: 18px 0 0; display: flex; flex-direction: column; gap: 8px">
+          <a href={consultPath[lang]} style="font-weight: 800; text-decoration: underline">{c.consult}</a>
           <a href={why} style="font-weight: 800; text-decoration: underline">{c.why}</a>
           <a href="/egitim/" style="font-weight: 800; text-decoration: underline">{c.edu}</a>
           <a href={founderInstagram} rel="noopener me" style="font-weight: 800; text-decoration: underline">{c.ig}</a>

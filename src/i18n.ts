@@ -30,6 +30,7 @@ export const handles = { tr: '@orbenio.tr', en: '@orbenio.studio', es: '@orbenio
 
 // Hakkımızda sayfaları (Orbenio ve kurucusu)
 export const aboutPath = { tr: '/hakkimizda/', en: '/en/about/', es: '/es/sobre-nosotros/' } as const;
+export const consultPath = { tr: '/danismanlik/', en: '/en/consulting/', es: '/es/asesoria/' } as const;
 export const founderInstagram = 'https://www.instagram.com/icmyaren/';
 
 export const prefix = (lang: Lang) => (lang === 'tr' ? '' : `/${lang}`);
@@ -45,7 +46,7 @@ export const t = {
     newsOk: 'Neredeyse tamam! E-postana gelen onay linkine tıkla.',
     newsErr: 'Bir sorun oldu, lütfen tekrar dene.',
     game: { nav: 'Oyun', slug: 'oyun', title: 'Bilgi oyunu', eyebrow: 'OKU, CEVAPLA, PUAN TOPLA', sub: 'Okuduğun her yazının sorularını cevapla. Ne kadar çok okursan o kadar çok puan toplarsın. Her hafta en az bir soru cevapla, serini büyüt.', weekly: 'Haftalık seri', weeks: 'hafta', daily: 'Günlük seri', days: 'gün', points: 'Puan', thisWeek: 'Bu hafta', dayNames: ['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'], correct: 'Doğru!', wrong: 'Bu sefer olmadı.', answerWas: 'Doğru cevap:', readPost: 'Yazının tamamını oku →', comeBack: 'Yeni soru yarın burada. Serini bozma!', done: 'Bugünün sorusunu cevapladın.', share: 'Sonucumu paylaş', shared: 'Kopyalandı', note: 'Serin bu tarayıcıda saklanır.', teaser: 'Okuduğun yazıların sorularını cevapla, puan topla, haftalık serini büyüt.', play: 'Oyna', shareText: 'Orbenio günün sorusu' , fromPost: 'YAZIDAN', bonusEyebrow: 'BONUS', bonusTitle: 'Genel kültür soruları', progress: 'Cevaplanan', rules: 'Doğru cevap 10, yanlış cevap 3 puan. Her soru bir kez cevaplanır. Her gün yeni yazılarla yeni sorular eklenir.', quizTitle: 'Bu yazıyı ne kadar iyi okudun?', more: '5 soru daha aç', batchDone: '5 soruyu bitirdin! Devam etmek ister misin?', allDone: 'Şimdilik bütün soruları çözdün. Yeni yazılarla yeni sorular geliyor.', dayMax: 'Bugünlük 30 soruyu tamamladın. Yarın yeni bir tur seni bekliyor!' },
-    nav: { blog: 'Blog', videos: 'Videolar', about: 'Hakkımızda', contact: 'İletişim' },
+    nav: { blog: 'Blog', videos: 'Videolar', about: 'Hakkımızda', contact: 'İletişim', consult: 'Danışmanlık' },
     join: 'Bültene katıl',
     eyebrow: 'HER GÜN YENİ BİR YAZI',
     heroA: 'Her gün ', heroB: 'yeni bir şey', heroC: ' öğren.',
@@ -82,7 +83,7 @@ export const t = {
     newsOk: 'Almost there! Click the confirmation link we just emailed you.',
     newsErr: 'Something went wrong, please try again.',
     game: { nav: 'Play', slug: 'play', title: 'Knowledge game', eyebrow: 'READ, ANSWER, SCORE', sub: 'Answer the questions for every article you read. The more you read, the more points you collect. Answer at least one question a week to grow your streak.', weekly: 'Weekly streak', weeks: 'weeks', daily: 'Daily streak', days: 'days', points: 'Points', thisWeek: 'This week', dayNames: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'], correct: 'Correct!', wrong: 'Not this time.', answerWas: 'The answer was:', readPost: 'Read the full article →', comeBack: 'A new question lands here tomorrow. Keep your streak going!', done: 'You’ve answered today’s question.', share: 'Share my result', shared: 'Copied', note: 'Your streak is saved in this browser.', teaser: 'Answer questions about the articles you read, collect points and grow your weekly streak.', play: 'Play', shareText: 'Orbenio question of the day' , fromPost: 'FROM THE ARTICLE', bonusEyebrow: 'BONUS', bonusTitle: 'General knowledge', progress: 'Answered', rules: 'Right answer 10 points, wrong answer 3. Each question can be answered once. New articles bring new questions every day.', quizTitle: 'How well did you read this?', more: 'Open 5 more questions', batchDone: 'You finished 5 questions! Want to keep going?', allDone: 'You’ve answered every question for now. New articles bring new questions.', dayMax: 'That’s 30 questions today. A new round is waiting tomorrow!' },
-    nav: { blog: 'Blog', videos: 'Videos', about: 'About', contact: 'Contact' },
+    nav: { blog: 'Blog', videos: 'Videos', about: 'About', contact: 'Contact', consult: 'Consulting' },
     join: 'Join the newsletter',
     eyebrow: 'A NEW ARTICLE EVERY DAY',
     heroA: 'Learn ', heroB: 'something new', heroC: ' every day.',
@@ -119,7 +120,7 @@ export const t = {
     newsOk: '¡Casi listo! Haz clic en el enlace de confirmación que te hemos enviado.',
     newsErr: 'Algo ha fallado, inténtalo de nuevo.',
     game: { nav: 'Juego', slug: 'juego', title: 'Juego del saber', eyebrow: 'LEE, RESPONDE, SUMA', sub: 'Responde las preguntas de cada artículo que leas. Cuanto más leas, más puntos sumas. Responde al menos una pregunta por semana para alargar tu racha.', weekly: 'Racha semanal', weeks: 'semanas', daily: 'Racha diaria', days: 'días', points: 'Puntos', thisWeek: 'Esta semana', dayNames: ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'], correct: '¡Correcto!', wrong: 'Esta vez no.', answerWas: 'La respuesta era:', readPost: 'Lee el artículo completo →', comeBack: 'Mañana hay una pregunta nueva aquí. ¡No rompas tu racha!', done: 'Ya has respondido la pregunta de hoy.', share: 'Compartir mi resultado', shared: 'Copiado', note: 'Tu racha se guarda en este navegador.', teaser: 'Responde preguntas sobre los artículos que lees, suma puntos y alarga tu racha semanal.', play: 'Jugar', shareText: 'Orbenio, la pregunta del día' , fromPost: 'DEL ARTÍCULO', bonusEyebrow: 'EXTRA', bonusTitle: 'Cultura general', progress: 'Respondidas', rules: 'Respuesta correcta 10 puntos, incorrecta 3. Cada pregunta se responde una vez. Cada día llegan preguntas nuevas con los artículos.', quizTitle: '¿Qué tal has leído este artículo?', more: 'Abrir 5 preguntas más', batchDone: '¡Has terminado 5 preguntas! ¿Quieres seguir?', allDone: 'Por ahora has respondido todas las preguntas. Con los nuevos artículos llegan preguntas nuevas.', dayMax: 'Hoy ya has respondido 30 preguntas. ¡Mañana te espera una nueva ronda!' },
-    nav: { blog: 'Blog', videos: 'Vídeos', about: 'Sobre nosotros', contact: 'Contacto' },
+    nav: { blog: 'Blog', videos: 'Vídeos', about: 'Sobre nosotros', contact: 'Contacto', consult: 'Asesoría' },
     join: 'Únete al boletín',
     eyebrow: 'UN ARTÍCULO NUEVO CADA DÍA',
     heroA: 'Aprende ', heroB: 'algo nuevo', heroC: ' cada día.',
