@@ -58,6 +58,7 @@ export const t = {
     emailLabel: 'E-posta adresin', subscribe: 'Abone ol',
     aboutEyebrow: 'HAKKIMIZDA', aboutA: 'orbis + bene: ', aboutB: 'iyilik', aboutC: ' döngüsü.',
     about1: 'Orbenio adını Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden alır. İnsanlara gerçekten işine yarayacak bilgiyi vermek; karşılığında hem maddi hem manevi fayda kazanmak. Bir iyilik döngüsü.',
+    about3: 'Orbenio, İç Mimar Yaren Çolakkadıoğlu tarafından kuruldu. İç mimarlık eğitimi ve Avrupa\'da gezip gördüğü şehirler, sitedeki yazıların bakış açısını belirliyor.',
     about2: 'Logomuzdaki göz, her konuya aynı soruyla bakar: “Bu neden böyle?” Bilinen konuları bile başka bir açıdan anlatmaya çalışırız.',
     slogan: 'Her gün yeni bir şey öğren.', slogan2: 'Öğrenme yolculuğunda aramıza katıl.',
     accounts: 'Hesaplar', site: 'Site',
@@ -66,7 +67,7 @@ export const t = {
     share: 'Paylaş:', copyLink: 'Bağlantıyı kopyala', copied: 'Kopyalandı',
     sources: 'Kaynaklar', readMore: 'Bunları da oku',
     nextWeek: 'Yeni yazılar ',
-    metaDesc: 'Orbenio: mimarlık, tarih ve şehirler hakkında her gün yeni bir yazı. Her gün yeni bir şey öğren.',
+    metaDesc: 'Orbenio, İç Mimar Yaren Çolakkadıoğlu\'nun kurduğu bilgi ve tasarım markası. Mimarlık, tarih ve şehirler hakkında her gün yeni bir yazı.',
   },
   en: {
     htmlLang: 'en',
@@ -95,6 +96,7 @@ export const t = {
     emailLabel: 'Your email address', subscribe: 'Subscribe',
     aboutEyebrow: 'ABOUT', aboutA: 'orbis + bene: a ', aboutB: 'good', aboutC: ' cycle.',
     about1: 'Orbenio comes from the Latin “orbis” (cycle, world) and “bene” (good). We share knowledge that is genuinely useful, and earn both material and personal reward in return. A cycle of good.',
+    about3: 'Orbenio was founded by Interior Architect Yaren Çolakkadıoğlu. Her interior architecture training and the European cities she has explored shape the angle of every article.',
     about2: 'The eye in our logo looks at every topic with the same question: “Why is it like this?” We try to tell even familiar stories from a different angle.',
     slogan: 'Learn something new every day.', slogan2: 'Join us on the journey of learning.',
     accounts: 'Accounts', site: 'Site',
@@ -103,7 +105,7 @@ export const t = {
     share: 'Share:', copyLink: 'Copy link', copied: 'Copied',
     sources: 'Sources', readMore: 'Read next',
     nextWeek: 'Get new articles ',
-    metaDesc: 'Orbenio: a new article every day on architecture, history and cities. Learn something new every day.',
+    metaDesc: 'Orbenio is a knowledge and design brand founded by Interior Architect Yaren Çolakkadıoğlu. A new article every day on architecture, history and cities.',
   },
   es: {
     htmlLang: 'es',
@@ -132,6 +134,7 @@ export const t = {
     emailLabel: 'Tu correo electrónico', subscribe: 'Suscribirme',
     aboutEyebrow: 'SOBRE NOSOTROS', aboutA: 'orbis + bene: un ciclo ', aboutB: 'del bien', aboutC: '.',
     about1: 'Orbenio viene del latín “orbis” (ciclo, mundo) y “bene” (bien). Compartimos conocimiento realmente útil y, a cambio, ganamos beneficio material y personal. Un ciclo del bien.',
+    about3: 'Orbenio fue fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu. Su formación en arquitectura de interiores y las ciudades europeas que ha recorrido marcan la mirada de cada artículo.',
     about2: 'El ojo de nuestro logo mira cada tema con la misma pregunta: “¿Por qué es así?” Intentamos contar incluso las historias conocidas desde otro ángulo.',
     slogan: 'Aprende algo nuevo cada día.', slogan2: 'Únete a nuestro viaje de aprendizaje.',
     accounts: 'Cuentas', site: 'Sitio',
@@ -140,7 +143,7 @@ export const t = {
     share: 'Compartir:', copyLink: 'Copiar enlace', copied: 'Copiado',
     sources: 'Fuentes', readMore: 'Sigue leyendo',
     nextWeek: 'Recibe los artículos nuevos ',
-    metaDesc: 'Orbenio: un artículo nuevo cada día sobre arquitectura, historia y ciudades. Aprende algo nuevo cada día.',
+    metaDesc: 'Orbenio es una marca de conocimiento y diseño fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu. Un artículo nuevo cada día sobre arquitectura, historia y ciudades.',
   },
 } as const;
 

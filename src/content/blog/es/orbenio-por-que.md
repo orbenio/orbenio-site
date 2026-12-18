@@ -18,7 +18,7 @@ image:
   source: https://commons.wikimedia.org/wiki/File:Stained-glass_window_light_%40_%C3%89glise_des_Jacobins_de_Toulouse.jpg
 author:
   name: "Yaren Çolakkadıoğlu"
-  role: "Arquitecta de interiores, fundadora de Orbenio"
+  role: "Arquitecta de Interiores, Fundadora de Orbenio"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 

@@ -17,7 +17,7 @@ image:
   position: "30% center"
 author:
   name: "Yaren Çolakkadıoğlu"
-  role: "İç mimar, Orbenio'nun kurucusu"
+  role: "İç Mimar, Orbenio'nun Kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 

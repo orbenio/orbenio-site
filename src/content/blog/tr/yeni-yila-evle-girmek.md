@@ -11,7 +11,7 @@ key: yeni-yila-evle-girmek
 kind: kose
 author:
   name: "Yaren Çolakkadıoğlu"
-  role: "İç mimar, Orbenio'nun kurucusu"
+  role: "İç Mimar, Orbenio'nun Kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Doce_uvas_de_Nochevieja.jpg/1920px-Doce_uvas_de_Nochevieja.jpg
