@@ -32,6 +32,7 @@ export const handles = { tr: '@orbenio.tr', en: '@orbenio.studio', es: '@orbenio
 export const aboutPath = { tr: '/hakkimizda/', en: '/en/about/', es: '/es/sobre-nosotros/' } as const;
 export const consultPath = { tr: '/danismanlik/', en: '/en/consulting/', es: '/es/asesoria/' } as const;
 export const founderInstagram = 'https://www.instagram.com/icmyaren/';
+export const founderEmail = 'icmyaren@gmail.com';
 
 export const prefix = (lang: Lang) => (lang === 'tr' ? '' : `/${lang}`);
 

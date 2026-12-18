@@ -1,49 +1,49 @@
 ---
 // İç Mimari Danışmanlık: yalnızca danışmanlık ve bilgi alma. Paket, moodboard kademesi, fiyat YOK (Yaren'in isteği; Etsy e-tasarım ilanı gibi değil).
 import Layout from './Layout.astro';
-import { social, aboutPath, consultPath, founderInstagram, type Lang } from '../i18n';
+import { aboutPath, consultPath, founderInstagram, founderEmail, type Lang } from '../i18n';
 const { lang } = Astro.props as { lang: Lang };
 const c = {
   tr: {
     title: 'İç Mimari Danışmanlık · İç Mimar Yaren Çolakkadıoğlu ile birebir',
     desc: 'Evin, iş yerin ya da yeni projen için İç Mimar Yaren Çolakkadıoğlu\'ndan birebir İç Mimari Danışmanlık al: sorularını sor, mekânını birlikte değerlendirelim.',
-    eyebrow: 'ORBENIO · İÇ MİMARİ DANIŞMANLIK',
-    h1a: 'Mekânın için ', h1b: 'bir İç Mimar', h1c: ' fikri al.',
-    lead: 'Evini yenilemeden, mobilya almadan ya da bir tadilata başlamadan önce aklına takılanları İç Mimar Yaren Çolakkadıoğlu\'na birebir sorabilirsin. Amaç sana hazır bir paket satmak değil; mekânını birlikte değerlendirip doğru kararı vermene yardım etmek.',
+    eyebrow: 'ORBENIO',
+    h1a: 'İç Mimari ', h1b: 'Danışmanlık', h1c: '',
+    lead: 'Evini yenilemeden, mobilya almadan ya da bir tadilata başlamadan önce aklına takılan soruları birebir sorabilirsin. Danışmanlığı Orbenio\'nun kurucusu İç Mimar Yaren Çolakkadıoğlu veriyor; amaç mekânını birlikte değerlendirip karar vermene yardım etmek.',
     topicsH: 'Neler sorabilirsin?',
     topics: ['Yerleşim ve kullanım: odayı nasıl düzenlesem daha ferah ve kullanışlı olur?', 'Küçük alanlar: dar bir odayı, mutfağı ya da girişi nasıl daha iyi kullanırım?', 'Renk, malzeme ve doku seçimi', 'Aydınlatma: hangi ışık nereye, kaç tane?', 'Mobilya seçimi ve ölçü: neyi alsam, nereye koysam?', 'Tadilat öncesi: ustaya ya da firmaya hangi soruları sormalıyım?', 'İş yeri, dükkân ya da ofis düzeni'],
     stepsH: 'Nasıl işliyor?',
-    steps: [['Yaz', 'Instagram\'dan ya da e-postayla bana mekânını ve sorunu kısaca anlat. Varsa birkaç fotoğraf ve kabaca ölçüler çok işe yarar.'], ['Tanışalım', 'Mesajına dönüp ihtiyacını konuşuruz; görüşmenin nasıl olacağını birlikte belirleriz.'], ['Konuşalım', 'Görüşmede mekânını birlikte değerlendirir, sorularını İç Mimar gözüyle yanıtlarım.']],
-    contactH: 'Bana ulaş',
-    ig: 'Instagram\'dan yaz: @icmyaren', mail: 'E-posta gönder', subject: 'İç Mimari Danışmanlık',
+    steps: [['Yaz', 'Instagram\'dan ya da e-postayla mekânını ve sorunu kısaca anlat. Varsa birkaç fotoğraf ve kabaca ölçüler işe yarar.'], ['Tanışma', 'Mesajına dönüş yapılır; ihtiyacın ve görüşmenin nasıl olacağı birlikte belirlenir.'], ['Görüşme', 'Mekânın birlikte değerlendirilir, soruların İç Mimar gözüyle yanıtlanır.']],
+    contactH: 'İletişim', reach: 'Sorunu kısaca yazman yeterli; mesajına dönüş yapılır.',
+    ig: 'Instagram: @icmyaren', mail: 'E-posta', subject: 'İç Mimari Danışmanlık',
     more: 'Orbenio ve kurucusu hakkında →',
   },
   en: {
     title: 'Interior architecture consulting · one-to-one with Interior Architect Yaren Çolakkadıoğlu',
     desc: 'One-to-one interior architecture consulting with Interior Architect Yaren Çolakkadıoğlu for your home, workplace or new project: ask your questions and we’ll look at your space together.',
-    eyebrow: 'ORBENIO · INTERIOR ARCHITECTURE CONSULTING',
-    h1a: 'Get an ', h1b: 'interior architect’s', h1c: ' view of your space.',
-    lead: 'Before you renovate, buy furniture or start building work, you can ask Interior Architect Yaren Çolakkadıoğlu your questions one to one. The aim isn’t to sell you a ready-made package; it’s to look at your space together and help you make the right decision.',
+    eyebrow: 'ORBENIO',
+    h1a: 'Interior architecture ', h1b: 'consulting', h1c: '',
+    lead: 'Before you renovate, buy furniture or start building work, you can ask your questions one to one. Consulting is given by Orbenio’s founder, Interior Architect Yaren Çolakkadıoğlu; the aim is to look at your space together and help you decide.',
     topicsH: 'What can you ask about?',
     topics: ['Layout and use: how can this room feel more spacious and work better?', 'Small spaces: making the most of a narrow room, kitchen or entrance', 'Choosing colours, materials and textures', 'Lighting: which lights, where and how many?', 'Choosing furniture and getting the sizes right', 'Before renovating: which questions to ask your builder or contractor', 'Layouts for shops, offices and workplaces'],
     stepsH: 'How does it work?',
-    steps: [['Write to me', 'Tell me briefly about your space and your question on Instagram or by email. A few photos and rough measurements help a lot.'], ['Get to know each other', 'I reply, we talk about what you need and agree together how we’ll meet.'], ['Talk it through', 'We look at your space together and I answer your questions from an interior architect’s point of view.']],
-    contactH: 'Get in touch',
-    ig: 'Message on Instagram: @icmyaren', mail: 'Send an email', subject: 'Interior architecture consulting',
+    steps: [['Write', 'Describe your space and your question briefly on Instagram or by email. A few photos and rough measurements help.'], ['Get to know each other', 'You get a reply, and together you agree on what you need and how to meet.'], ['Talk it through', 'Your space is looked at together and your questions are answered from an interior architect’s point of view.']],
+    contactH: 'Contact', reach: 'Just write a short note about your question and you’ll get a reply.',
+    ig: 'Instagram: @icmyaren', mail: 'Email', subject: 'Interior architecture consulting',
     more: 'About Orbenio and its founder →',
   },
   es: {
     title: 'Asesoría de interiorismo · con la Arquitecta de Interiores Yaren Çolakkadıoğlu',
     desc: 'Asesoría de interiorismo personalizada con la Arquitecta de Interiores Yaren Çolakkadıoğlu para tu casa, tu negocio o tu nuevo proyecto: haz tus preguntas y miramos juntas tu espacio.',
-    eyebrow: 'ORBENIO · ASESORÍA DE INTERIORISMO',
-    h1a: 'La mirada de una ', h1b: 'arquitecta de interiores', h1c: ' para tu espacio.',
-    lead: 'Antes de reformar, comprar muebles o empezar una obra, puedes hacer tus preguntas a la Arquitecta de Interiores Yaren Çolakkadıoğlu de forma personalizada. No se trata de venderte un paquete cerrado, sino de mirar tu espacio juntos y ayudarte a tomar la mejor decisión.',
+    eyebrow: 'ORBENIO',
+    h1a: 'Asesoría de ', h1b: 'interiorismo', h1c: '',
+    lead: 'Antes de reformar, comprar muebles o empezar una obra, puedes hacer tus preguntas de forma personalizada. La asesoría la ofrece la fundadora de Orbenio, la Arquitecta de Interiores Yaren Çolakkadıoğlu; la idea es mirar juntos tu espacio y ayudarte a decidir.',
     topicsH: '¿Sobre qué puedes preguntar?',
     topics: ['Distribución y uso: ¿cómo hago que esta habitación sea más amplia y práctica?', 'Espacios pequeños: aprovechar mejor una habitación estrecha, la cocina o la entrada', 'Elección de colores, materiales y texturas', 'Iluminación: qué luces, dónde y cuántas', 'Elegir muebles y acertar con las medidas', 'Antes de reformar: qué preguntar al constructor o a la empresa', 'Distribución de tiendas, oficinas y locales'],
     stepsH: '¿Cómo funciona?',
-    steps: [['Escríbeme', 'Cuéntame brevemente cómo es tu espacio y cuál es tu duda, por Instagram o por correo. Unas fotos y unas medidas aproximadas ayudan mucho.'], ['Nos conocemos', 'Te respondo, hablamos de lo que necesitas y acordamos juntos cómo será la conversación.'], ['Lo hablamos', 'Miramos juntos tu espacio y respondo a tus preguntas con mirada de arquitecta de interiores.']],
-    contactH: 'Contacto',
-    ig: 'Escríbeme por Instagram: @icmyaren', mail: 'Enviar un correo', subject: 'Asesoría de interiorismo',
+    steps: [['Escribe', 'Cuenta brevemente cómo es tu espacio y cuál es tu duda, por Instagram o por correo. Unas fotos y medidas aproximadas ayudan.'], ['Nos conocemos', 'Recibes respuesta y acordamos juntos lo que necesitas y cómo será la conversación.'], ['Lo hablamos', 'Miramos juntos tu espacio y se responden tus preguntas con mirada de arquitecta de interiores.']],
+    contactH: 'Contacto', reach: 'Basta con que escribas brevemente tu duda y recibirás respuesta.',
+    ig: 'Instagram: @icmyaren', mail: 'Correo', subject: 'Asesoría de interiorismo',
     more: 'Sobre Orbenio y su fundadora →',
   },
 }[lang];
@@ -52,14 +52,13 @@ const ld = {
   '@context': 'https://schema.org', '@type': 'Service', name: c.subject, serviceType: c.subject, description: c.desc, url, inLanguage: lang,
   provider: { '@id': 'https://orbenio.agency/#yaren' }, brand: { '@id': 'https://orbenio.agency/#organization' },
 };
-const mailto = `mailto:${social.email}?subject=${encodeURIComponent(c.subject)}`;
+const mailto = `mailto:${founderEmail}?subject=${encodeURIComponent(c.subject)}`;
 ---
 <Layout lang={lang} title={c.title} description={c.desc} alternates={consultPath} active="consult" jsonld={ld}>
   <section class="wrap" style="padding-top: 64px; padding-bottom: 24px; max-width: 900px">
     <p class="eyebrow" style="font-size: 14px">{c.eyebrow}</p>
-    <h1 class="h h2-big" style="margin-top: 14px; font-size: 52px; line-height: 1.08">{c.h1a}<span class="acc">{c.h1b}</span>{c.h1c}</h1>
+    <h1 class="h h2-big" style="margin-top: 14px; font-size: 40px; line-height: 1.1">{c.h1a}<span class="acc">{c.h1b}</span>{c.h1c}</h1>
     <p style="margin: 24px 0 0; font-size: 20px; line-height: 1.6">{c.lead}</p>
-    <a class="btn btn-dark" href="#iletisim-danismanlik" style="margin-top: 28px">{c.contactH} →</a>
   </section>
   <section class="wrap" style="padding-top: 40px; max-width: 900px; font-size: 19px; line-height: 1.6">
     <h2 class="h" style="margin: 0; font-size: 32px">{c.topicsH}</h2>
@@ -73,9 +72,10 @@ const mailto = `mailto:${social.email}?subject=${encodeURIComponent(c.subject)}`
   </section>
   <section class="wrap" id="iletisim-danismanlik" style="padding-top: 48px; padding-bottom: 96px; max-width: 900px; font-size: 19px; line-height: 1.6">
     <h2 class="h" style="margin: 0; font-size: 32px">{c.contactH}</h2>
-    <p style="margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 14px">
-      <a class="btn btn-dark" href={founderInstagram} rel="noopener">{c.ig}</a>
-      <a class="btn" href={mailto}>{c.mail}: {social.email}</a>
+    <p style="margin: 14px 0 0">{c.reach}</p>
+    <p style="margin: 10px 0 0; display: flex; flex-direction: column; gap: 6px">
+      <a href={founderInstagram} rel="noopener" style="text-decoration: underline">{c.ig}</a>
+      <a href={mailto} style="text-decoration: underline">{c.mail}: {founderEmail}</a>
     </p>
     <p style="margin: 28px 0 0"><a href={aboutPath[lang]} style="font-weight: 800; text-decoration: underline">{c.more}</a></p>
   </section>
