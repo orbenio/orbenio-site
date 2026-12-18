@@ -1,6 +1,7 @@
 ---
 // İç Mimari Danışmanlık: yalnızca danışmanlık ve bilgi alma. Paket, moodboard kademesi, fiyat YOK (Yaren'in isteği; Etsy e-tasarım ilanı gibi değil).
 import Layout from './Layout.astro';
+import ConsultForm from './ConsultForm.astro';
 import { aboutPath, consultPath, founderInstagram, founderEmail, type Lang } from '../i18n';
 const { lang } = Astro.props as { lang: Lang };
 const c = {
@@ -13,8 +14,8 @@ const c = {
     topicsH: 'Neler sorabilirsin?',
     topics: ['Yerleşim ve kullanım: odayı nasıl düzenlesem daha ferah ve kullanışlı olur?', 'Küçük alanlar: dar bir odayı, mutfağı ya da girişi nasıl daha iyi kullanırım?', 'Renk, malzeme ve doku seçimi', 'Aydınlatma: hangi ışık nereye, kaç tane?', 'Mobilya seçimi ve ölçü: neyi alsam, nereye koysam?', 'Tadilat öncesi: ustaya ya da firmaya hangi soruları sormalıyım?', 'İş yeri, dükkân ya da ofis düzeni'],
     stepsH: 'Nasıl işliyor?',
-    steps: [['Yaz', 'Instagram\'dan ya da e-postayla mekânını ve sorunu kısaca anlat. Varsa birkaç fotoğraf ve kabaca ölçüler işe yarar.'], ['Tanışma', 'Mesajına dönüş yapılır; ihtiyacın ve görüşmenin nasıl olacağı birlikte belirlenir.'], ['Görüşme', 'Mekânın birlikte değerlendirilir, soruların İç Mimar gözüyle yanıtlanır.']],
-    contactH: 'İletişim', reach: 'Sorunu kısaca yazman yeterli; mesajına dönüş yapılır.',
+    steps: [['Yaz', 'Formla, e-postayla ya da Instagram\'dan mekânını ve sorunu kısaca anlat. Varsa birkaç fotoğraf ve kabaca ölçüler işe yarar.'], ['Tanışma', 'Mesajına dönüş yapılır; ihtiyacın ve görüşmenin nasıl olacağı birlikte belirlenir.'], ['Görüşme', 'Mekânın birlikte değerlendirilir, soruların İç Mimar gözüyle yanıtlanır.']],
+    contactH: 'İletişim', reach: 'Aşağıdaki kısa formu doldurabilir ya da doğrudan e-posta gönderebilirsin; mesajına dönüş yapılır.',
     ig: 'Instagram: @icmyaren', mail: 'E-posta', subject: 'İç Mimari Danışmanlık',
     more: 'Orbenio ve kurucusu hakkında →',
   },
@@ -27,8 +28,8 @@ const c = {
     topicsH: 'What can you ask about?',
     topics: ['Layout and use: how can this room feel more spacious and work better?', 'Small spaces: making the most of a narrow room, kitchen or entrance', 'Choosing colours, materials and textures', 'Lighting: which lights, where and how many?', 'Choosing furniture and getting the sizes right', 'Before renovating: which questions to ask your builder or contractor', 'Layouts for shops, offices and workplaces'],
     stepsH: 'How does it work?',
-    steps: [['Write', 'Describe your space and your question briefly on Instagram or by email. A few photos and rough measurements help.'], ['Get to know each other', 'You get a reply, and together you agree on what you need and how to meet.'], ['Talk it through', 'Your space is looked at together and your questions are answered from an interior architect’s point of view.']],
-    contactH: 'Contact', reach: 'Just write a short note about your question and you’ll get a reply.',
+    steps: [['Write', 'Describe your space and your question briefly using the form, by email or on Instagram. A few photos and rough measurements help.'], ['Get to know each other', 'You get a reply, and together you agree on what you need and how to meet.'], ['Talk it through', 'Your space is looked at together and your questions are answered from an interior architect’s point of view.']],
+    contactH: 'Contact', reach: 'Fill in the short form below or send an email directly; you’ll get a reply.',
     ig: 'Instagram: @icmyaren', mail: 'Email', subject: 'Interior architecture consulting',
     more: 'About Orbenio and its founder →',
   },
@@ -41,8 +42,8 @@ const c = {
     topicsH: '¿Sobre qué puedes preguntar?',
     topics: ['Distribución y uso: ¿cómo hago que esta habitación sea más amplia y práctica?', 'Espacios pequeños: aprovechar mejor una habitación estrecha, la cocina o la entrada', 'Elección de colores, materiales y texturas', 'Iluminación: qué luces, dónde y cuántas', 'Elegir muebles y acertar con las medidas', 'Antes de reformar: qué preguntar al constructor o a la empresa', 'Distribución de tiendas, oficinas y locales'],
     stepsH: '¿Cómo funciona?',
-    steps: [['Escribe', 'Cuenta brevemente cómo es tu espacio y cuál es tu duda, por Instagram o por correo. Unas fotos y medidas aproximadas ayudan.'], ['Nos conocemos', 'Recibes respuesta y acordamos juntos lo que necesitas y cómo será la conversación.'], ['Lo hablamos', 'Miramos juntos tu espacio y se responden tus preguntas con mirada de arquitecta de interiores.']],
-    contactH: 'Contacto', reach: 'Basta con que escribas brevemente tu duda y recibirás respuesta.',
+    steps: [['Escribe', 'Cuenta brevemente cómo es tu espacio y cuál es tu duda, con el formulario, por correo o por Instagram. Unas fotos y medidas aproximadas ayudan.'], ['Nos conocemos', 'Recibes respuesta y acordamos juntos lo que necesitas y cómo será la conversación.'], ['Lo hablamos', 'Miramos juntos tu espacio y se responden tus preguntas con mirada de arquitecta de interiores.']],
+    contactH: 'Contacto', reach: 'Rellena el formulario breve de abajo o envía un correo directamente; recibirás respuesta.',
     ig: 'Instagram: @icmyaren', mail: 'Correo', subject: 'Asesoría de interiorismo',
     more: 'Sobre Orbenio y su fundadora →',
   },
@@ -74,9 +75,10 @@ const mailto = `mailto:${founderEmail}?subject=${encodeURIComponent(c.subject)}`
     <h2 class="h" style="margin: 0; font-size: 32px">{c.contactH}</h2>
     <p style="margin: 14px 0 0">{c.reach}</p>
     <p style="margin: 10px 0 0; display: flex; flex-direction: column; gap: 6px">
-      <a href={founderInstagram} rel="noopener" style="text-decoration: underline">{c.ig}</a>
       <a href={mailto} style="text-decoration: underline">{c.mail}: {founderEmail}</a>
+      <a href={founderInstagram} rel="noopener" style="text-decoration: underline">{c.ig}</a>
     </p>
+    <div style="margin-top: 32px"><ConsultForm lang={lang} /></div>
     <p style="margin: 28px 0 0"><a href={aboutPath[lang]} style="font-weight: 800; text-decoration: underline">{c.more}</a></p>
   </section>
 </Layout>
