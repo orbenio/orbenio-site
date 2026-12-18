@@ -66,7 +66,7 @@ export const t = {
     share: 'Paylaş:', copyLink: 'Bağlantıyı kopyala', copied: 'Kopyalandı',
     sources: 'Kaynaklar', readMore: 'Bunları da oku',
     nextWeek: 'Yeni yazılar ',
-    metaDesc: 'Orbenio: mimarlık, tarih ve şehirler hakkında her gün yeni bir yazı. Her gün yeni bir şey öğren.',
+    metaDesc: 'Orbenio, İç Mimar Yaren Çolakkadıoğlu tarafından kuruldu. Mimarlık, tarih ve şehirler hakkında her gün yeni bir yazı.',
   },
   en: {
     htmlLang: 'en',
@@ -103,7 +103,7 @@ export const t = {
     share: 'Share:', copyLink: 'Copy link', copied: 'Copied',
     sources: 'Sources', readMore: 'Read next',
     nextWeek: 'Get new articles ',
-    metaDesc: 'Orbenio: a new article every day on architecture, history and cities. Learn something new every day.',
+    metaDesc: 'Orbenio was founded by Interior Architect Yaren Çolakkadıoğlu. A new article every day on architecture, history and cities.',
   },
   es: {
     htmlLang: 'es',
@@ -132,7 +132,7 @@ export const t = {
     emailLabel: 'Tu correo electrónico', subscribe: 'Suscribirme',
     aboutEyebrow: 'SOBRE NOSOTROS', aboutA: 'orbis + bene: un ciclo ', aboutB: 'del bien', aboutC: '.',
     about1: 'Orbenio viene del latín “orbis” (ciclo, mundo) y “bene” (bien). Compartimos conocimiento realmente útil y, a cambio, ganamos beneficio material y personal. Un ciclo del bien.',
-    about3: 'Orbenio fue fundada por la Arquitecta de interiores Yaren Çolakkadıoğlu.', founderTitle: 'Arquitecta de interiores', orgDesc: 'Orbenio es una marca de contenidos y productos digitales fundada por la Arquitecta de interiores Yaren Çolakkadıoğlu, que cada día enseña algo nuevo sobre arquitectura, diseño, historia y ciudades.', about2: 'El ojo de nuestro logo mira cada tema con la misma pregunta: “¿Por qué es así?” Intentamos contar incluso las historias conocidas desde otro ángulo.',
+    about3: 'Orbenio fue fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu.', founderTitle: 'Arquitecta de Interiores', orgDesc: 'Orbenio es una marca de contenidos y productos digitales fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu, que cada día enseña algo nuevo sobre arquitectura, diseño, historia y ciudades.', about2: 'El ojo de nuestro logo mira cada tema con la misma pregunta: “¿Por qué es así?” Intentamos contar incluso las historias conocidas desde otro ángulo.',
     slogan: 'Aprende algo nuevo cada día.', slogan2: 'Únete a nuestro viaje de aprendizaje.',
     accounts: 'Cuentas', site: 'Sitio',
     didYouKnow: '¿SABÍAS QUE…?',
@@ -140,7 +140,7 @@ export const t = {
     share: 'Compartir:', copyLink: 'Copiar enlace', copied: 'Copiado',
     sources: 'Fuentes', readMore: 'Sigue leyendo',
     nextWeek: 'Recibe los artículos nuevos ',
-    metaDesc: 'Orbenio: un artículo nuevo cada día sobre arquitectura, historia y ciudades. Aprende algo nuevo cada día.',
+    metaDesc: 'Orbenio fue fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu. Un artículo nuevo cada día sobre arquitectura, historia y ciudades.',
   },
 } as const;
 
