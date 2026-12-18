@@ -42,6 +42,6 @@ Pazarlamada bunun bir adı bile var: "Gruen etkisi". Kişinin karmaşık ve göz
 
 Yeni alışveriş merkezlerinin çoğu artık çatı pencereleri, cam avlular ve açık hava sokaklarıyla gün ışığını içeri alıyor. İnsanlar zamanı hissettikleri, dışarıyla bağ kurdukları yerlerde daha uzun ve daha keyifli vakit geçiriyor.
 
-## İç mimar gözüyle
+## İç Mimar gözüyle
 
 Ticari mekânda gün ışığı bence ürünü de insanı da daha doğru gösterir. Bir kumaşın, bir ahşabın gerçek rengini en iyi gün ışığında görürüz. Gün ışığını kontrollü almak için çatı pencereleri, avlu ve iyi konumlanmış vitrinler, doğrudan güneşin ürünü soldurmasını önleyecek gölgelemelerle birlikte düşünülmeli.

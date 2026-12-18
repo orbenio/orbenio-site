@@ -46,6 +46,6 @@ Yağışın az olduğu yerlerde dik çatıya gerek yok. Mısır, İran ve Arap m
 
 > Çatı, bir binanın gökyüzüyle yaptığı anlaşmadır.
 
-## İç mimar gözüyle: çatı katını yaşanır yapmak
+## İç Mimar gözüyle: çatı katını yaşanır yapmak
 
 Dik çatının içi, yani çatı katı, birçok evde kullanılmayan bir alan olarak kalır. Oysa eğik tavanın altı doğru tasarlanınca evin en sıcak köşesi olabilir. Tavanın alçaldığı kenarlara yatak, oturma minderi ya da alçak dolaplar koymak, yüksek ortayı ise yürüme alanına bırakmak gerekir. Çatı pencereleri ışığı yukarıdan alır. Açık renkli eğik tavan alanı ferah gösterir. Kışın sıcak havanın yukarıda toplanması da çatı katını soğuk aylarda keyifli bir yer yapar.

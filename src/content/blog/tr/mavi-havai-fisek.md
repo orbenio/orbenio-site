@@ -40,6 +40,6 @@ Renkli havai fişeklerin kendisi de yeni. 1830'larda İtalyan ustalar karışım
 
 > Uzmanlara göre bir gösterinin kalitesini anlamanın en kolay yolu, mavinin gerçekten mavi olup olmadığına bakmak.
 
-## İç mimar gözüyle: mavinin soğukluğu
+## İç Mimar gözüyle: mavinin soğukluğu
 
 Mavi havai fişekte zor, mekânda ise hassas bir renk. Gözümüz maviyi gökyüzü ve suyla ilişkilendirdiği için onu serin ve uzak algılarız. Bu yüzden mavi, güneş alan ve sıcak odalarda ferahlatıcı, kuzeye bakan ve az ışık alan odalarda ise üşütücü durabilir. Ben maviyi genellikle banyo ve çalışma odası gibi sakinlik istenen yerlerde, ahşap ya da toprak tonlarıyla dengeleyerek kullanırım.

@@ -48,6 +48,6 @@ Bu taşlarla ilgili anlatıların çoğu halk hafızasına dayanıyor ve bazı a
 
 > Taş da olsa, buzdolabı da olsa fikir aynı: iyilik, kimseyi mahcup etmeyecek şekilde tasarlanabilir.
 
-## İç mimar gözüyle: utandırmayan bir paylaşım köşesi
+## İç Mimar gözüyle: utandırmayan bir paylaşım köşesi
 
 Bir apartman girişinde ya da mahallede paylaşım rafı tasarlarken en önemli şey mahremiyet. Raf, insanların gelip giderken rahatça uğrayabileceği ama göz önünde durmayan bir yerde olmalı. Kamera ya da kayıt hissi vermemeli. Kapaklı bölmeler, iyi aydınlatma, temiz ve düzenli bir görünüm hem bırakanı hem alanı rahatlatır. Sadaka taşının avludaki yeri de tam bunu yapıyordu: herkesin geçtiği ama kimsenin kimseyi izlemediği bir nokta.

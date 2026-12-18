@@ -43,6 +43,6 @@ Gün boyunca gördüğümüz mavimsi beyaz ışık vücuda "gündüz" mesajı ve
 
 > Mum ışığı, vücudumuza tanıdık gelen bir şey söylüyor: gün bitti.
 
-## İç mimar gözüyle: akşam ışığını kurmak
+## İç Mimar gözüyle: akşam ışığını kurmak
 
 Bir oturma odasında akşam için tek bir tavan lambası yerine birkaç alçak ve sıcak ışık kaynağı öneririm: bir lambader, masa lambaları, bir raf içi aydınlatma. Ampullerde 2700 K ya da altını seçmek, mümkünse ışığı kısılabilir yapmak odayı akşam saatlerinde mum ışığına yaklaştırır. Gün içinde çalışılan alanlarda ise daha beyaz ışık işe yarar. Doğru ışık, saate göre değişen ışıktır.

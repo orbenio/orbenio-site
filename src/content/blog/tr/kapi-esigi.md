@@ -42,6 +42,6 @@ Eşik aynı zamanda içerisi ile dışarısı arasındaki çizgidir. Birçok kü
 
 Bugün özellikle iç kapılarda eşikleri kaldırıyoruz. Bunun en önemli kazancı erişilebilirlik: tekerlekli sandalye, bebek arabası ya da yürümekte zorlanan biri için eşik bir engel. Ayrıca kesintisiz zemin mekânı daha geniş gösterir.
 
-## İç mimar gözüyle: eşiksiz ama güvenli
+## İç Mimar gözüyle: eşiksiz ama güvenli
 
 Eşik kalkınca onun yaptığı işi başka bir şeyin üstlenmesi gerekir. Banyoda zemini duşa doğru hafif eğimli yapıp lineer bir gider koymak, suyu eşik olmadan tutar. Balkon kapılarında dış zemini birkaç santim alçak bırakmak ya da kapının altına kapanınca inen gizli bir conta takmak rüzgârı ve suyu keser. Yani eşik kayboluyor ama görevi devam ediyor.

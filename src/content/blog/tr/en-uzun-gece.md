@@ -47,7 +47,7 @@ En uzun gece, yılın dört büyük eşiğinden yalnızca biri. Haziranda bunun 
 
 Bu yüzden en uzun gece bir son değil, bir dönüş noktası. Karanlık en uzun hâline ulaştığı anda dengeye doğru geri dönmeye başlar. Pek çok kültürün bu geceyi bir kutlamayla karşılaması da bundan: ışığın geri geleceğini bilmek, karanlığı bekleyecek gücü verir.
 
-## İç mimar gözüyle: güneşi planlamak
+## İç Mimar gözüyle: güneşi planlamak
 
 Newgrange'ı yapanlar güneşin kışın nereden doğduğunu biliyordu. Bugün biz de bir ev tasarlarken aynı soruyu soruyoruz. Kış güneşi alçaktan gelir ve odanın derinlerine kadar girer. Yaz güneşi ise yüksektir. Doğru boyda bir saçak ya da balkon yazın gölge yapar, kışın ise güneşi içeri bırakır.
 

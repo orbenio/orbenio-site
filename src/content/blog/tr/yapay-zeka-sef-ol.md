@@ -16,8 +16,8 @@ image:
   generated: true
   position: "30% center"
 author:
-  name: "Yaren Çolakkadıoğlu"
-  role: "İç mimar, Orbenio'nun kurucusu"
+  name: "İç Mimar Yaren Çolakkadıoğlu"
+  role: "Orbenio'nun kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 
@@ -25,7 +25,7 @@ author:
 
 Sonunda çok şey biliyoruz ama hiçbir şey birlikte çalışmıyor. Ben bu yorgunluğa kendi mesleğimin gözünden bakınca basit bir çıkış yolu görüyorum.
 
-## Bir iç mimar olarak ben bunu şöyle görüyorum
+## Bir İç Mimar olarak ben bunu şöyle görüyorum
 
 Bir iç mimar duvarı kendisi örmez, elektriği kendisi çekmez, dolabı kendisi monte etmez. Ama mekânın nasıl olacağına o karar verir. Projeyi çizer, malzemeyi seçer, ustaları doğru sırayla sahaya çağırır ve her işi tek tek kontrol eder. Sonunda ortaya çıkan mekân, ustaların değil, projenin eseridir.
 

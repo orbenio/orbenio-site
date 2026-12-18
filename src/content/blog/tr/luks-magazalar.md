@@ -41,7 +41,7 @@ Bir başka araştırmaya göre mağaza kalabalıklaştıkça insanlar aynı ür�
 
 Ürünü müşteriden biraz uzakta, kendi ışığının altında sergilemek de prestij algısını artırıyor. Vitrin, ürünü bir sanat eseri gibi sunar: "Buna kolay ulaşamazsın."
 
-## Bir iç mimar gözüyle
+## İç Mimar gözüyle
 
 O boşluk israf değil, fiyat etiketinin bir parçası. Tavan yüksekliği, ışık, malzeme ve ürünler arasındaki mesafe birlikte tek bir şey söyler: burası özel. Mekân, sen fark etmeden konuşur.
 

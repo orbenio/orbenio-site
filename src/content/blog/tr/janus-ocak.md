@@ -40,6 +40,6 @@ MÖ 153'te Roma'nın en yüksek yöneticileri olan konsüller göreve 1 Ocak'ta 
 
 > Yeni yıl, iki yüzlü bir tanrının kapısından geçmek: bir yüzü geçen yıla, bir yüzü gelene bakıyor.
 
-## İç mimar gözüyle: evin kapısı
+## İç Mimar gözüyle: evin kapısı
 
 Janus'un kapıların tanrısı olması bana evin girişini düşündürüyor. Giriş, bir evde ilk izlenimin oluştuğu yer: dışarının gürültüsünü bıraktığımız, içerinin havasına geçtiğimiz bir eşik. İyi bir girişte oturup ayakkabı çıkarabileceğin bir yer, anahtar ve çanta için bir nokta, bir ayna ve sıcak bir ışık olmalı. Küçük bir girişte bile duvara monte bir raf ve askı bu geçişi kolaylaştırır. Yılın ilk günlerinde girişi düzenlemek, Janus'un kapısından iyi bir adımla geçmek gibi.

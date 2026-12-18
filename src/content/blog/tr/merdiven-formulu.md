@@ -42,6 +42,6 @@ Blondel'in kuralı bugün de birçok ülkenin yapı yönetmeliğinde yaşıyor.
 
 > İyi bir merdiven fark edilmez. Kötü bir merdiveni ise her basamakta hissedersin.
 
-## İç mimar gözüyle
+## İç Mimar gözüyle
 
 Bir projede merdiven tasarlarken ben de Blondel'den başlarım. Ev içinde rıhtı 16–18 cm, basamağı 28–30 cm aralığında tutmaya çalışırım. Bütün basamakların aynı ölçüde olması çok önemli: tek bir farklı basamak bile insanı tökezletir. Bunun yanında basamak ucunu belli eden bir kontrast, iki taraftan tutulabilen bir korkuluk ve merdivenin başında ve sonunda iyi bir aydınlatma güvenliği büyük ölçüde artırır.

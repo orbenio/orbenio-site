@@ -37,6 +37,6 @@ Bu felaketten sonra kalabalık binalarda kapıların dışa, yani kaçış yön�
 
 > Bugün bir çıkış kapısını iterek açtığımızda, aslında yüz yıllık bir dersi uyguluyoruz.
 
-## İç mimar gözüyle: ev içinde kapı yönü
+## İç Mimar gözüyle: ev içinde kapı yönü
 
 Konut içinde kapı yönüne karar verirken birkaç şeye bakarım. Kapı açıldığında ışık anahtarına ulaşılabilmeli ve odanın içi değil, önce duvar görünmeli. Banyo ve tuvalet kapısının dışa açılması, içeride biri fenalaşıp yere düşerse kapının açılmasını kolaylaştırır. Dar koridorlarda karşılıklı kapıların birbirine çarpmaması, yatak odasında da kapının dolap kapaklarıyla çakışmaması gerekir. Alan çok darsa sürgülü kapı iyi bir çözümdür.

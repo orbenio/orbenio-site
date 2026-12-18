@@ -42,6 +42,6 @@ Kapalıçarşı dünyanın en eski ve en büyük kapalı çarşılarından biri.
 
 > Kapalıçarşı'nın vitrini çarşıda, mutfağı ise hanlarda.
 
-## İç mimar gözüyle: avlunun etrafında çalışmak
+## İç Mimar gözüyle: avlunun etrafında çalışmak
 
 Han planını bugünkü ortak çalışma alanlarına çok benzetiyorum. Herkesin kendi odası var ama hepsi aynı avluya bakıyor. Avlu hem ışık ve hava veriyor hem de karşılaşmaları kolaylaştırıyor. Bir ofis ya da atölye tasarlarken bireysel çalışma odalarını ortak, ışıklı bir merkezin etrafına dizmek, hanların yüzyıllardır uyguladığı bir düzen.

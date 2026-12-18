@@ -46,7 +46,7 @@ Tavan yüksek olunca pencereler de yüksek yapılabilir. Pencerenin üst kenarı
 
 Pazarlama araştırmacıları Joan Meyers-Levy ve Rui Zhu 2007'de katılımcıları tavanı yaklaşık 3 metre ve 2,4 metre olan odalarda test etti. Yüksek tavanlı odadakiler özgürlükle ilgili kelimeleri daha hızlı tanıdı ve daha soyut, bütüncül düşündü. Alçak tavan ise ayrıntılara odaklanmayı kolaylaştırdı. Araştırmacılar bu etkiye "katedral etkisi" dedi.
 
-## İç mimar gözüyle: alçak tavanı yükseltmek
+## İç Mimar gözüyle: alçak tavanı yükseltmek
 
 Tavanı fiziksel olarak yükseltemesek de gözün algıladığı yüksekliği değiştirebiliriz. Benim en sevdiğim yöntem perde. Perde rayını pencerenin hemen üstüne değil, tavana ya da tavana olabildiğince yakın bir noktaya takıp perdeyi yere kadar indirmek, duvarda kesintisiz, dikey bir çizgi oluşturur. Göz bu çizgiyi yukarı doğru takip eder ve tavan olduğundan yüksek algılanır. Pencerenin hemen üstünde biten kısa bir perde ise duvarı bölüp odayı daha basık gösterir.
 

@@ -12,7 +12,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image ?? '/og-orbenio.png', Astro.site).toString();
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization', name: 'Orbenio', url: 'https://orbenio.agency/', logo: 'https://orbenio.agency/icon-512.png', email: social.email,
-  slogan: s.slogan,
+  slogan: s.slogan, description: s.orgDesc,
+  founder: { '@type': 'Person', name: 'Yaren Çolakkadıoğlu', alternateName: 'İç Mimar Yaren Çolakkadıoğlu', jobTitle: s.founderTitle, image: 'https://orbenio.agency/images/yazarlar/yaren-colakkadioglu.jpg', worksFor: { '@type': 'Organization', name: 'Orbenio', url: 'https://orbenio.agency/' } },
   sameAs: [...Object.values(social.youtube), ...Object.values(social.instagram), social.tiktok, social.pinterest, social.etsy, social.shopier],
 };
 const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Orbenio', url: 'https://orbenio.agency/', inLanguage: ['tr', 'en', 'es'] };

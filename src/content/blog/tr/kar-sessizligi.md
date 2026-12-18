@@ -40,7 +40,7 @@ Bu sessizlik uzun sürmez. Kar eriyip tekrar donunca yüzeyi sertleşir ve göze
 
 > Karı susturan şey soğuk değil, içindeki havadır.
 
-## İç mimar gözüyle: odaya kar yağdırmak
+## İç Mimar gözüyle: odaya kar yağdırmak
 
 Yankı yapan bir odada aslında karın yaptığı işi yaptırmak isteriz. Ses yutan malzemelerin ortak özelliği gözenekli ve yumuşak olmalarıdır: keçe, kumaş kaplı paneller, kalın halılar, ağır perdeler, döşemeli mobilyalar ve dolu kitaplıklar.
 

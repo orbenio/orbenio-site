@@ -40,6 +40,6 @@ Ayna küçük kabini daha geniş gösterir ve kapalı alan hissini hafifletir. Y
 
 > Bazen bir mekânı iyileştirmek için onu büyütmek değil, içindeki zamanı değiştirmek gerekir.
 
-## İç mimar gözüyle: bekleme alanları
+## İç Mimar gözüyle: bekleme alanları
 
 Klinik, ofis ya da banka gibi bekleme alanlarında aynı fikri kullanırım. Bakacak bir şey olması, örneğin bir pencere, bir bitki duvarı, iyi seçilmiş bir sanat eseri ya da kitaplık, beklemeyi kısaltır. Rahat ve birbirine dönük olmayan oturma düzeni, yumuşak ışık ve sıranın görünür olduğu bir düzen insanların sabrını uzatır. Duvarda dev bir saat ise zamanı sürekli hatırlatıp beklemeyi uzatabilir.

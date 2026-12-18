@@ -17,7 +17,7 @@ image:
   position: "40% center"
 author:
   name: "Yaren Çolakkadıoğlu"
-  role: "Interior architect, founder of Orbenio"
+  role: "Interior Architect, founder of Orbenio"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---
 

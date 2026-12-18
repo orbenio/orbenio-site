@@ -10,8 +10,8 @@ color: sari
 key: yeni-yila-evle-girmek
 kind: kose
 author:
-  name: "Yaren Çolakkadıoğlu"
-  role: "İç mimar, Orbenio'nun kurucusu"
+  name: "İç Mimar Yaren Çolakkadıoğlu"
+  role: "Orbenio'nun kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 image:
   src: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Doce_uvas_de_Nochevieja.jpg/1920px-Doce_uvas_de_Nochevieja.jpg
@@ -45,7 +45,7 @@ Japonya'da yıl sonuna doğru yapılan büyük temizliğin adı ōsōji. Evler, 
 
 > Temizlemek, eşikten geçmek, saymak: üç gelenek, yeni yılı evin içinde karşılamanın üç yolu.
 
-## İç mimar gözüyle: yeni yıla hafif girmek
+## İç Mimar gözüyle: yeni yıla hafif girmek
 
 Bu geleneklerin hepsi bana aynı şeyi söylüyor: mekân, yeni bir başlangıcı hissetmenin en somut yolu. Yıl sonunda bütün evi değiştirmeye gerek yok. Bir dolabı sadeleştirmek, girişi toparlamak, yıl boyunca yer kaplayan ama kullanılmayan birkaç eşyayı ihtiyacı olana vermek bile evde nefes alacak bir alan açar.
 

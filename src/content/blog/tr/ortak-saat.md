@@ -42,6 +42,6 @@ Herkes buna hemen razı olmadı. Bristol'daki Corn Exchange binasının saatine 
 
 > Ortak saat, şehirleri birbirine bağlayan görünmez bir altyapı.
 
-## İç mimar gözüyle: ortak odak
+## İç Mimar gözüyle: ortak odak
 
 Meydan saatleri ve saat kuleleri bir zamanlar şehrin ortak odağıydı: herkes aynı yere bakıp aynı zamanı okurdu. Bugün bu işi cebimizdeki telefonlar yapıyor ve ortak bakılan noktalar azaldı. Bir evde de benzer bir ihtiyaç var: ailenin bir araya geldiği bir merkez. Bu bazen bir yemek masası, bazen bir şömine, bazen de herkesin uğradığı mutfak tezgâhı olur. Tasarımda bu ortak odağı bilerek kurmak, evin yaşayan kalbini belirler.

@@ -46,6 +46,6 @@ Ondol, Kore'de 1960'lara kadar evlerin çoğunda kullanıldı. Bugün sistemin m
 
 Ondol'un uzun ömrünün bir sebebi de yaşam biçimi. Kore'de yemek, sohbet ve uyku uzun süre yerde yapıldı. Sıcak zemin bu kültürle birlikte gelişti. Bizim minderli, sedirli eski odalarımızla da akraba bir fikir.
 
-## İç mimar gözüyle
+## İç Mimar gözüyle
 
 Yerden ısıtma, odadaki sıcaklığı daha eşit dağıtır ve radyatörün önünü kapatma derdi bırakmaz. Mobilya yerleşimi serbestleşir. Öte yandan zemin kaplamasını seçerken dikkat etmek gerekir: kalın halılar ve bazı ahşaplar ısının odaya geçmesini yavaşlatır. Taş, seramik ve uygun mühendislik parke bu sistemle daha iyi çalışır.
