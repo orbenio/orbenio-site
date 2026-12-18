@@ -1,21 +1,24 @@
 ---
 // İç Mimari Danışmanlık kısa talep formu (FormSubmit → icmyaren@gmail.com, hesap gerekmez; ilk gönderimde FormSubmit bu adrese bir onay e-postası yollar).
-import { founderEmail, type Lang } from '../i18n';
+// Normal (AJAX'sız) gönderim: tarayıcı engellerinden ve FormSubmit'in AJAX kısıtlarından etkilenmez; gönderimden sonra _next ile sayfaya geri döner.
+import { founderEmail, consultPath, type Lang } from '../i18n';
 const { lang } = Astro.props as { lang: Lang };
-const FORM = `https://formsubmit.co/ajax/${founderEmail}`;
+const FORM = `https://formsubmit.co/${founderEmail}`;
+const NEXT = new URL(`${consultPath[lang]}?gonderildi=1#iletisim-danismanlik`, 'https://orbenio.agency').toString();
 const c = {
-  tr: { h: 'Kısa talep formu', p: 'Birkaç bilgi bırakman yeterli; mesajına e-postayla dönüş yapılır.', subject: 'Orbenio · İç Mimari Danışmanlık talebi', name: 'Ad soyad', email: 'E-posta', city: 'Şehir', type: 'Mekân türü', types: ['Ev / oda', 'Mutfak / banyo', 'İş yeri / dükkân / ofis', 'Diğer'], need: 'Kısaca ihtiyacın', needHint: '(mekân, soru ya da aklına takılan şey)', link: 'Fotoğraf ya da bağlantı', linkHint: '(isteğe bağlı: Drive, Instagram vb. bağlantısı; fotoğrafları sonra e-postayla da gönderebilirsin)', consent: 'Bilgilerimin yalnızca benimle iletişim kurmak için kullanılmasını kabul ediyorum.', send: 'Gönder', sending: 'Gönderiliyor…', ok: 'Teşekkürler, mesajın ulaştı. En kısa sürede e-postayla dönüş yapılacak.', err: `Bir sorun oldu. Lütfen ${founderEmail} adresine yaz.` },
-  en: { h: 'Short request form', p: 'Leave a few details and you’ll get a reply by email.', subject: 'Orbenio · Interior architecture consulting request', name: 'Full name', email: 'Email', city: 'City', type: 'Type of space', types: ['Home / room', 'Kitchen / bathroom', 'Workplace / shop / office', 'Other'], need: 'Briefly, what you need', needHint: '(the space, your question or what’s on your mind)', link: 'Photo or link', linkHint: '(optional: a Drive, Instagram or other link; you can also email photos later)', consent: 'I agree that my details are used only to contact me.', send: 'Send', sending: 'Sending…', ok: 'Thank you, your message has arrived. You’ll get a reply by email soon.', err: `Something went wrong. Please write to ${founderEmail}.` },
-  es: { h: 'Formulario breve', p: 'Deja unos datos y recibirás respuesta por correo.', subject: 'Orbenio · Solicitud de asesoría de interiorismo', name: 'Nombre y apellido', email: 'Correo electrónico', city: 'Ciudad', type: 'Tipo de espacio', types: ['Casa / habitación', 'Cocina / baño', 'Negocio / tienda / oficina', 'Otro'], need: 'Brevemente, qué necesitas', needHint: '(el espacio, tu pregunta o lo que te preocupa)', link: 'Foto o enlace', linkHint: '(opcional: un enlace de Drive, Instagram u otro; también puedes enviar fotos por correo después)', consent: 'Acepto que mis datos se usen solo para contactarme.', send: 'Enviar', sending: 'Enviando…', ok: 'Gracias, tu mensaje ha llegado. Recibirás respuesta por correo pronto.', err: `Algo salió mal. Escribe a ${founderEmail}.` },
+  tr: { h: 'Kısa talep formu', p: 'Birkaç bilgi bırakman yeterli; mesajına e-postayla dönüş yapılır.', subject: 'Orbenio · İç Mimari Danışmanlık talebi', name: 'Ad soyad', email: 'E-posta', city: 'Şehir', type: 'Mekân türü', types: ['Ev / oda', 'Mutfak / banyo', 'İş yeri / dükkân / ofis', 'Diğer'], need: 'Kısaca ihtiyacın', needHint: '(mekân, soru ya da aklına takılan şey)', link: 'Fotoğraf ya da bağlantı', linkHint: '(isteğe bağlı: Drive, Instagram vb. bağlantısı; fotoğrafları sonra e-postayla da gönderebilirsin)', consent: 'Bilgilerimin yalnızca benimle iletişim kurmak için kullanılmasını kabul ediyorum.', send: 'Gönder', sending: 'Gönderiliyor…', ok: 'Teşekkürler, mesajın ulaştı. En kısa sürede e-postayla dönüş yapılacak.', },
+  en: { h: 'Short request form', p: 'Leave a few details and you’ll get a reply by email.', subject: 'Orbenio · Interior architecture consulting request', name: 'Full name', email: 'Email', city: 'City', type: 'Type of space', types: ['Home / room', 'Kitchen / bathroom', 'Workplace / shop / office', 'Other'], need: 'Briefly, what you need', needHint: '(the space, your question or what’s on your mind)', link: 'Photo or link', linkHint: '(optional: a Drive, Instagram or other link; you can also email photos later)', consent: 'I agree that my details are used only to contact me.', send: 'Send', sending: 'Sending…', ok: 'Thank you, your message has arrived. You’ll get a reply by email soon.', },
+  es: { h: 'Formulario breve', p: 'Deja unos datos y recibirás respuesta por correo.', subject: 'Orbenio · Solicitud de asesoría de interiorismo', name: 'Nombre y apellido', email: 'Correo electrónico', city: 'Ciudad', type: 'Tipo de espacio', types: ['Casa / habitación', 'Cocina / baño', 'Negocio / tienda / oficina', 'Otro'], need: 'Brevemente, qué necesitas', needHint: '(el espacio, tu pregunta o lo que te preocupa)', link: 'Foto o enlace', linkHint: '(opcional: un enlace de Drive, Instagram u otro; también puedes enviar fotos por correo después)', consent: 'Acepto que mis datos se usen solo para contactarme.', send: 'Enviar', sending: 'Enviando…', ok: 'Gracias, tu mensaje ha llegado. Recibirás respuesta por correo pronto.', },
 }[lang];
 ---
 <div class="edu-form-box" style="background: #F4F7F5; padding: 32px">
   <h3 class="h" style="font-size: 26px; margin: 0">{c.h}</h3>
   <p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5">{c.p}</p>
-  <form id="consult-form" action={FORM} method="POST" class="edu-form" data-sending={c.sending} data-ok={c.ok} data-err={c.err}>
+  <form id="consult-form" action={FORM} method="POST" class="edu-form" data-sending={c.sending} data-ok={c.ok}>
     <input type="hidden" name="_subject" value={c.subject} />
     <input type="hidden" name="_template" value="table" />
     <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_next" value={NEXT} />
     <input type="hidden" name="Dil" value={lang} />
     <input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" />
     <label>{c.name}<input name={c.name} required autocomplete="name" /></label>
@@ -31,16 +34,9 @@ const c = {
 </div>
 <script>
   const f = document.getElementById('consult-form') as HTMLFormElement | null;
-  f?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const d = f.dataset;
+  if (f) {
     const msg = f.querySelector('.edu-msg') as HTMLElement;
-    const btn = f.querySelector('button') as HTMLButtonElement;
-    btn.disabled = true; msg.textContent = d.sending!;
-    try {
-      const r = await fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) });
-      if (!r.ok) throw new Error(String(r.status));
-      f.reset(); msg.textContent = d.ok!;
-    } catch { msg.textContent = d.err!; } finally { btn.disabled = false; }
-  });
+    if (new URLSearchParams(location.search).has('gonderildi')) msg.textContent = f.dataset.ok!;
+    f.addEventListener('submit', () => { msg.textContent = f.dataset.sending!; });
+  }
 </script>
