@@ -7,7 +7,7 @@ import Newsletter from './Newsletter.astro';
 import Accent from './Accent.astro';
 import Quiz from './Quiz.astro';
 import { questions } from '../data/questions';
-import { t, langs, prefix, colors, formatDate, social, type Lang } from '../i18n';
+import { t, langs, prefix, colors, formatDate, social, aboutPath, type Lang } from '../i18n';
 import { postsFor, slugOf, isLive } from '../posts';
 import { featured } from '../data/products';
 const { post, lang } = Astro.props as { post: any; lang: Lang };
@@ -29,8 +29,8 @@ const p = prefix(lang);
 const articleLd = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.summary, inLanguage: lang,
   datePublished: d.date.toISOString(), mainEntityOfPage: url,
-  author: d.author ? { '@type': 'Person', name: d.author.name.replace(/^İç Mimar\s+/, ''), alternateName: d.author.name, ...(d.author.role ? { jobTitle: d.author.role } : {}) } : { '@type': 'Organization', name: 'Orbenio' },
-  publisher: { '@type': 'Organization', name: 'Orbenio', logo: { '@type': 'ImageObject', url: 'https://orbenio.agency/icon-512.png' } },
+  author: d.author ? { '@type': 'Person', name: d.author.name.replace(/^İç Mimar\s+/, ''), alternateName: d.author.name, ...(d.author.role ? { jobTitle: d.author.role } : {}), ...(/Yaren Çolakkadıoğlu/.test(d.author.name) ? { '@id': 'https://orbenio.agency/#yaren', url: new URL(aboutPath[lang], Astro.site).toString() } : {}) } : { '@type': 'Organization', name: 'Orbenio' },
+  publisher: { '@type': 'Organization', '@id': 'https://orbenio.agency/#organization', name: 'Orbenio', logo: { '@type': 'ImageObject', url: 'https://orbenio.agency/icon-512.png' } },
   ...(d.image ? { image: new URL(d.image.src, Astro.site).toString() } : {}),
 };
 const wa = `https://wa.me/?text=${encodeURIComponent(d.title + ' ' + url)}`;

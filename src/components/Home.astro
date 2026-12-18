@@ -5,7 +5,7 @@ import Newsletter from './Newsletter.astro';
 import Accent from './Accent.astro';
 import Eye from './Eye.astro';
 import Strip from './Strip.astro';
-import { t, prefix, social, handles, colors, type Lang } from '../i18n';
+import { t, prefix, social, handles, colors, aboutPath, type Lang } from '../i18n';
 import { postsFor, slugOf, pinnedOf, thumbOf } from '../posts';
 import { featured } from '../data/products';
 const { lang } = Astro.props as { lang: Lang };
@@ -165,6 +165,7 @@ const channels = [
         <p style="margin: 18px 0 0">{s.about2}</p>
         <p style="margin: 18px 0 0; font-weight: 700">{s.about3}</p>
         {lang === 'tr' && <p style="margin: 18px 0 0"><a href="/egitim/" style="font-weight: 800; text-decoration: underline">İç Mimar Yaren Çolakkadıoğlu'nun kişiye özel yapay zeka eğitimleri →</a></p>}
+        <p style="margin: 18px 0 0"><a href={aboutPath[lang]} style="font-weight: 800; text-decoration: underline">{lang === 'tr' ? 'Orbenio ve kurucumuz hakkında →' : lang === 'en' ? 'More about Orbenio and our founder →' : 'Más sobre Orbenio y su fundadora →'}</a></p>
       </div>
     </div>
   </section>

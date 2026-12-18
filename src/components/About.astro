@@ -1,0 +1,119 @@
+---
+// Hakkımızda: Orbenio'nun adı (orbis + bene), ne paylaştığı ve kurucusu İç Mimar Yaren Çolakkadıoğlu.
+// Google'ın "Orbenio nedir / Yaren Çolakkadıoğlu kimdir" sorularına okuyacağı ana sayfa. Unvan her yerde baş harfleri büyük: "İç Mimar".
+import Layout from './Layout.astro';
+import { t, prefix, aboutPath, founderInstagram, type Lang } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const s = t[lang];
+const p = prefix(lang);
+const why = { tr: '/blog/orbenio-neden/', en: '/en/blog/orbenio-why/', es: '/es/blog/orbenio-por-que/' }[lang];
+const name = { tr: 'İç Mimar Yaren Çolakkadıoğlu', en: 'Interior Architect Yaren Çolakkadıoğlu', es: 'la Arquitecta de Interiores Yaren Çolakkadıoğlu' }[lang];
+const c = {
+  tr: {
+    title: 'Hakkımızda: Orbenio ve kurucusu İç Mimar Yaren Çolakkadıoğlu',
+    desc: 'Orbenio adını Latince orbis (döngü) ve bene (iyi) kelimelerinden alır: fayda alıp vermeye dayanan bir iyilik döngüsü. Kurucusu İç Mimar Yaren Çolakkadıoğlu.',
+    eyebrow: 'HAKKIMIZDA',
+    h1a: 'Orbenio: ', h1b: 'iyilik', h1c: ' döngüsü.',
+    name: 'Orbenio adını Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden alır. Orbenio bir iyilik döngüsüdür: insanlara gerçekten işine yarayacak bilgiyi veririz, bu bilgi birinin hayatına dokunur, o da kendi bildiğini getirir. Fayda alıp vermek üzerine kurulu bir döngü.',
+    what: 'Orbenio\'da mimarlık, iç mekân, tasarım, tarih ve şehirler üzerine faydalı bilgiler paylaşıyoruz. Sitede her gün yeni bir blog yazısı, okuduklarınla ilgili bir bilgi oyunu, eğitim içerikleri ve yazdırılabilir dijital ürünler bulabilirsin.',
+    links: [['Blog yazıları', '/blog/'], ['Eğitimler', '/egitim/'], ['Bilgi oyunu', '/oyun/'], ['Mağaza', '/magaza/']],
+    fh: 'Kurucumuz: ', fhb: 'İç Mimar Yaren Çolakkadıoğlu',
+    f1: 'İç Mimar Yaren Çolakkadıoğlu, Orbenio\'nun kurucusudur. Mekânlara, ayrıntılara ve gündelik hayattaki tasarıma İç Mimar gözüyle bakar. Orbenio\'yu bu bakışı herkesle paylaşmak ve fayda alıp vermeye dayanan bir iyilik döngüsü kurmak için kurdu.',
+    f2: 'Orbenio\'daki köşe yazılarını yazar, ürünlerimizi İç Mimar gözüyle hazırlar ve kişiye özel yapay zeka ve dijital araç eğitimleri verir.',
+    why: 'Köşe yazısı: Orbenio\'yu neden kurdum? →', edu: 'Kişiye özel eğitimler →', ig: 'Instagram: @icmyaren →',
+    faqh: 'Sık sorulanlar',
+    faq: [
+      ['Orbenio ne demek?', 'Orbenio, Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden gelir. Fayda alıp vermek üzerine kurulu bir iyilik döngüsünü anlatır.'],
+      ['Orbenio\'yu kim kurdu?', 'Orbenio, İç Mimar Yaren Çolakkadıoğlu tarafından kuruldu.'],
+      ['Yaren Çolakkadıoğlu kimdir?', 'İç Mimar Yaren Çolakkadıoğlu, Orbenio\'nun kurucusudur. Mimarlık ve tasarım üzerine yazılarını, kişiye özel eğitimlerini ve hazırladığı dijital ürünleri Orbenio\'nun web sitesinde (orbenio.agency) bulabilirsin.'],
+      ['Orbenio\'da neler var?', 'Mimarlık, tasarım, tarih ve şehirler üzerine her gün yeni bir blog yazısı, okuduklarınla ilgili bir bilgi oyunu, eğitim içerikleri ve yazdırılabilir dijital ürünler.'],
+    ],
+  },
+  en: {
+    title: 'About Orbenio and its founder, Interior Architect Yaren Çolakkadıoğlu',
+    desc: 'Orbenio takes its name from the Latin orbis (cycle) and bene (good): a cycle of good built on giving and receiving benefit. Founded by Interior Architect Yaren Çolakkadıoğlu.',
+    eyebrow: 'ABOUT',
+    h1a: 'Orbenio: a ', h1b: 'good', h1c: ' cycle.',
+    name: 'Orbenio takes its name from the Latin “orbis” (cycle, world) and “bene” (good). Orbenio is a cycle of good: we share knowledge that is genuinely useful, it reaches someone’s life, and they bring back what they know. A cycle built on giving and receiving benefit.',
+    what: 'On Orbenio we share useful knowledge about architecture, interiors, design, history and cities. On the site you’ll find a new blog article every day, a knowledge game about what you read, educational content and printable digital products.',
+    links: [['Blog', '/en/blog/'], ['Knowledge game', '/en/play/'], ['Shop', '/en/shop/']],
+    fh: 'Our founder: ', fhb: 'Interior Architect Yaren Çolakkadıoğlu',
+    f1: 'Interior Architect Yaren Çolakkadıoğlu is the founder of Orbenio. She looks at spaces, details and everyday design through an interior architect’s eyes, and founded Orbenio to share that view with everyone and build a cycle of good based on giving and receiving benefit.',
+    f2: 'She writes Orbenio’s column, designs our products with an interior architect’s eye and gives personalised training in AI and digital tools (in Turkish).',
+    why: 'Column: Why I founded Orbenio →', edu: 'Personalised training (Turkish) →', ig: 'Instagram: @icmyaren →',
+    faqh: 'Frequently asked questions',
+    faq: [
+      ['What does Orbenio mean?', 'Orbenio comes from the Latin “orbis” (cycle, world) and “bene” (good). It stands for a cycle of good built on giving and receiving benefit.'],
+      ['Who founded Orbenio?', 'Orbenio was founded by Interior Architect Yaren Çolakkadıoğlu.'],
+      ['Who is Yaren Çolakkadıoğlu?', 'Interior Architect Yaren Çolakkadıoğlu is the founder of Orbenio. You can find her articles on architecture and design, her personalised training and the digital products she designs on the Orbenio website (orbenio.agency).'],
+      ['What can I find on Orbenio?', 'A new blog article every day on architecture, design, history and cities, a knowledge game about what you read, educational content and printable digital products.'],
+    ],
+  },
+  es: {
+    title: 'Sobre Orbenio y su fundadora, la Arquitecta de Interiores Yaren Çolakkadıoğlu',
+    desc: 'Orbenio toma su nombre del latín orbis (ciclo) y bene (bien): un ciclo del bien basado en dar y recibir beneficio. Fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu.',
+    eyebrow: 'SOBRE NOSOTROS',
+    h1a: 'Orbenio: un ciclo ', h1b: 'del bien', h1c: '.',
+    name: 'Orbenio toma su nombre del latín “orbis” (ciclo, mundo) y “bene” (bien). Orbenio es un ciclo del bien: compartimos conocimiento realmente útil, llega a la vida de alguien y esa persona aporta lo que sabe. Un ciclo basado en dar y recibir beneficio.',
+    what: 'En Orbenio compartimos conocimiento útil sobre arquitectura, interiores, diseño, historia y ciudades. En la web encontrarás un artículo nuevo cada día, un juego de preguntas sobre lo que lees, contenidos educativos y productos digitales imprimibles.',
+    links: [['Blog', '/es/blog/'], ['Juego', '/es/juego/'], ['Tienda', '/es/tienda/']],
+    fh: 'Nuestra fundadora: ', fhb: 'Arquitecta de Interiores Yaren Çolakkadıoğlu',
+    f1: 'La Arquitecta de Interiores Yaren Çolakkadıoğlu es la fundadora de Orbenio. Mira los espacios, los detalles y el diseño cotidiano con ojos de arquitecta de interiores, y fundó Orbenio para compartir esa mirada con todos y crear un ciclo del bien basado en dar y recibir beneficio.',
+    f2: 'Escribe la columna de Orbenio, diseña nuestros productos con mirada de arquitecta de interiores y ofrece formaciones personalizadas en inteligencia artificial y herramientas digitales (en turco).',
+    why: 'Columna: ¿Por qué fundé Orbenio? →', edu: 'Formaciones personalizadas (en turco) →', ig: 'Instagram: @icmyaren →',
+    faqh: 'Preguntas frecuentes',
+    faq: [
+      ['¿Qué significa Orbenio?', 'Orbenio viene del latín “orbis” (ciclo, mundo) y “bene” (bien). Representa un ciclo del bien basado en dar y recibir beneficio.'],
+      ['¿Quién fundó Orbenio?', 'Orbenio fue fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu.'],
+      ['¿Quién es Yaren Çolakkadıoğlu?', 'La Arquitecta de Interiores Yaren Çolakkadıoğlu es la fundadora de Orbenio. En la web de Orbenio (orbenio.agency) encontrarás sus artículos sobre arquitectura y diseño, sus formaciones personalizadas y los productos digitales que diseña.'],
+      ['¿Qué encuentro en Orbenio?', 'Un artículo nuevo cada día sobre arquitectura, diseño, historia y ciudades, un juego de preguntas sobre lo que lees, contenidos educativos y productos digitales imprimibles.'],
+    ],
+  },
+}[lang];
+const url = new URL(aboutPath[lang], Astro.site).toString();
+const ld = [
+  {
+    '@context': 'https://schema.org', '@type': ['AboutPage', 'ProfilePage'], name: c.title, description: c.desc, url, inLanguage: lang,
+    about: { '@id': 'https://orbenio.agency/#organization' }, mainEntity: { '@id': 'https://orbenio.agency/#yaren' },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang,
+    mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
+];
+---
+<Layout lang={lang} title={c.title} description={c.desc} alternates={aboutPath} active="about" jsonld={ld}>
+  <section class="wrap" style="padding-top: 64px; padding-bottom: 32px; max-width: 900px">
+    <p class="eyebrow" style="font-size: 14px">{c.eyebrow}</p>
+    <h1 class="h h2-big" style="margin-top: 14px; font-size: 52px; line-height: 1.08">{c.h1a}<span class="acc">{c.h1b}</span>{c.h1c}</h1>
+    <div style="font-size: 19px; line-height: 1.6">
+      <p style="margin: 24px 0 0">{c.name}</p>
+      <p style="margin: 18px 0 0">{c.what}</p>
+      <p style="margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 10px 22px">{c.links.map(([l, h]) => <a href={h} style="font-weight: 800; text-decoration: underline">{l}</a>)}</p>
+    </div>
+  </section>
+  <section class="wrap" style="padding-top: 40px; padding-bottom: 32px; max-width: 900px">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+      <img src="/images/yazarlar/yaren-colakkadioglu.jpg" alt={name.replace(/^la /, '')} width="180" height="180" loading="lazy" style="width: 180px; height: 180px; object-fit: cover; border-radius: 50%; flex: 0 0 auto" />
+      <div style="flex: 1 1 380px; min-width: 0; font-size: 19px; line-height: 1.6">
+        <h2 class="h" style="margin: 0; font-size: 32px; line-height: 1.15">{c.fh}<span class="acc">{c.fhb}</span></h2>
+        <p style="margin: 18px 0 0">{c.f1}</p>
+        <p style="margin: 18px 0 0">{c.f2}</p>
+        <p style="margin: 18px 0 0; display: flex; flex-direction: column; gap: 8px">
+          <a href={why} style="font-weight: 800; text-decoration: underline">{c.why}</a>
+          <a href="/egitim/" style="font-weight: 800; text-decoration: underline">{c.edu}</a>
+          <a href={founderInstagram} rel="noopener me" style="font-weight: 800; text-decoration: underline">{c.ig}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap" style="padding-top: 40px; padding-bottom: 96px; max-width: 900px">
+    <h2 class="h" style="margin: 0; font-size: 32px">{c.faqh}</h2>
+    {c.faq.map(([q, a]) => (
+      <div style="margin-top: 24px; font-size: 18px; line-height: 1.6">
+        <h3 style="margin: 0; font-size: 20px">{q}</h3>
+        <p style="margin: 6px 0 0">{a}</p>
+      </div>
+    ))}
+  </section>
+</Layout>
