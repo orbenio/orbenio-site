@@ -29,7 +29,7 @@ const p = prefix(lang);
 const articleLd = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.summary, inLanguage: lang,
   datePublished: d.date.toISOString(), mainEntityOfPage: url,
-  author: d.author ? { '@type': 'Person', name: d.author.name.replace(/^İç Mimar\s+/, ''), alternateName: d.author.name, ...(d.author.role ? { jobTitle: d.author.role } : {}), ...(/Yaren Çolakkadıoğlu/.test(d.author.name) ? { '@id': 'https://orbenio.agency/#yaren', url: new URL(aboutPath[lang], Astro.site).toString() } : {}) } : { '@type': 'Organization', name: 'Orbenio' },
+  author: d.author ? { '@type': 'Person', name: d.author.name.replace(/^İç Mimar\s+/, ''), alternateName: d.author.name, ...(d.author.role ? { jobTitle: d.author.role } : {}), ...(/Elif Yaren Çolakkadıoğlu/.test(d.author.name) ? { '@id': 'https://orbenio.agency/#yaren', url: new URL(aboutPath[lang], Astro.site).toString() } : {}) } : { '@type': 'Organization', name: 'Orbenio' },
   publisher: { '@type': 'Organization', '@id': 'https://orbenio.agency/#organization', name: 'Orbenio', logo: { '@type': 'ImageObject', url: 'https://orbenio.agency/icon-512.png' } },
   ...(d.image ? { image: new URL(d.image.src, Astro.site).toString() } : {}),
 };

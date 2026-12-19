@@ -10,7 +10,7 @@ color: sari
 key: yeni-yila-evle-girmek
 kind: kose
 author:
-  name: "İç Mimar Yaren Çolakkadıoğlu"
+  name: "İç Mimar Elif Yaren Çolakkadıoğlu"
   role: "Orbenio'nun kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 image:

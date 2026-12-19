@@ -18,7 +18,7 @@ image:
   licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
   source: https://commons.wikimedia.org/wiki/File:Stained-glass_window_light_%40_%C3%89glise_des_Jacobins_de_Toulouse.jpg
 author:
-  name: "İç Mimar Yaren Çolakkadıoğlu"
+  name: "İç Mimar Elif Yaren Çolakkadıoğlu"
   role: "Orbenio'nun kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 ---

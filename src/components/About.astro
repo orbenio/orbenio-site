@@ -1,5 +1,5 @@
 ---
-// Hakkımızda: Orbenio'nun adı (orbis + bene), ne paylaştığı ve kurucusu İç Mimar Yaren Çolakkadıoğlu.
+// Hakkımızda: Orbenio'nun adı (orbis + bene), ne paylaştığı ve kurucusu İç Mimar Elif Yaren Çolakkadıoğlu.
 // Google'ın "Orbenio nedir / Orbenio'yu kim kurdu" sorularına okuyacağı ana sayfa (ayrı bir "kimdir" sayfası yok; Yaren'in isteği). Unvan her yerde baş harfleri büyük: "İç Mimar".
 import Layout from './Layout.astro';
 import { t, prefix, aboutPath, consultPath, founderInstagram, type Lang } from '../i18n';
@@ -7,59 +7,59 @@ const { lang } = Astro.props as { lang: Lang };
 const s = t[lang];
 const p = prefix(lang);
 const why = { tr: '/blog/orbenio-neden/', en: '/en/blog/orbenio-why/', es: '/es/blog/orbenio-por-que/' }[lang];
-const name = { tr: 'İç Mimar Yaren Çolakkadıoğlu', en: 'Interior Architect Yaren Çolakkadıoğlu', es: 'la Arquitecta de Interiores Yaren Çolakkadıoğlu' }[lang];
+const name = { tr: 'İç Mimar Elif Yaren Çolakkadıoğlu', en: 'Interior Architect Elif Yaren Çolakkadıoğlu', es: 'la Arquitecta de Interiores Elif Yaren Çolakkadıoğlu' }[lang];
 const c = {
   tr: {
-    title: 'Hakkımızda: Orbenio ve kurucusu İç Mimar Yaren Çolakkadıoğlu',
-    desc: 'Orbenio adını Latince orbis (döngü) ve bene (iyi) kelimelerinden alır: fayda alıp vermeye dayanan bir iyilik döngüsü. Kurucusu İç Mimar Yaren Çolakkadıoğlu.',
+    title: 'Hakkımızda: Orbenio ve kurucusu İç Mimar Elif Yaren Çolakkadıoğlu',
+    desc: 'Orbenio adını Latince orbis (döngü) ve bene (iyi) kelimelerinden alır: fayda alıp vermeye dayanan bir iyilik döngüsü. Kurucusu İç Mimar Elif Yaren Çolakkadıoğlu.',
     eyebrow: 'HAKKIMIZDA',
     h1a: 'Orbenio: ', h1b: 'iyilik', h1c: ' döngüsü.',
     name: 'Orbenio adını Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden alır. Orbenio bir iyilik döngüsüdür: insanlara gerçekten işine yarayacak bilgiyi veririz, bu bilgi birinin hayatına dokunur, o da kendi bildiğini getirir. Fayda alıp vermek üzerine kurulu bir döngü.',
     what: 'Orbenio\'da mimarlık, iç mekân, tasarım, tarih ve şehirler üzerine faydalı bilgiler paylaşıyoruz. Sitede her gün yeni bir blog yazısı, okuduklarınla ilgili bir bilgi oyunu, eğitim içerikleri ve yazdırılabilir dijital ürünler bulabilirsin.',
     links: [['Blog yazıları', '/blog/'], ['Eğitimler', '/egitim/'], ['İç Mimari Danışmanlık', '/danismanlik/'], ['Bilgi oyunu', '/oyun/'], ['Mağaza', '/magaza/']],
     fh: 'Kurucu',
-    f1: 'Orbenio, İç Mimar Yaren Çolakkadıoğlu tarafından kuruldu. Sitedeki köşe yazılarını da o yazıyor.',
+    f1: 'Orbenio, İç Mimar Elif Yaren Çolakkadıoğlu tarafından kuruldu. Sitedeki köşe yazılarını da o yazıyor.',
     why: 'Orbenio\'yu neden kurdum?', ig: '@icmyaren',
     faqh: 'Sık sorulanlar',
     faq: [
       ['Orbenio ne demek?', 'Orbenio, Latince “orbis” (döngü, dünya) ve “bene” (iyi) kelimelerinden gelir. Fayda alıp vermek üzerine kurulu bir iyilik döngüsünü anlatır.'],
-      ['Orbenio\'yu kim kurdu?', 'Orbenio, İç Mimar Yaren Çolakkadıoğlu tarafından kuruldu.'],
+      ['Orbenio\'yu kim kurdu?', 'Orbenio, İç Mimar Elif Yaren Çolakkadıoğlu tarafından kuruldu.'],
       ['Orbenio\'da neler var?', 'Mimarlık, tasarım, tarih ve şehirler üzerine her gün yeni bir blog yazısı, okuduklarınla ilgili bir bilgi oyunu, eğitim içerikleri ve yazdırılabilir dijital ürünler.'],
     ],
   },
   en: {
-    title: 'About Orbenio and its founder, Interior Architect Yaren Çolakkadıoğlu',
-    desc: 'Orbenio takes its name from the Latin orbis (cycle) and bene (good): a cycle of good built on giving and receiving benefit. Founded by Interior Architect Yaren Çolakkadıoğlu.',
+    title: 'About Orbenio and its founder, Interior Architect Elif Yaren Çolakkadıoğlu',
+    desc: 'Orbenio takes its name from the Latin orbis (cycle) and bene (good): a cycle of good built on giving and receiving benefit. Founded by Interior Architect Elif Yaren Çolakkadıoğlu.',
     eyebrow: 'ABOUT',
     h1a: 'Orbenio: a ', h1b: 'good', h1c: ' cycle.',
     name: 'Orbenio takes its name from the Latin “orbis” (cycle, world) and “bene” (good). Orbenio is a cycle of good: we share knowledge that is genuinely useful, it reaches someone’s life, and they bring back what they know. A cycle built on giving and receiving benefit.',
     what: 'On Orbenio we share useful knowledge about architecture, interiors, design, history and cities. On the site you’ll find a new blog article every day, a knowledge game about what you read, educational content and printable digital products.',
     links: [['Blog', '/en/blog/'], ['Consulting', '/en/consulting/'], ['Knowledge game', '/en/play/'], ['Shop', '/en/shop/']],
     fh: 'Founder',
-    f1: 'Orbenio was founded by Interior Architect Yaren Çolakkadıoğlu, who also writes the site’s column.',
+    f1: 'Orbenio was founded by Interior Architect Elif Yaren Çolakkadıoğlu, who also writes the site’s column.',
     why: 'Why I founded Orbenio', ig: '@icmyaren',
     faqh: 'Frequently asked questions',
     faq: [
       ['What does Orbenio mean?', 'Orbenio comes from the Latin “orbis” (cycle, world) and “bene” (good). It stands for a cycle of good built on giving and receiving benefit.'],
-      ['Who founded Orbenio?', 'Orbenio was founded by Interior Architect Yaren Çolakkadıoğlu.'],
+      ['Who founded Orbenio?', 'Orbenio was founded by Interior Architect Elif Yaren Çolakkadıoğlu.'],
       ['What can I find on Orbenio?', 'A new blog article every day on architecture, design, history and cities, a knowledge game about what you read, educational content and printable digital products.'],
     ],
   },
   es: {
-    title: 'Sobre Orbenio y su fundadora, la Arquitecta de Interiores Yaren Çolakkadıoğlu',
-    desc: 'Orbenio toma su nombre del latín orbis (ciclo) y bene (bien): un ciclo del bien basado en dar y recibir beneficio. Fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu.',
+    title: 'Sobre Orbenio y su fundadora, la Arquitecta de Interiores Elif Yaren Çolakkadıoğlu',
+    desc: 'Orbenio toma su nombre del latín orbis (ciclo) y bene (bien): un ciclo del bien basado en dar y recibir beneficio. Fundada por la Arquitecta de Interiores Elif Yaren Çolakkadıoğlu.',
     eyebrow: 'SOBRE NOSOTROS',
     h1a: 'Orbenio: un ciclo ', h1b: 'del bien', h1c: '.',
     name: 'Orbenio toma su nombre del latín “orbis” (ciclo, mundo) y “bene” (bien). Orbenio es un ciclo del bien: compartimos conocimiento realmente útil, llega a la vida de alguien y esa persona aporta lo que sabe. Un ciclo basado en dar y recibir beneficio.',
     what: 'En Orbenio compartimos conocimiento útil sobre arquitectura, interiores, diseño, historia y ciudades. En la web encontrarás un artículo nuevo cada día, un juego de preguntas sobre lo que lees, contenidos educativos y productos digitales imprimibles.',
     links: [['Blog', '/es/blog/'], ['Asesoría', '/es/asesoria/'], ['Juego', '/es/juego/'], ['Tienda', '/es/tienda/']],
     fh: 'Fundadora',
-    f1: 'Orbenio fue fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu, que también escribe la columna de la web.',
+    f1: 'Orbenio fue fundada por la Arquitecta de Interiores Elif Yaren Çolakkadıoğlu, que también escribe la columna de la web.',
     why: '¿Por qué fundé Orbenio?', ig: '@icmyaren',
     faqh: 'Preguntas frecuentes',
     faq: [
       ['¿Qué significa Orbenio?', 'Orbenio viene del latín “orbis” (ciclo, mundo) y “bene” (bien). Representa un ciclo del bien basado en dar y recibir beneficio.'],
-      ['¿Quién fundó Orbenio?', 'Orbenio fue fundada por la Arquitecta de Interiores Yaren Çolakkadıoğlu.'],
+      ['¿Quién fundó Orbenio?', 'Orbenio fue fundada por la Arquitecta de Interiores Elif Yaren Çolakkadıoğlu.'],
       ['¿Qué encuentro en Orbenio?', 'Un artículo nuevo cada día sobre arquitectura, diseño, historia y ciudades, un juego de preguntas sobre lo que lees, contenidos educativos y productos digitales imprimibles.'],
     ],
   },
