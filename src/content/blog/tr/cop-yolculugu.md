@@ -1,6 +1,6 @@
 ---
 title: "Çöp dediğimiz şey gerçekten yok oluyor mu?"
-summary: "Evimizdeki çöp kutusundan devasa endüstriyel tesislere uzanan, çoğumuzun hiç görmediği bir yolculuk… Bir atık bertaraf tesisinde çalışan bir kimyager anlatıyor."
+summary: "Evimizdeki çöp kutusundan devasa endüstriyel tesislere uzanan, çoğumuzun hiç görmediği bir yolculuk…"
 date: 2026-12-21T07:00:00+03:00
 category: "Haftalık blog"
 minutes: 3
