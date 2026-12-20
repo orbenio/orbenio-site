@@ -53,7 +53,7 @@ const channels = [
     ) : <div></div>}
     <div class="hero-pair">
       {pin.kose && (
-        <a class="hero-card" href={`${p}/blog/${slugOf(pin.kose.id)}/`} style="background: #B79BFF">
+        <a class="hero-card" href={`${p}/blog/${slugOf(pin.kose.id)}/`} style={`background: ${pin.kose.data.author && !/Elif Yaren/.test(pin.kose.data.author.name) ? colors[pin.kose.data.color] : '#B79BFF'}`}>
           <span class="hero-card-pic">{(pin.kose.data.thumb ?? pin.kose.data.image?.src) && <img src={pin.kose.data.thumb ?? pin.kose.data.image.src} alt="" />}</span>
           <span class="hero-card-in">
             <span class="hero-tag hero-tag-d">{L.kose}</span>
