@@ -14,12 +14,12 @@ author:
   role: "Chemist, waste disposal facility"
   photo: /images/yazarlar/mehmet-sahin.jpg
 image:
-  src: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Materials_recovery_facility.jpg/1920px-Materials_recovery_facility.jpg
-  alt: "Colourful plastic and packaging waste piled up in front of the door of a waste sorting facility"
-  credit: "Michal Maňas"
-  license: CC BY 3.0
-  licenseUrl: https://creativecommons.org/licenses/by/3.0/
-  source: https://commons.wikimedia.org/wiki/File:Materials_recovery_facility.jpg
+  src: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Leachate_treatment_Meruelo.jpg/1920px-Leachate_treatment_Meruelo.jpg
+  alt: "Aerial view of a leachate treatment plant with its ponds and green-roofed building, surrounded by forest"
+  credit: "Wehrle Werk AG"
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: https://commons.wikimedia.org/wiki/File:Leachate_treatment_Meruelo.jpg
   position: "center"
 ---
 
@@ -39,10 +39,6 @@ Its proper name is leachate, and it carries a much bigger environmental risk tha
 
 So behind that liquid we wipe away at home without a second thought, there is a surprisingly thorough treatment process.
 
-<figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Leachate_treatment_Meruelo.jpg/1920px-Leachate_treatment_Meruelo.jpg" alt="Aerial view of a leachate treatment plant with its ponds and building, surrounded by forest" loading="lazy" />
-  <figcaption>A leachate treatment plant in Meruelo, Spain. Image: Wehrle Werk AG, <a href="https://commons.wikimedia.org/wiki/File:Leachate_treatment_Meruelo.jpg">CC BY-SA 4.0</a></figcaption>
-</figure>
 
 ## Where does factory waste go?
 

@@ -14,12 +14,12 @@ author:
   role: "Químico, planta de tratamiento de residuos"
   photo: /images/yazarlar/mehmet-sahin.jpg
 image:
-  src: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Materials_recovery_facility.jpg/1920px-Materials_recovery_facility.jpg
-  alt: "Residuos plásticos y envases de colores amontonados frente a la puerta de una planta de separación de residuos"
-  credit: "Michal Maňas"
-  license: CC BY 3.0
-  licenseUrl: https://creativecommons.org/licenses/by/3.0/
-  source: https://commons.wikimedia.org/wiki/File:Materials_recovery_facility.jpg
+  src: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Leachate_treatment_Meruelo.jpg/1920px-Leachate_treatment_Meruelo.jpg
+  alt: "Vista aérea de una planta de tratamiento de lixiviados con sus lagunas y su edificio de techo verde, rodeada de bosque"
+  credit: "Wehrle Werk AG"
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: https://commons.wikimedia.org/wiki/File:Leachate_treatment_Meruelo.jpg
   position: "center"
 ---
 
@@ -39,10 +39,6 @@ Su nombre correcto es lixiviado, y representa un riesgo ambiental mucho mayor de
 
 Así que detrás de ese líquido que limpiamos en casa sin darle importancia hay un proceso de tratamiento bastante complejo.
 
-<figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Leachate_treatment_Meruelo.jpg/1920px-Leachate_treatment_Meruelo.jpg" alt="Vista aérea de una planta de tratamiento de lixiviados con sus lagunas y su edificio, rodeada de bosque" loading="lazy" />
-  <figcaption>Una planta de tratamiento de lixiviados en Meruelo, España. Imagen: Wehrle Werk AG, <a href="https://commons.wikimedia.org/wiki/File:Leachate_treatment_Meruelo.jpg">CC BY-SA 4.0</a></figcaption>
-</figure>
 
 ## ¿A dónde va la basura de las fábricas?
 

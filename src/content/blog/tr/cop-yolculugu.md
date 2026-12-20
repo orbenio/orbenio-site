@@ -14,12 +14,12 @@ author:
   role: "Atık bertaraf tesisi"
   photo: /images/yazarlar/mehmet-sahin.jpg
 image:
-  src: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Materials_recovery_facility.jpg/1920px-Materials_recovery_facility.jpg
-  alt: "Bir atık ayrıştırma tesisinin kapısı önünde yığılmış rengârenk plastik ve ambalaj atıkları"
-  credit: "Michal Maňas"
-  license: CC BY 3.0
-  licenseUrl: https://creativecommons.org/licenses/by/3.0/
-  source: https://commons.wikimedia.org/wiki/File:Materials_recovery_facility.jpg
+  src: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Leachate_treatment_Meruelo.jpg/1920px-Leachate_treatment_Meruelo.jpg
+  alt: "Ormanlık bir alanda, havuzları ve yeşil çatılı binasıyla bir sızıntı suyu arıtma tesisinin havadan görünüşü"
+  credit: "Wehrle Werk AG"
+  license: CC BY-SA 4.0
+  licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+  source: https://commons.wikimedia.org/wiki/File:Leachate_treatment_Meruelo.jpg
   position: "center"
 ---
 
@@ -39,10 +39,6 @@ Aslında bu sıvıya çöp sızıntı suyu deniyor ve düşündüğümüzden ço
 
 Yani evimizde önemsiz görüp temizleyerek uzaklaştırdığımız o sıvının arkasında oldukça kapsamlı bir arıtma süreci bulunuyor.
 
-<figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Leachate_treatment_Meruelo.jpg/1920px-Leachate_treatment_Meruelo.jpg" alt="Ormanlık bir alanda, havuzları ve binasıyla bir sızıntı suyu arıtma tesisinin havadan görünüşü" loading="lazy" />
-  <figcaption>İspanya'nın Meruelo kentinde bir sızıntı suyu arıtma tesisi. Görsel: Wehrle Werk AG, <a href="https://commons.wikimedia.org/wiki/File:Leachate_treatment_Meruelo.jpg">CC BY-SA 4.0</a></figcaption>
-</figure>
 
 ## Fabrikalardan çıkan çöpler nereye gidiyor?
 
