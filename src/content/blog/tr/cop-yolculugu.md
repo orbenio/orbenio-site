@@ -10,8 +10,8 @@ color: mavi
 key: cop-yolculugu
 kind: kose
 author:
-  name: "Mehmet Şahin"
-  role: "Kimyager, atık bertaraf tesisi"
+  name: "Kimyager Mehmet Şahin"
+  role: "Atık bertaraf tesisi"
   photo: /images/yazarlar/mehmet-sahin.jpg
 image:
   src: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Materials_recovery_facility.jpg/1920px-Materials_recovery_facility.jpg
