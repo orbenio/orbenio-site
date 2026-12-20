@@ -30,6 +30,13 @@ Her yıl 21 Aralık'ta, yılın en uzun gecesinde, bir arkadaşımla birlikte k�
 - Bir kavanoz ya da küçük bir kutu
 - Kâğıtları yakmak için metal bir tabak
 
+<div style="margin: 28px 0; padding: 24px; background: #FFE9DC; border-radius: 22px">
+<p style="margin: 0; font-weight: 800; font-size: 20px">Ücretsiz 12 Dilek Kiti</p>
+<p style="margin: 8px 0 0">Yazdır, kes, kavanozuna koy: 12 dilek kartı, ritüel kartı, 12 günlük takip sayfası ve kavanoz etiketleri. A4, ücretsiz, kişisel kullanım için.</p>
+<a href="/indir/orbenio-12-dilek-kiti.pdf" download data-goatcounter-click="indir-12-dilek-kiti"><img src="/images/yazilar/12-dilek-kiti-onizleme.jpg" alt="12 Dilek Kiti sayfaları: rehber, dilek kartları ve ritüel kartı" style="display: block; width: 100%; height: auto; margin: 16px 0 0; border-radius: 12px" loading="lazy" /></a>
+<p style="margin: 16px 0 0"><a class="btn btn-dark" href="/indir/orbenio-12-dilek-kiti.pdf" download data-goatcounter-click="indir-12-dilek-kiti">Kiti indir (PDF)</a></p>
+</div>
+
 ## Nasıl yapılıyor?
 
 1. **21 Aralık akşamı** 12 kâğıdın her birine 2027'de gerçekleştirmek istediğin bir hayali ya da dileği yaz. Kâğıtları katla ve kavanoza at. Hangi kâğıdın hangisi olduğunu bilmemek için karıştır.
@@ -47,3 +54,5 @@ Bunu bir arkadaşla yapmak da ayrı bir güzellik katıyor. 1 Ocak'ta birbirimiz
 ## Sen de katıl
 
 Yarın akşam, 21 Aralık'ta kendi kavanozunu hazırla. İstersen bir arkadaşınla birlikte yap ya da bu yazıyı dileklerini birlikte tutmak istediğin birine gönder. 1 Ocak'ta hangi dileğin kaldığını bizimle de paylaşırsan çok mutlu oluruz.
+
+Son kâğıdındaki dileği 2027 boyunca takip etmek istersen [2027 ajandamıza](/magaza/) göz atabilirsin. Her gün yeni bir şey öğrenmek için [bültenimize](/#bulten) de katılabilirsin.
