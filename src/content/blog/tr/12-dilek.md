@@ -9,6 +9,7 @@ accent: "12 dilek"
 color: pembe
 key: 12-dilek
 kind: kose
+video: https://www.youtube.com/shorts/Zo-sw_KN3aI
 image:
   src: /images/yazilar/12-dilek-kavanoz.jpg
   alt: "Mum ışığında, karlı bir pencerenin önünde katlanmış dilek kâğıtlarıyla dolu bir kavanoza kâğıt atan eller"

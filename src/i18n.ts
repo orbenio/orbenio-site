@@ -68,7 +68,7 @@ export const t = {
     slogan: 'Her gün yeni bir şey öğren.', slogan2: 'Öğrenme yolculuğunda aramıza katıl.',
     accounts: 'Hesaplar', site: 'Site',
     didYouKnow: 'BUNU BİLİYOR MUYDUN?',
-    videoOf: 'BU YAZININ VİDEOSU', watchVideo: 'Videoyu izle →',
+    videoOf: 'İÇERİĞİN VİDEOSU', watchVideo: 'Videoyu izle →',
     share: 'Paylaş:', copyLink: 'Bağlantıyı kopyala', copied: 'Kopyalandı',
     sources: 'Kaynaklar', readMore: 'Bunları da oku',
     nextWeek: 'Yeni yazılar ',
