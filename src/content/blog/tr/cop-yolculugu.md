@@ -6,7 +6,7 @@ category: "Haftalık blog"
 minutes: 3
 cover: "Çöp nereye gidiyor?"
 accent: "nereye"
-color: lavanta
+color: mavi
 key: cop-yolculugu
 kind: kose
 author:

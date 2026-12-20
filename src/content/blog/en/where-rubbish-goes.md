@@ -6,7 +6,7 @@ category: "Weekly blog"
 minutes: 3
 cover: "Where does rubbish go?"
 accent: "Where"
-color: lavanta
+color: mavi
 key: cop-yolculugu
 kind: kose
 author:

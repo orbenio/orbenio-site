@@ -6,7 +6,7 @@ category: "Blog semanal"
 minutes: 3
 cover: "¿A dónde va la basura?"
 accent: "dónde"
-color: lavanta
+color: mavi
 key: cop-yolculugu
 kind: kose
 author:
