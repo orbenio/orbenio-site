@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   schedule:
     # Her gün 09:00 (İstanbul) = 06:00 UTC: günün yazısı yayına girer
-    - cron: '0 4 * * *'  # 07:00 İstanbul; GitHub gecikse de 09:00 mailine yetişir
+    - cron: '4 4 * * *'  # 07:04 İstanbul; tam saatte GitHub kuyruğu yoğun olduğu için 4 dakika sonraya alındı
 
 permissions:
   contents: read
