@@ -29,24 +29,32 @@ sources:
     url: https://www.dailyartmagazine.com/new-year-traditions-around-the-world/
 ---
 
-Yılbaşı denince aklımıza önce sokaklar, ışıklar ve kalabalık geliyor. Oysa dünyanın pek çok yerinde yeni yıl önce evin içinde karşılanıyor. Bu hafta yıla girerken evle kurulan üç ilişkiye bakalım: boşaltmak, eşikten geçmek ve masada saymak.
+Yılbaşı denince aklımıza önce sokaklar, ışıklar ve kalabalık geliyor. Oysa dünyanın pek çok yerinde yeni yıl önce evin içinde karşılanıyor. Bu hafta yıla girerken evle kurulan üç ilişkiye bakalım: boşaltmak, kapıdan geçmek ve masada saymak.
 
 ## Japonya: evi boşaltarak girmek
 
 Japonya'da yıl sonuna doğru yapılan büyük temizliğin adı ōsōji. Evler, ofisler ve okullar baştan aşağı temizlenir. Amaç yalnızca tozu almak değil, yeni yıla geçen yılın yükünden arınmış bir mekânla girmek.
 
-## İskoçya: eşikten ilk kim geçecek?
+## İskoçya: kapıdan ilk kim geçecek?
 
-İskoçya'da yılbaşı kutlamalarının adı Hogmanay. Gece yarısından sonra bir evin eşiğinden ilk geçen kişiye "ilk ayak" (first-footing) denir ve o kişinin evin yılına şans getireceğine inanılır. Ziyaretçiler çoğu zaman ellerinde küçük, sembolik bir hediyeyle gelir. Yeni yıl burada tam anlamıyla bir eşikten geçmek.
+İskoçya'da yılbaşı kutlamalarının adı Hogmanay. Gece yarısından sonra bir evin eşiğinden ilk geçen kişiye "ilk ayak" (first-footing) denir ve o kişinin evin yılına şans getireceğine inanılır. Ziyaretçiler çoğu zaman ellerinde küçük, sembolik bir hediyeyle gelir.
+
+Bugün çoğumuzun evinde eşik kalmadı. Zemin bir odadan diğerine kesintisiz akıyor, ayağımız artık hiçbir yerde durup "buradan sonrası başka" demiyor. Eşik gitti ama kapı duruyor. Bir yerden çıkıp başka bir yere girdiğimizi bize hâlâ o söylüyor.
 
 ## İspanya: on iki ayı saymak
 
 İspanya'da gece yarısı saat on iki kez çalarken her vuruşta bir üzüm yenir. Her üzüm gelecek yılın bir ayını temsil eder. Geleneğin izi en az 1895'e kadar uzanıyor, 1909'da ise büyük ölçüde yaygınlaştı. Bugün Latin Amerika'nın birçok yerinde de yaşıyor.
 
-> Temizlemek, eşikten geçmek, saymak: üç gelenek, yeni yılı evin içinde karşılamanın üç yolu.
+> Temizlemek, kapıdan geçmek, saymak: üç gelenek, yeni yılı evin içinde karşılamanın üç yolu.
 
-## İç Mimar gözüyle: yeni yıla hafif girmek
+## İç Mimar gözüyle: 2026'nın kapısını kapatmak
 
-Bu geleneklerin hepsi bana aynı şeyi söylüyor: mekân, yeni bir başlangıcı hissetmenin en somut yolu. Yıl sonunda bütün evi değiştirmeye gerek yok. Bir dolabı sadeleştirmek, girişi toparlamak, yıl boyunca yer kaplayan ama kullanılmayan birkaç eşyayı ihtiyacı olana vermek bile evde nefes alacak bir alan açar.
+Bir plan çizerken kapı, duvardaki bir boşluktur. Yaşarken ise bir karardır: açarsın, geçersin, kapatırsın. Yılbaşı gecesi de biraz böyle. 31 Aralık ile 1 Ocak arasında gökyüzünde görünen bir çizgi yok. O çizgiyi biz çiziyoruz, çünkü insan bir şeyin bittiğini hissetmeden yenisine başlamakta zorlanıyor.
 
-Ben yeni yıla girerken en çok girişle uğraşırım. Eşik, evin ilk sözü gibidir: içeri girdiğinde seni ne karşılıyorsa yılın havası da biraz ona benzer. Temiz bir zemin, yerinde duran ayakkabılar, sıcak bir ışık ve belki küçük bir bitki. Yeni yılın "ilk ayağı" biz olabiliriz.
+Çoğumuz yeni yılın kapısını açmaya hevesliyiz, eskisini kapatmayı ise unutuyoruz. Oysa iki kapı birden açık kalınca evde cereyan olur. 2026'dan kalan kırgınlıklar, yarım işler, "bir gün lazım olur" diye sakladıklarımız 2027'nin odasına da esmeye devam eder.
+
+Kapatmak, unutmak demek değil. Kapattığın kapının ardındaki oda hâlâ senin evinin bir parçası, yalnızca artık orada yaşamıyorsun.
+
+Bu yüzden 31 Aralık gecesi küçük bir şey dene. Bir dolabı boşalt, kullanmadığın birkaç eşyayı ihtiyacı olana ayır. Sonra evin kapısına git, 2026'ya teşekkür et ve kapıyı kapat. Yeniden açtığında karşında aynı sokak, aynı merdiven olacak. Değişen, kapıdan geçen kişi.
+
+Peki sen 2027'nin kapısından geçerken neyi yanında götürmeyeceksin?
