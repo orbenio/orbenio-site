@@ -1,5 +1,5 @@
 ---
-title: "Recibir el año en casa: tradiciones de Año Nuevo en el mundo"
+title: "El año nuevo empieza en casa: tradiciones de Año Nuevo en el mundo"
 summary: "Algunos limpian toda la casa de arriba abajo, otros se fijan en quién cruza primero el umbral. En muchas culturas, el año nuevo empieza en casa."
 date: 2026-12-28T07:00:00+03:00
 category: "Blog semanal"
@@ -14,12 +14,11 @@ author:
   role: "Arquitecta de Interiores, fundadora de Orbenio"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 image:
-  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Doce_uvas_de_Nochevieja.jpg/1920px-Doce_uvas_de_Nochevieja.jpg
-  alt: "Doce uvas servidas en un plato para la noche de Año Nuevo"
-  credit: "Lobo"
-  license: Public domain
-  source: https://commons.wikimedia.org/wiki/File:Doce_uvas_de_Nochevieja.jpg
-  position: "center"
+  src: /images/yazilar/yeni-yil-kurabiye-ev.jpg
+  alt: "Una casita de jengibre con glaseado blanco junto a una ventana al anochecer, con luz cálida en las ventanas y la puerta entreabierta"
+  credit: "Orbenio, creada con IA"
+  generated: true
+  position: "50% 50%"
 sources:
   - name: "Wikipedia: Twelve Grapes"
     url: https://en.wikipedia.org/wiki/Twelve_Grapes
@@ -29,9 +28,9 @@ sources:
     url: https://www.dailyartmagazine.com/new-year-traditions-around-the-world/
 ---
 
-Cuando pensamos en Año Nuevo, lo primero que nos viene a la mente son las calles, las luces y la gente. Sin embargo, en muchas partes del mundo el año nuevo se recibe primero dentro de la casa. Esta semana veamos tres formas de relacionarnos con la casa al cambiar de año: vaciar, pasar por la puerta y contar en la mesa.
+Cuando pensamos en Año Nuevo, lo primero que nos viene a la mente son las calles, las luces y la gente. Sin embargo, en muchas partes del mundo el año nuevo se recibe primero dentro de la casa. Esta semana veamos tres formas de relacionarnos con la casa al cambiar de año: purificarla, pasar por la puerta y contar en la mesa.
 
-## Japón: vaciar la casa para empezar
+## Japón: purificar la casa para empezar
 
 En Japón, la gran limpieza de fin de año se llama ōsōji. Casas, oficinas y escuelas se limpian de arriba abajo. La idea no es solo quitar el polvo, sino entrar al año nuevo en un espacio libre del peso del año que se va.
 
@@ -45,16 +44,16 @@ Hoy la mayoría de nuestras casas ya no tiene ese escalón en la entrada. El pis
 
 En España, mientras el reloj da las doce campanadas a medianoche, se come una uva con cada una. Cada uva representa un mes del año que viene. La tradición se remonta por lo menos a 1895 y se popularizó en 1909. Hoy sigue viva también en buena parte de América Latina.
 
-> Limpiar, pasar por la puerta, contar: tres tradiciones, tres maneras de recibir el año nuevo dentro de casa.
+> Purificar, pasar por la puerta, contar: tres tradiciones, tres maneras de recibir el año nuevo dentro de casa.
 
 ## Con ojos de arquitecta de interiores: cerrar la puerta de 2026
 
-En un plano, una puerta es un hueco en la pared. En la vida diaria es una decisión: la abres, pasas y la cierras. La noche de Año Nuevo se parece un poco a eso. Entre el 31 de diciembre y el 1 de enero no hay ninguna línea visible en el cielo. Esa línea la trazamos nosotros, porque cuesta empezar algo nuevo sin sentir que lo anterior terminó.
+En un plano, una puerta es un hueco en la pared. En la vida diaria es una decisión: la abres, pasas y la cierras. La noche de Año Nuevo se parece un poco a eso. Entre el 31 de diciembre y el 1 de enero no hay ninguna línea visible en el cielo. Esa línea la trazamos nosotros, porque sentir un nuevo comienzo nos hace bien a todos.
 
-Casi todos queremos abrir la puerta del año nuevo y se nos olvida cerrar la del anterior. Pero cuando dos puertas quedan abiertas a la vez, se forma una corriente de aire. Los resentimientos, las cosas a medio hacer y lo que guardamos "por si acaso" siguen soplando desde 2026 hacia los cuartos de 2027.
+Al abrir la puerta del año nuevo, cerremos también la del anterior con calma y con cariño. No saliendo de prisa, sino como quien deja una casa que quiere: mirando cada cuarto por última vez, agradeciendo lo que nos dio, despidiéndonos.
 
-Cerrar no es olvidar. El cuarto que queda detrás de esa puerta sigue siendo parte de tu casa, solo que ya no vives ahí.
+Recordamos lo que nos hizo reír en 2026, lo que aprendimos y los días que nos hicieron crecer. Ese cuarto sigue siendo parte de nuestra casa. Solo pasamos a uno nuevo, y nuestros recuerdos vienen con nosotros.
 
-Por eso, la noche del 31 de diciembre prueba algo pequeño. Vacía un clóset y aparta algunas cosas que no usas para alguien que las necesite. Después ve a la puerta de tu casa, dale las gracias a 2026 y ciérrala. Cuando la vuelvas a abrir, estarán la misma calle y la misma escalera. Lo que cambió es la persona que pasa por ella.
+Por eso, la noche del 31 de diciembre prueba algo pequeño. Ordena un clóset y aparta algunas cosas que no usas para alguien que las necesite. Después ve a la puerta de tu casa, dale las gracias a 2026 y ciérrala despacio. Cuando la vuelvas a abrir, estarán la misma calle y la misma escalera. Pero tú pasarás por esa puerta con un año más de vida y de aprendizaje.
 
-Y tú, ¿qué vas a dejar atrás al pasar por la puerta de 2027?
+Y tú, ¿qué recuerdo bonito de 2026 vas a llevar contigo al pasar por la puerta de 2027?

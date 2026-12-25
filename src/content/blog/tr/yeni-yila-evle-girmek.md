@@ -1,5 +1,5 @@
 ---
-title: "Yeni yıla evle girmek: dünyadan yılbaşı gelenekleri"
+title: "Yeni yıl evde başlar: dünyadan yılbaşı gelenekleri"
 summary: "Bazıları evi baştan aşağı temizliyor, bazıları eşikten ilk kimin gireceğine dikkat ediyor. Yeni yıl birçok kültürde önce evde başlıyor."
 date: 2026-12-28T07:00:00+03:00
 category: "Haftalık blog"
@@ -14,12 +14,11 @@ author:
   role: "Orbenio'nun kurucusu"
   photo: /images/yazarlar/yaren-colakkadioglu.jpg
 image:
-  src: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Doce_uvas_de_Nochevieja.jpg/1920px-Doce_uvas_de_Nochevieja.jpg
-  alt: "Yılbaşı gecesi için bir tabakta hazırlanmış on iki üzüm tanesi"
-  credit: "Lobo"
-  license: Public domain
-  source: https://commons.wikimedia.org/wiki/File:Doce_uvas_de_Nochevieja.jpg
-  position: "center"
+  src: /images/yazilar/yeni-yil-kurabiye-ev.jpg
+  alt: "Alacakaranlıkta bir pencerenin önünde, pencerelerinden sıcak ışık yayılan ve kapısı aralık duran, beyaz kremayla süslenmiş kurabiye ev"
+  credit: "Orbenio, yapay zekâ ile üretildi"
+  generated: true
+  position: "50% 50%"
 sources:
   - name: "Wikipedia: Twelve Grapes"
     url: https://en.wikipedia.org/wiki/Twelve_Grapes
@@ -29,9 +28,9 @@ sources:
     url: https://www.dailyartmagazine.com/new-year-traditions-around-the-world/
 ---
 
-Yılbaşı denince aklımıza önce sokaklar, ışıklar ve kalabalık geliyor. Oysa dünyanın pek çok yerinde yeni yıl önce evin içinde karşılanıyor. Bu hafta yıla girerken evle kurulan üç ilişkiye bakalım: boşaltmak, kapıdan geçmek ve masada saymak.
+Yılbaşı denince aklımıza önce sokaklar, ışıklar ve kalabalık geliyor. Oysa dünyanın pek çok yerinde yeni yıl önce evin içinde karşılanıyor. Bu hafta yıla girerken evle kurulan üç ilişkiye bakalım: arındırmak, kapıdan geçmek ve masada saymak.
 
-## Japonya: evi boşaltarak girmek
+## Japonya: evi arındırarak girmek
 
 Japonya'da yıl sonuna doğru yapılan büyük temizliğin adı ōsōji. Evler, ofisler ve okullar baştan aşağı temizlenir. Amaç yalnızca tozu almak değil, yeni yıla geçen yılın yükünden arınmış bir mekânla girmek.
 
@@ -45,16 +44,16 @@ Bugün çoğumuzun evinde eşik kalmadı. Zemin bir odadan diğerine kesintisiz 
 
 İspanya'da gece yarısı saat on iki kez çalarken her vuruşta bir üzüm yenir. Her üzüm gelecek yılın bir ayını temsil eder. Geleneğin izi en az 1895'e kadar uzanıyor, 1909'da ise büyük ölçüde yaygınlaştı. Bugün Latin Amerika'nın birçok yerinde de yaşıyor.
 
-> Temizlemek, kapıdan geçmek, saymak: üç gelenek, yeni yılı evin içinde karşılamanın üç yolu.
+> Arındırmak, kapıdan geçmek, saymak: üç gelenek, yeni yılı evin içinde karşılamanın üç yolu.
 
 ## İç Mimar gözüyle: 2026'nın kapısını kapatmak
 
-Bir plan çizerken kapı, duvardaki bir boşluktur. Yaşarken ise bir karardır: açarsın, geçersin, kapatırsın. Yılbaşı gecesi de biraz böyle. 31 Aralık ile 1 Ocak arasında gökyüzünde görünen bir çizgi yok. O çizgiyi biz çiziyoruz, çünkü insan bir şeyin bittiğini hissetmeden yenisine başlamakta zorlanıyor.
+Bir plan çizerken kapı, duvardaki bir boşluktur. Yaşarken ise bir karardır: açarsın, geçersin, kapatırsın. Yılbaşı gecesi de biraz böyle. 31 Aralık ile 1 Ocak arasında gökyüzünde görünen bir çizgi yok. O çizgiyi biz çiziyoruz, çünkü yeni bir başlangıcı hissetmek hepimize iyi geliyor.
 
-Çoğumuz yeni yılın kapısını açmaya hevesliyiz, eskisini kapatmayı ise unutuyoruz. Oysa iki kapı birden açık kalınca evde cereyan olur. 2026'dan kalan kırgınlıklar, yarım işler, "bir gün lazım olur" diye sakladıklarımız 2027'nin odasına da esmeye devam eder.
+Yeni yılın kapısını açarken eskisini de sağlıkla, güzellikle kapatalım. Aceleyle çekip çıkmak yerine, sevdiğimiz bir evden ayrılır gibi: odalara son bir kez bakarak, bize kattıkları için teşekkür ederek, vedalaşarak.
 
-Kapatmak, unutmak demek değil. Kapattığın kapının ardındaki oda hâlâ senin evinin bir parçası, yalnızca artık orada yaşamıyorsun.
+2026'da güldüklerimizi, öğrendiklerimizi, bizi büyüten günleri hatırlıyoruz. O oda hâlâ evimizin bir parçası. Biz yalnızca yeni bir odaya geçiyoruz ve anılarımız da bizimle geliyor.
 
-Bu yüzden 31 Aralık gecesi küçük bir şey dene. Bir dolabı boşalt, kullanmadığın birkaç eşyayı ihtiyacı olana ayır. Sonra evin kapısına git, 2026'ya teşekkür et ve kapıyı kapat. Yeniden açtığında karşında aynı sokak, aynı merdiven olacak. Değişen, kapıdan geçen kişi.
+Bu yüzden 31 Aralık gecesi küçük bir şey dene. Bir dolabı sadeleştir, kullanmadığın birkaç eşyayı ihtiyacı olana ayır. Sonra evin kapısına git, 2026'ya teşekkür et ve kapıyı yavaşça kapat. Yeniden açtığında karşında aynı sokak, aynı merdiven olacak. Ama sen bir yıl daha büyümüş olarak geçeceksin o kapıdan.
 
-Peki sen 2027'nin kapısından geçerken neyi yanında götürmeyeceksin?
+Peki sen 2027'nin kapısından geçerken 2026'dan hangi güzel anıyı yanında götüreceksin?
