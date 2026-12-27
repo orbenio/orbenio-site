@@ -1,5 +1,5 @@
 // Derleme sonrası: dist/ içindeki tüm HTML sayfalarından sitemap.xml üretir.
-import { readdirSync, statSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const SITE = 'https://orbenio.agency';
@@ -14,6 +14,7 @@ function walk(dir) {
 }
 
 const urls = walk(DIST)
+  .filter((f) => !/<meta name="robots" content="noindex/.test(readFileSync(f, 'utf8')))
   .map((f) => relative(DIST, f).split('\\').join('/'))
   .filter((f) => !SKIP.has(f) && !/^google[0-9a-f]+\.html$/.test(f) && !f.startsWith('pinterest-'))
   .map((f) => (f === 'index.html' ? '/' : '/' + f.replace(/index\.html$/, '').replace(/\.html$/, '')))
